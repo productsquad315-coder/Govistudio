@@ -16,8 +16,12 @@
 - [All AI Systems explainers](https://www.govistudio.com/ai/): Structured, machine-readable explainers on AI automation — organized by vertical (clinics, law, real estate, manufacturing, logistics, and more) and by topic (ROI, implementation, comparisons).
 
 ## Explore Further
+- [About Govistudio](https://www.govistudio.com/about/)
+- [What We Build](https://www.govistudio.com/what-we-build/)
 - [Case Studies](https://www.govistudio.com/projekte/): Selected project work.
 - [Blog](https://www.govistudio.com/blog/): Plain-language explainers on AI in business.
+- [Privacy Policy](https://www.govistudio.com/privacy/)
+- [Terms of Use](https://www.govistudio.com/terms/)
 
 ## Contact
 - Email: hello@govistudio.com
