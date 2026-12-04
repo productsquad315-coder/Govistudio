@@ -1,17 +1,27 @@
-# govi – AI automation studio
+# Govistudio – AI automation studio
 
- govi builds AI systems for small and traditional businesses: automation that answers calls and messages, follows up with leads, and connects the tools a business already uses.
+> Govistudio builds AI agents that work inside the tools a business already uses — booking systems, CRMs, email and spreadsheets — to answer enquiries, book appointments, follow up on leads, and move data between systems, around the clock. Lead vertical: dental, aesthetics and specialty clinics. Govistudio also builds for law, accounting, real estate, agencies and e-commerce businesses of 10 to 200 people across the US and UK. This site does not publish invented metrics, prices, or client results.
 
-## Services
-- AI chat and lead capture
-- Smart scheduling and intake
-- Workflow and back-office automation
-- Inventory and order automation
-- Process optimization
-- Strategy and workshops
+## Products
+- [GoviDental AI](https://www.govistudio.com/products/govidental/): AI front-desk and patient-communication software for dental clinics.
+- [ConcreteOS](https://www.govistudio.com/products/concreteos/): Operations and money software for ready-mix concrete plants.
 
-## Pages
-- [Home](https://govistudio.com/)
-- [About](https://govistudio.com/agentur/)
-- [Contact](https://govistudio.com/kontakt/)
-- [Insights](https://govistudio.com/insights/)
+## Clinic Systems (lead vertical)
+- [AI Systems for Dental Clinics](https://www.govistudio.com/ai/dental)
+- [AI Systems for Dermatology Clinics](https://www.govistudio.com/ai/dermatology)
+- [AI Systems for Physiotherapy Clinics](https://www.govistudio.com/ai/physiotherapy)
+- [AI Systems for Cosmetic Clinics](https://www.govistudio.com/ai/cosmetic)
+
+## AI Systems Index
+- [All AI Systems explainers](https://www.govistudio.com/ai/): Structured, machine-readable explainers on AI automation — organized by vertical (clinics, law, real estate, manufacturing, logistics, and more) and by topic (ROI, implementation, comparisons).
+
+## Explore Further
+- [Case Studies](https://www.govistudio.com/projekte/): Selected project work.
+- [Blog](https://www.govistudio.com/blog/): Plain-language explainers on AI in business.
+
+## Contact
+- Email: hello@govistudio.com
+- Phone: +91 8072396986
+- Free 20-minute Workflow Audit (clinics: Clinic Leak Audit) — book via the contact form on the homepage.
+
+Sitemap: https://www.govistudio.com/sitemap.xml
