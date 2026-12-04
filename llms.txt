@@ -1,0 +1,17 @@
+# govi – AI automation studio
+
+ govi builds AI systems for small and traditional businesses: automation that answers calls and messages, follows up with leads, and connects the tools a business already uses.
+
+## Services
+- AI chat and lead capture
+- Smart scheduling and intake
+- Workflow and back-office automation
+- Inventory and order automation
+- Process optimization
+- Strategy and workshops
+
+## Pages
+- [Home](https://govistudio.com/)
+- [About](https://govistudio.com/agentur/)
+- [Contact](https://govistudio.com/kontakt/)
+- [Insights](https://govistudio.com/insights/)

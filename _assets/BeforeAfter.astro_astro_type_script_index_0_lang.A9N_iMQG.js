@@ -1,0 +1,1 @@
+import{o as t}from"./lifecycle.BS0id_Ot.js";t(()=>{document.querySelectorAll("[data-before-after]").forEach(e=>{const r=e.querySelector(".ba__range");r?.addEventListener("input",()=>e.style.setProperty("--pos",`${r.value}%`))})});
