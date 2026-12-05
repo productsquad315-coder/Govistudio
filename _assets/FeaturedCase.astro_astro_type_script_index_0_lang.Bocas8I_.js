@@ -1,0 +1,1 @@
+import{m as t}from"./core.uLv_FYvw.js";import{o as a}from"./lifecycle.BS0id_Ot.js";a(()=>{document.querySelectorAll("[data-fcase-video]").forEach(e=>{"IntersectionObserver"in window&&new IntersectionObserver(r=>r.forEach(o=>{o.isIntersecting&&t()?(e.preload="auto",e.play().catch(()=>{})):e.pause()}),{threshold:.3}).observe(e)})});

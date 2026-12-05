@@ -1,0 +1,31 @@
+# Govistudio – AI automation studio
+
+> Govistudio builds AI agents that work inside the tools a business already uses — booking systems, CRMs, email and spreadsheets — to answer enquiries, book appointments, follow up on leads, and move data between systems, around the clock. Lead vertical: dental, aesthetics and specialty clinics. Govistudio also builds for law, accounting, real estate, agencies and e-commerce businesses of 10 to 200 people across the US and UK. This site does not publish invented metrics, prices, or client results.
+
+## Products
+- [GoviDental AI](https://www.govistudio.com/products/govidental/): AI front-desk and patient-communication software for dental clinics.
+- [ConcreteOS](https://www.govistudio.com/products/concreteos/): Operations and money software for ready-mix concrete plants.
+
+## Clinic Systems (lead vertical)
+- [AI Systems for Dental Clinics](https://www.govistudio.com/ai/dental)
+- [AI Systems for Dermatology Clinics](https://www.govistudio.com/ai/dermatology)
+- [AI Systems for Physiotherapy Clinics](https://www.govistudio.com/ai/physiotherapy)
+- [AI Systems for Cosmetic Clinics](https://www.govistudio.com/ai/cosmetic)
+
+## AI Systems Index
+- [All AI Systems explainers](https://www.govistudio.com/ai/): Structured, machine-readable explainers on AI automation — organized by vertical (clinics, law, real estate, manufacturing, logistics, and more) and by topic (ROI, implementation, comparisons).
+
+## Explore Further
+- [About Govistudio](https://www.govistudio.com/about/)
+- [What We Build](https://www.govistudio.com/what-we-build/)
+- [Case Studies](https://www.govistudio.com/projekte/): Selected project work.
+- [Blog](https://www.govistudio.com/blog/): Plain-language explainers on AI in business.
+- [Privacy Policy](https://www.govistudio.com/privacy/)
+- [Terms of Use](https://www.govistudio.com/terms/)
+
+## Contact
+- Email: hello@govistudio.com
+- Phone: +91 8072396986
+- Free 20-minute Workflow Audit (clinics: Clinic Leak Audit) — book via the contact form on the homepage.
+
+Sitemap: https://www.govistudio.com/sitemap.xml

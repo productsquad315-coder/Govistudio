@@ -1,0 +1,110 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Govistudio",
+  "home_page_url": "https://www.govistudio.com/",
+  "feed_url": "https://www.govistudio.com/api/feed.json",
+  "items": [
+    {
+      "id": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide/",
+      "url": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide/",
+      "title": "What Is AI in Business (Simple Guide)",
+      "summary": "Most business owners hear \"AI\" and picture robots or supercomputers. The reality is far simpler — and far more relevant to how traditional businesses…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/how-ai-works-in-business/",
+      "url": "https://www.govistudio.com/blog/how-ai-works-in-business/",
+      "title": "How AI Works in Business",
+      "summary": "Understanding how AI works in business does not require a computer science degree. It requires understanding one simple idea: AI is software that learns…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders/",
+      "url": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders/",
+      "title": "AI Explained for Non-Tech Founders",
+      "summary": "You built your business without machine learning. You probably do not know what a neural network is, and that is fine. Here is what you actually need to…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-traditional-businesses/",
+      "url": "https://www.govistudio.com/blog/ai-for-traditional-businesses/",
+      "title": "AI for Traditional Businesses",
+      "summary": "Traditional businesses — manufacturers, distributors, service firms, retailers, healthcare providers, logistics companies — are not the businesses most…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-basics-for-companies/",
+      "url": "https://www.govistudio.com/blog/ai-basics-for-companies/",
+      "title": "AI Basics for Companies",
+      "summary": "Before investing in AI, companies need a clear understanding of what it is, what it is not, and how it creates value in a business context. This is that…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained/",
+      "url": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained/",
+      "title": "AI Systems vs Tools Explained",
+      "summary": "The difference between an AI system and an AI tool is the difference between building a capability and buying a feature. Both have their place, but…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-vs-automation-explained/",
+      "url": "https://www.govistudio.com/blog/ai-vs-automation-explained/",
+      "title": "AI vs Automation Explained",
+      "summary": "AI and automation are often used interchangeably. They are not the same thing. Understanding the difference helps businesses make better decisions about…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-beginners-in-business/",
+      "url": "https://www.govistudio.com/blog/ai-for-beginners-in-business/",
+      "title": "AI for Beginners in Business",
+      "summary": "If you have never implemented AI before and do not know where to start, this guide is for you. No jargon. No hype. Just the fundamentals you need to make…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/how-ai-is-changing-businesses/",
+      "url": "https://www.govistudio.com/blog/how-ai-is-changing-businesses/",
+      "title": "How AI Is Changing Businesses",
+      "summary": "AI is not changing businesses by replacing them with robots. It is changing them by removing the manual friction that limits how fast they can grow, how…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses/",
+      "url": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses/",
+      "title": "AI Use Cases in Real Businesses",
+      "summary": "Every AI conversation eventually comes back to the same question: \"Show me where it actually works.\" This is that answer — real use cases, real business…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-daily-business-operations/",
+      "url": "https://www.govistudio.com/blog/ai-for-daily-business-operations/",
+      "title": "AI for Daily Business Operations",
+      "summary": "The most valuable AI is not the AI that makes headlines — it is the AI running quietly in the background of your operations, handling the daily work that…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-office-work-automation/",
+      "url": "https://www.govistudio.com/blog/ai-for-office-work-automation/",
+      "title": "AI for Office Work Automation",
+      "summary": "Office work is the invisible cost in most businesses. It is the hours spent on data entry, report preparation, email management, document handling, and…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-decision-making/",
+      "url": "https://www.govistudio.com/blog/ai-for-decision-making/",
+      "title": "AI for Decision-Making",
+      "summary": "Every business makes thousands of decisions every week. Most of them are never recognized as decisions at all — they are just the routine judgments that…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-for-business-growth/",
+      "url": "https://www.govistudio.com/blog/ai-for-business-growth/",
+      "title": "AI for Business Growth",
+      "summary": "Growth is the most common business objective and one of the most consistent AI value drivers. When AI handles the operational work, your business can grow…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/ai-systems-overview/",
+      "url": "https://www.govistudio.com/blog/ai-systems-overview/",
+      "title": "AI Systems Overview",
+      "summary": "This overview covers what AI systems are, how they are structured, where they deliver value, and how traditional businesses can approach them"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses/",
+      "url": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses/",
+      "title": "How to Use AI in Traditional Businesses",
+      "summary": "Using AI in a traditional business does not require a technology team or a large IT budget. It requires clarity about your business processes, a…"
+    },
+    {
+      "id": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company/",
+      "url": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company/",
+      "title": "How to Implement AI in Your Company",
+      "summary": "Implementation is where AI investments succeed or fail. The technology is rarely the problem. The process of deploying it correctly is what determines…"
+    }
+  ]
+}

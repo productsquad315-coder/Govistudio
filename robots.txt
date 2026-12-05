@@ -1,0 +1,73 @@
+User-agent: *
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Anthropic-AI
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: CCBot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /potenzial-check/
+
+User-agent: GoogleOther
+Allow: /
+Disallow: /potenzial-check/
+
+Sitemap: https://www.govistudio.com/sitemap.xml
