@@ -24,18 +24,18 @@
 - [Terms of Use](https://www.govistudio.com/terms/)
 
 ## Library
-- [All guides](https://www.govistudio.com/blog/): 811 articles. Machine-readable list: https://www.govistudio.com/api/feed.json
-  - [Clinic management](https://www.govistudio.com/blog/topics/clinic-management): 94
-  - [Dental clinics](https://www.govistudio.com/blog/topics/dental-clinics): 69
+- [All guides](https://www.govistudio.com/blog/): 851 articles. Machine-readable list: https://www.govistudio.com/api/feed.json
+  - [Clinic management](https://www.govistudio.com/blog/topics/clinic-management): 95
+  - [Dental clinics](https://www.govistudio.com/blog/topics/dental-clinics): 75
   - [AI basics for business](https://www.govistudio.com/blog/topics/ai-basics-for-business): 17
-  - [AI decisions for owners](https://www.govistudio.com/blog/topics/ai-decisions-for-owners): 85
-  - [Construction, manufacturing and trades](https://www.govistudio.com/blog/topics/construction-manufacturing-and-trades): 92
-  - [Labs, imaging, traditional medicine and vets](https://www.govistudio.com/blog/topics/labs-imaging-traditional-medicine-and-vets): 79
-  - [Retail, food, logistics and services](https://www.govistudio.com/blog/topics/retail-food-logistics-and-services): 80
-  - [Sales, service, finance and people](https://www.govistudio.com/blog/topics/sales-service-finance-and-people): 59
-  - [Skin, hair, eye and ENT clinics](https://www.govistudio.com/blog/topics/skin-hair-eye-and-ent-clinics): 74
-  - [Specialist and family medicine](https://www.govistudio.com/blog/topics/specialist-and-family-medicine): 79
-  - [Therapy and rehabilitation](https://www.govistudio.com/blog/topics/therapy-and-rehabilitation): 83
+  - [AI decisions for owners](https://www.govistudio.com/blog/topics/ai-decisions-for-owners): 88
+  - [Construction, manufacturing and trades](https://www.govistudio.com/blog/topics/construction-manufacturing-and-trades): 94
+  - [Labs, imaging, traditional medicine and vets](https://www.govistudio.com/blog/topics/labs-imaging-traditional-medicine-and-vets): 83
+  - [Retail, food, logistics and services](https://www.govistudio.com/blog/topics/retail-food-logistics-and-services): 83
+  - [Sales, service, finance and people](https://www.govistudio.com/blog/topics/sales-service-finance-and-people): 67
+  - [Skin, hair, eye and ENT clinics](https://www.govistudio.com/blog/topics/skin-hair-eye-and-ent-clinics): 79
+  - [Specialist and family medicine](https://www.govistudio.com/blog/topics/specialist-and-family-medicine): 83
+  - [Therapy and rehabilitation](https://www.govistudio.com/blog/topics/therapy-and-rehabilitation): 87
 - [All AI system explainers](https://www.govistudio.com/ai/): 1000 pages. Machine-readable list: https://www.govistudio.com/api/ai-feeds.json
   - [Dental clinics](https://www.govistudio.com/ai/dental): 28
   - [Dermatology clinics](https://www.govistudio.com/ai/dermatology): 28
