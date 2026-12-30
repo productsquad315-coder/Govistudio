@@ -1,0 +1,88 @@
+dental/crown-lab-turnaround-chaser | Crown lab turnaround chaser for dental clinics
+dental/lab-prescription-slip-completeness-check | Lab slip checker before a case leaves the clinic
+dental/implant-component-lot-traceability-logger | Implant component and lot number logger
+dental/instrument-sterilisation-cycle-log-matcher | Sterilisation cycle log matcher for dental trays
+dental/open-root-canal-completion-tracker | Unfinished root canal tracker for dental clinics
+dental/phased-treatment-plan-appointment-sequencer | Phased dental treatment plan sequencer
+dental/voice-tooth-charting-assistant | Voice tooth charting assistant at the chair
+dental/radiograph-tooth-number-filing-assistant | Dental X-ray filing by tooth number and date
+dental/aligner-tray-batch-dispatch-tracker | Aligner tray batch tracker for orthodontic patients
+dental/broken-bracket-wire-message-router | Broken bracket and poking wire message router
+dental/post-extraction-check-in-escalator | Post-extraction check-in that escalates to the dentist
+dental/anaesthetic-composite-expiry-watcher | Dental material expiry watcher and reorder list
+dental/dental-insurance-preauthorisation-pack-builder | Dental pre-authorisation pack builder
+dental/blood-thinner-history-flag-before-surgery | Medical history flag before extractions and implants
+dental/chair-time-estimator-by-procedure | Chair time estimator by procedure and dentist
+dental/child-patient-guardian-consent-checker | Guardian consent checker for child dental visits
+dental/visiting-specialist-day-list-builder | Visiting endodontist and surgeon day list builder
+dental/denture-try-in-stage-tracker | Denture stage tracker from impression to review
+dental/cbct-referral-report-chaser | CBCT referral and report chaser for dentists
+dental/handpiece-autoclave-service-scheduler | Handpiece and autoclave service scheduler
+dental/outstation-patient-compressed-visit-planner | Visit planner for outstation and NRI dental patients
+dental/emergency-toothache-slot-holder | Emergency toothache slot holder and release system
+dermatology/clinical-photo-consistency-checker | Clinical photo consistency checker for skin clinics
+dermatology/biopsy-histopathology-report-tracker | Biopsy specimen and histopathology report tracker
+dermatology/monitoring-blood-test-before-refill-chaser | Blood test chaser before repeat skin prescriptions
+dermatology/phototherapy-session-logbook-assistant | Phototherapy session logbook assistant
+dermatology/patch-test-reading-window-scheduler | Patch test reading scheduler for dermatology
+dermatology/lesion-body-map-photo-matcher | Lesion photo matcher on a skin body map
+dermatology/compounded-cream-pharmacy-order-tracker | Compounded cream order tracker with the pharmacy
+dermatology/topical-routine-instruction-sheet-drafter | Morning and night skin routine sheet drafter
+dermatology/patient-sent-skin-photo-router | Router for skin photos patients send on WhatsApp
+dermatology/teledermatology-pre-consult-pack-collector | Pre-consult pack collector for teledermatology
+dermatology/acne-course-review-pack-preparer | Acne course review pack preparer
+dermatology/cryotherapy-wart-repeat-session-sequencer | Wart and cryotherapy repeat session sequencer
+dermatology/procedure-room-consultation-slot-balancer | Procedure room and consultation slot balancer
+dermatology/scalp-progress-comparison-sheet-builder | Scalp progress sheet builder for hair loss reviews
+dermatology/pharmacy-brand-substitution-query-handler | Pharmacy substitution query handler for skin scripts
+dermatology/biologic-injection-cold-chain-coordinator | Biologic injection and fridge stock coordinator
+dermatology/suture-removal-date-tracker | Suture removal and wound review date tracker
+dermatology/patch-allergen-product-ingredient-checker | Product ingredient checker against patch test results
+dermatology/between-visit-symptom-score-collector | Between-visit itch and symptom score collector
+dermatology/in-house-skin-scraping-result-board | Same-visit skin scraping result board
+dermatology/current-product-list-from-tube-photos | Current creams list built from tube photos
+dermatology/dermoscopy-image-filing-assistant | Dermoscopy image filing assistant
+cosmetic/injectable-batch-unit-traceability-recorder | Injectable batch and unit recorder
+cosmetic/toxin-vial-opened-time-wastage-log | Opened vial and wastage log for injectables
+cosmetic/laser-test-patch-gatekeeper | Laser test patch gatekeeper before full sessions
+cosmetic/pre-procedure-contraindication-screener | Pre-procedure screening form reader
+cosmetic/recent-tan-check-before-laser | Recent tan and sun check before laser visits
+cosmetic/laser-session-interval-guard | Laser session interval guard for packages
+cosmetic/consultation-to-itemised-quote-drafter | Consultation note to itemised quote drafter
+cosmetic/procedure-consent-version-checker | Procedure consent checker for aesthetic clinics
+cosmetic/before-after-photo-permission-gate | Before and after photo permission gate
+cosmetic/event-date-backwards-treatment-planner | Wedding date backwards planner for aesthetics
+cosmetic/laser-handpiece-shot-counter-monitor | Laser shot counter and consumable monitor
+cosmetic/unused-package-session-expiry-explainer | Unused package session and expiry assistant
+cosmetic/therapist-device-credential-roster-matcher | Therapist and device roster matcher
+cosmetic/hair-transplant-graft-tally-board | Hair transplant graft tally board
+cosmetic/injectable-two-week-review-scheduler | Injectable review window scheduler
+cosmetic/clinic-advert-claim-pre-check | Advert claim pre-check for aesthetic clinic posts
+cosmetic/gift-voucher-referral-credit-reconciler | Gift voucher and referral credit reconciler
+cosmetic/numbing-cream-prep-room-timer-board | Numbing time and prep room board
+cosmetic/reaction-complaint-case-file-assembler | Skin reaction complaint file assembler
+cosmetic/last-session-device-settings-sheet | Last session device settings sheet builder
+cosmetic/retail-skincare-replenishment-suggester | Retail skincare replenishment suggester
+cosmetic/laser-device-downtime-rebooking-planner | Laser breakdown rebooking planner
+physiotherapy/home-exercise-programme-adherence-log | Home exercise sender and adherence log
+physiotherapy/pre-session-pain-function-score-collector | Pain and function score collector before sessions
+physiotherapy/referral-slip-precaution-reader | Referral slip reader for physio precautions
+physiotherapy/post-surgical-protocol-milestone-tracker | Post-surgical rehab milestone tracker
+physiotherapy/approved-session-count-watcher | Approved session count watcher for physiotherapy
+physiotherapy/home-visit-route-planner | Home visit route planner for physiotherapists
+physiotherapy/modality-machine-bay-scheduler | Treatment bay and machine scheduler for physio
+physiotherapy/referring-surgeon-progress-report-drafter | Progress report drafter for referring surgeons
+physiotherapy/mid-course-dropout-detector | Mid-course drop-off detector for rehab plans
+physiotherapy/therapist-handover-summary-builder | Therapist handover summary builder
+physiotherapy/session-soap-note-drafter | Spoken SOAP note drafter for physio sessions
+physiotherapy/return-to-sport-criteria-compiler | Return to sport checklist compiler
+physiotherapy/group-class-suitability-waitlist | Group exercise class place and suitability manager
+physiotherapy/sports-team-injury-availability-sheet | Squad injury availability sheet for team physios
+physiotherapy/equipment-loan-return-tracker | Crutch and TENS unit loan tracker
+physiotherapy/hospital-ward-physio-list-builder | Daily ward physio list builder
+physiotherapy/therapist-continuity-preference-matcher | Therapist continuity and preference matcher
+physiotherapy/exercise-video-library-tagger | Exercise video library tagger for physio clinics
+physiotherapy/discharge-maintenance-plan-drafter | Discharge summary and maintenance plan drafter
+physiotherapy/range-of-motion-trend-chart-builder | Range of motion and strength trend builder
+physiotherapy/attendance-certificate-drafter | Physio attendance certificate drafter
+physiotherapy/workplace-ergonomic-report-drafter | Workplace ergonomic visit report drafter

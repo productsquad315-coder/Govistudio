@@ -1,0 +1,88 @@
+concrete/site-message-order-booking | Booking concrete orders from site calls and chats
+concrete/pour-truck-interval-planner | Truck interval planner for a continuous pour
+concrete/load-age-watcher | Load age watcher for concrete in transit
+concrete/cube-test-due-register | Cube test register that chases due dates
+concrete/cube-sampling-load-picker | Picking which loads get cubes cast
+concrete/cube-strength-drift-alert | Cube strength drift alert by mix
+concrete/aggregate-moisture-water-check | Moisture and batch water cross-check
+concrete/batch-weight-deviation-report | Batch weight deviation report per load
+concrete/delivery-challan-quantity-checker | Delivery challan quantity checker
+concrete/short-load-dispute-file | Short load dispute file assembler
+concrete/returned-concrete-logger | Returned concrete logger and disposition
+concrete/cement-tanker-slot-planner | Cement tanker slot planner for silos
+concrete/aggregate-truck-receipt-check | Aggregate truck receipt check at weighbridge
+concrete/transit-mixer-diesel-watch | Transit mixer diesel use watcher
+concrete/site-waiting-time-recorder | Site waiting time recorder for mixers
+concrete/day-before-pour-readiness-call | Day-before pour readiness check
+concrete/dispatch-release-contract-gate | Dispatch release gate for contract and credit
+concrete/mix-design-submittal-pack | Mix design submittal pack assembler
+concrete/specification-to-mix-matcher | Matching a project specification to plant mixes
+concrete/drum-buildup-tare-watcher | Drum build-up watcher using tare weights
+concrete/concrete-pump-allocator | Concrete pump allocation across the day
+concrete/pour-location-load-map | Mapping each load to the element it went into
+construction/site-diary-from-voice-notes | Site diary compiled from foreman voice notes
+construction/rfi-drafter-site-queries | RFI drafter for site queries
+construction/drawing-revision-distribution-check | Superseded drawing checker for site crews
+construction/subcontractor-running-bill-check | Subcontractor running bill checker
+construction/client-ra-bill-preparer | Client running account bill preparer
+construction/extra-work-variation-capture | Extra work capture from site instructions
+construction/material-indent-boq-check | Material indent check against BOQ
+construction/cement-steel-consumption-reconciliation | Cement and steel consumption reconciliation
+construction/three-week-lookahead-constraints | Constraint tracker for the three-week lookahead
+construction/delay-event-record-builder | Delay event record builder
+construction/snag-list-from-walkthrough | Snag list built from a flat walkthrough
+construction/permit-to-work-expiry-watch | Permit to work expiry watch
+construction/labour-muster-claim-check | Labour muster against subcontractor claims
+construction/equipment-hire-bill-check | Plant and equipment hire bill checker
+construction/inspection-request-readiness-check | Inspection request readiness checker
+construction/tender-obligation-extractor | Tender obligation and date extractor
+construction/subcontractor-quote-scope-levelling | Levelling subcontractor quotes for scope gaps
+construction/handover-dossier-assembler | Project handover dossier assembler
+construction/retention-money-release-tracker | Retention money release tracker
+construction/rain-affected-work-replanner | Replanning rain-affected site work
+construction/defect-liability-callout-triage | Defect liability callout triage
+construction/progress-meeting-action-chaser | Progress meeting action chaser
+manufacturing/non-conformance-report-drafter | Non-conformance report drafter
+manufacturing/shift-handover-note-builder | Shift handover note builder
+manufacturing/downtime-reason-coding | Downtime reason coding from operator notes
+manufacturing/work-order-shortage-check | Work order shortage check before release
+manufacturing/changeover-sequence-planner | Changeover sequence planner
+manufacturing/mill-test-certificate-checker | Mill test certificate checker
+manufacturing/gauge-calibration-lockout | Gauge calibration due and lockout
+manufacturing/customer-po-quote-mismatch | Customer PO against quotation checker
+manufacturing/job-shop-rfq-estimator | Job shop RFQ estimate drafter
+manufacturing/run-hour-maintenance-scheduler | Run-hour maintenance scheduler
+manufacturing/jobwork-material-return-tracker | Jobwork material return tracker
+manufacturing/scrap-rework-ledger | Scrap and rework ledger
+manufacturing/camera-defect-sorting-station | Camera defect sorting at the line
+manufacturing/cutting-tool-life-tracker | Cutting tool life tracker
+manufacturing/engineering-change-impact-finder | Engineering change impact finder
+manufacturing/carton-packing-verification | Carton packing verification before dispatch
+manufacturing/eight-d-complaint-assembler | 8D complaint file assembler
+manufacturing/open-purchase-order-expediter | Open purchase order expediter
+manufacturing/skill-matrix-operator-allocation | Operator allocation from the skill matrix
+manufacturing/work-instruction-drafter | Work instruction drafter from floor recordings
+manufacturing/first-article-inspection-report | First article inspection report builder
+manufacturing/order-promise-date-check | Promise date check for new sales orders
+building-materials/handwritten-order-list-reader | Reading contractors' handwritten order lists
+building-materials/sales-unit-conversion-check | Sales unit conversion checker
+building-materials/tile-shade-batch-matcher | Tile shade and batch matcher for reorders
+building-materials/paint-tint-recall-record | Paint tint recall for repeat orders
+building-materials/out-of-stock-substitute-finder | Out-of-stock substitute finder at the counter
+building-materials/contractor-dues-reminder | Contractor dues reminder system
+building-materials/supplier-price-list-updater | Supplier price list update checker
+building-materials/dealer-scheme-slab-tracker | Dealer scheme and slab tracker
+building-materials/inward-breakage-claim-recorder | Inward breakage claim recorder
+building-materials/delivery-vehicle-load-planner | Delivery vehicle load planner
+building-materials/goods-return-acceptance-check | Goods return acceptance check
+building-materials/dead-stock-ageing-finder | Dead stock finder with ageing
+building-materials/mixed-truckload-order-builder | Mixed truckload order builder
+building-materials/room-area-material-estimate | Material estimate from room measurements
+building-materials/door-hardware-schedule-kits | Door hardware schedule to packed kits
+building-materials/offcut-remnant-register | Offcut and remnant register
+building-materials/counter-day-end-reconciliation | Counter day-end reconciliation
+building-materials/product-warranty-claim-router | Warranty claim router for sold products
+building-materials/item-master-duplicate-cleaner | Item master duplicate cleaner
+building-materials/godown-picking-slip-sequencer | Godown picking slip sequencer
+building-materials/cement-bag-age-rotation | Cement bag age rotation in the godown
+building-materials/returnable-pallet-ledger | Returnable pallet and drum ledger

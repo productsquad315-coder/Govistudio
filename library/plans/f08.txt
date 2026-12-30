@@ -1,0 +1,88 @@
+legal/limitation-date-double-checker | A limitation date double-checker for litigators
+legal/conflict-name-screening-new-matters | Screening every party name before a matter opens
+legal/cause-list-watcher-firm-matters | A cause list watcher for the firm's own matters
+legal/registry-defect-notice-tracker | Turning registry objections into a fix list
+legal/court-order-direction-extractor | Pulling directions and dates out of court orders
+legal/paper-book-annexure-index-builder | Building the annexure index for a paper book
+legal/privilege-flagging-before-document-production | Flagging privileged material before production
+legal/witness-statement-contradiction-finder | Finding contradictions across witness accounts
+legal/contract-playbook-deviation-marker | Marking where a counterparty draft leaves playbook
+legal/defined-terms-cross-reference-checker | Checking defined terms and cross references
+legal/time-entry-reconstruction-from-activity | Rebuilding missed time entries from the day
+legal/prebill-client-billing-guideline-review | Reviewing prebills against client billing rules
+legal/matter-chronology-builder-from-documents | A chronology builder that cites every line
+legal/matter-closure-loose-ends-check | Checking loose ends before a file is closed
+legal/original-documents-custody-register | Tracking original documents in the firm's custody
+legal/retainer-balance-runway-alert | A retainer runway alert for fee earners
+legal/citation-existence-and-quote-checker | Checking citations and quotes before filing
+legal/precedent-bank-stale-clause-watch | Watching the precedent bank for stale clauses
+legal/disclosure-schedule-data-room-crosscheck | Crosschecking disclosures against the data room
+legal/out-of-scope-request-flagger | Flagging client requests outside the engagement
+legal/executed-copy-signature-packet-check | Checking signed copies page by page
+legal/scanned-post-to-matter-router | Routing the scanned post to the right matter
+accounting/bank-narration-ledger-code-suggester | Suggesting ledger codes from bank narrations
+accounting/suspense-item-client-query-drafter | Turning suspense items into clear client queries
+accounting/audit-pbc-request-chaser | Chasing the audit request list without nagging
+accounting/journal-entry-anomaly-screen | Screening journal entries before fieldwork
+accounting/audit-sample-selection-recorder | Selecting audit samples and recording why
+accounting/invoice-ledger-bank-vouching-matcher | A three-way vouching matcher for test of details
+accounting/balance-confirmation-reply-tracker | Tracking balance confirmations to a conclusion
+accounting/purchase-register-tax-statement-matcher | Matching purchase registers to the tax statement
+accounting/tax-notice-response-file-assembler | Assembling a response file for a tax notice
+accounting/capital-or-repair-posting-flag | Flagging repairs that look like capital spend
+accounting/payroll-input-variance-check | Checking payroll inputs before the run
+accounting/month-end-close-dependency-sequencer | Sequencing month-end close by what blocks what
+accounting/management-accounts-commentary-drafter | Drafting variance commentary that cites entries
+accounting/draft-accounts-tie-out-checker | Tying out draft financial statements
+accounting/disclosure-checklist-prefill-assistant | Pre-filling the disclosure checklist with evidence
+accounting/client-obligation-calendar-generator | Building each client's filing calendar
+accounting/beneficial-ownership-change-watch | Watching for ownership changes in KYC files
+accounting/receipt-photo-bookkeeping-intake | Turning receipt photos into draft entries
+accounting/accrual-prepayment-period-spotter | Spotting accruals and prepayments at cut-off
+accounting/intercompany-mismatch-pairing-tool | Pairing intercompany differences across a group
+accounting/engagement-hours-budget-burn-alert | Warning when a job is eating its hours budget
+accounting/signing-certificate-portal-access-tracker | Tracking signing certificates and portal access
+real-estate/lease-clause-extractor-abstracts | A lease clause extractor for abstracts
+real-estate/title-chain-gap-finder | Finding gaps in a chain of title papers
+real-estate/listing-area-and-detail-sanity-check | Sanity checking a listing before it goes live
+real-estate/duplicate-inventory-across-brokers | Merging the same flat listed by five people
+real-estate/buyer-brief-inventory-matcher | Matching buyer briefs to stock with reasons
+real-estate/site-visit-route-and-access-planner | Planning site visit routes around key access
+real-estate/post-visit-voice-feedback-capture | Capturing buyer feedback straight after a visit
+real-estate/unit-hold-expiry-manager | Managing unit holds that expire on their own
+real-estate/cost-sheet-quote-builder | Building cost sheets from the current price list
+real-estate/booking-name-mismatch-checker | Catching name mismatches in booking files
+real-estate/construction-milestone-demand-raiser | Raising demands when a construction stage is certified
+real-estate/channel-partner-lead-claim-checker | Settling which channel partner registered first
+real-estate/registration-appointment-readiness-check | Getting everyone ready for registration day
+real-estate/handover-snag-list-organiser | Organising snags from a flat handover
+real-estate/move-out-photo-condition-comparison | Comparing move-in and move-out photos
+real-estate/security-deposit-settlement-drafter | Drafting the security deposit settlement
+real-estate/tenant-repair-request-triage | Triaging tenant repair messages
+real-estate/common-area-charge-apportionment-check | Apportioning common area charges by lease
+real-estate/lease-event-window-radar | A radar for lock-ins, renewals and notice windows
+real-estate/rental-comparable-shortlist-builder | Shortlisting rental comparables with reasons
+real-estate/listing-authority-check-before-marketing | Checking authority to market before listing
+real-estate/resale-property-dues-collector | Finding unpaid dues before a resale
+education/substitute-teacher-period-allocator | Covering an absent teacher's periods
+education/absence-pattern-early-warning | An absence pattern flag for class teachers
+education/admission-age-and-class-eligibility-check | Checking age and class eligibility at admission
+education/question-paper-blueprint-checker | Checking a question paper against its blueprint
+education/question-bank-reuse-detector | Catching reused questions before a test
+education/answer-script-totalling-verifier | Verifying mark totals on answer scripts
+education/mock-test-mistake-pattern-mapper | Mapping mistake patterns after a mock test
+education/coaching-batch-placement-suggester | Suggesting coaching batches after an entrance test
+education/doubt-photo-faculty-router | Routing photographed doubts to the right faculty
+education/lecture-recording-topic-indexer | Indexing recorded lectures by topic
+education/syllabus-pace-tracker-lesson-logs | Tracking syllabus pace from lesson logs
+education/missed-homework-parent-digest | One evening digest of missed homework
+education/report-card-remark-drafter | Drafting report card remarks from evidence
+education/parent-circular-translation-and-read-check | Translating circulars and checking who read them
+education/parent-teacher-meeting-briefing-sheet | A one-page brief for each parent meeting
+education/student-pickup-authorisation-check | Checking who may collect a child at the gate
+education/bus-stop-allocation-planner | Allocating bus stops when addresses change
+education/field-trip-consent-roll | Building the trip roll from parent consents
+education/exam-seating-and-invigilation-planner | Planning exam seating with access needs
+education/school-certificate-request-preparer | Preparing bonafide and transfer certificates
+education/fee-concession-application-sorter | Sorting fee concession applications
+education/course-withdrawal-refund-worksheet | Working out a refund when a student withdraws

@@ -1,0 +1,99 @@
+dental-front-desk-opening-checklist | A dental front desk opening checklist for the first 30 minutes
+dental-toothache-phone-call-booking-script | Toothache calls: a phone script that books without diagnosing
+dental-walk-in-queue-rules | Walk-in patients at a dental clinic: queue rules that hold
+new-dental-patient-intake-form-fields | What a new dental patient form should ask, and why
+dental-front-desk-day-end-close | Closing a dental front desk: the ten-minute day-end routine
+chairside-to-front-desk-checkout-slip | The checkout handover from dental chair to front desk
+booking-notes-for-anxious-dental-patients | Booking anxious dental patients: what to note and pass on
+booking-childrens-dental-visits-front-desk | Booking a child's dental visit: questions for the front desk
+dental-treatment-cost-questions-on-phone | How to answer "how much is a root canal?" on the phone
+dental-receptionist-first-week-training | A first-week training plan for a new dental receptionist
+dental-appointment-length-table | Building an appointment length table for your dental chairs
+emergency-buffer-slots-dental-diary | Holding emergency slots in a dental diary without waste
+visiting-dental-consultant-day-scheduling | Scheduling a visiting orthodontist or implantologist day
+dental-running-late-protocol | When the dental chair runs late: who tells whom, and when
+dental-short-notice-waitlist | A short-notice list that can fill a cancelled dental chair
+dental-chair-turnover-task-split | Turning over a dental chair: who does what between patients
+root-canal-multi-sitting-booking | Booking root canal sittings as a series, not one at a time
+dental-morning-huddle-agenda | A morning huddle agenda built around the dental diary
+dental-chair-breakdown-plan | A dental chair or compressor fails mid-day: the desk plan
+dental-evening-weekend-slot-rules | Who gets the evening and Sunday dental slots
+dental-lab-prescription-slip-fields | The dental lab slip: fields that prevent a phone call
+crown-and-bridge-case-tracking-register | A crown and bridge tracking register your desk can trust
+booking-crown-fit-visits-around-lab-dates | Stop booking crown fits before the lab has delivered
+crown-shade-photo-handover | Shade selection records: getting colour to the lab intact
+dental-lab-remake-log | A crown remake log that shows where the fault starts
+temporary-crown-follow-up-list | Patients wearing temporary crowns: the list to check weekly
+monthly-dental-lab-bill-reconciliation | Reconciling the monthly dental lab bill case by case
+questions-to-ask-a-new-dental-lab | Questions to ask before sending cases to a new dental lab
+intraoral-scan-handoff-to-dental-lab | Sending intraoral scans to the lab without losing cases
+denture-stage-tracking-front-desk | Tracking denture cases through impressions, try-in and fit
+unfitted-crowns-sitting-in-the-drawer | Unfitted crowns in the drawer: how to clear and prevent them
+aligner-treatment-coordinator-checklist | What an aligner treatment coordinator actually tracks
+aligner-tray-delivery-and-issue-tracker | An aligner tray tracker from order to the patient's hand
+lost-aligner-and-refinement-admin | Lost trays and refinements: the admin path at your clinic
+aligner-consult-to-start-handoff | From aligner consultation to first tray without drop-offs
+missed-braces-adjustment-visits | Missed braces adjustment visits: a follow-up routine
+implant-case-stage-tracker | A stage tracker for implant cases that run for months
+implant-component-traceability-record | Implant lot numbers: a traceability record that works
+implant-surgery-day-readiness-check | The day-before readiness check for implant surgery
+implant-patients-lost-during-healing-gap | Keeping implant patients from vanishing during healing
+implant-case-file-consent-and-estimate | What belongs in an implant case file before surgery
+dentist-set-recall-intervals | Recall dates should be set at the chair, one patient at a time
+cleaning-a-dental-recall-list | Cleaning a dental recall list before anyone gets a message
+dental-recall-phone-call-scripts | Dental recall calls: scripts for the replies you will get
+unfinished-dental-treatment-plan-list | Finding dental treatment that was started and never finished
+school-holiday-dental-recall-planning | Planning children's dental recalls around school holidays
+day-after-extraction-call-routine | The day-after call following extractions and surgery
+dental-recall-numbers-worth-tracking | Four recall numbers a dental owner can check every month
+family-grouped-dental-recalls | One family, one phone: handling grouped dental recalls
+dental-camp-screening-follow-up | After a school or office dental camp: working the list
+dental-steriliser-cycle-log-columns | The steriliser cycle log: columns a dental clinic needs
+instrument-pouch-labelling-and-chair-record | Labelling instrument pouches so a load can be traced
+failed-steriliser-cycle-procedure | A steriliser cycle fails: the steps to write down now
+dental-handpiece-maintenance-log | A handpiece maintenance log that catches repeat faults
+dental-waterline-and-suction-cleaning-log | Waterline and suction cleaning: making the log honest
+dental-instrument-kit-count-lists | Instrument kit lists: counting sets before and after use
+sterilisation-room-one-way-layout | A one-way sterilisation room, even when the room is tiny
+sterilisation-record-monthly-self-check | A monthly self-check of your sterilisation paperwork
+dental-clinic-biomedical-waste-handover-log | Biomedical waste in a dental clinic: the handover log
+dental-xray-unit-paperwork-file | One file for your dental X-ray units and their paperwork
+written-dental-estimate-template | A written dental estimate patients can actually follow
+presenting-dental-estimates-after-consultation | Who explains the dental estimate, and where it happens
+revising-a-dental-estimate-mid-treatment | When the dental plan changes: revising an estimate fairly
+dental-instalments-linked-to-treatment-stages | Linking dental instalments to treatment stages
+overdue-dental-instalment-conversations | Asking for an overdue dental instalment without a scene
+orthodontic-advance-refund-and-transfer-terms | Braces advances: agreeing transfer and refund terms upfront
+dental-insurance-preauthorisation-file | Dental insurance pre-authorisation: assembling the file
+open-dental-estimates-follow-up | Following up dental estimates that are still undecided
+dental-discount-approval-rule | A discount rule for the dental front desk
+dental-consumables-minimum-stock-list | Setting minimum stock levels for dental consumables
+dental-material-expiry-shelf-rotation | Composites and cements: shelf rotation that stops expiry
+dental-tray-setup-restocking-routine | Tray setups and drawer restocking between dental patients
+checking-a-dental-supplier-delivery | Receiving a dental supplier delivery: what to check
+monthly-dental-stock-count-method | A monthly dental stock count that takes one short session
+implant-kit-and-stock-on-consignment | Implant stock held on approval: keeping the count straight
+consumable-use-per-dental-procedure | Estimating material use per dental procedure
+dental-equipment-service-calendar | A service calendar for dental equipment and contracts
+ready-to-add-a-second-dental-chair | Do you need a second dental chair? Check the diary first
+dental-assistant-chair-rota | Writing an assistant rota across several dental chairs
+opening-second-dental-branch-operations | Before the second dental branch opens: what to write down
+dental-records-across-two-branches | A patient visits your other branch: what must follow them
+dental-branch-weekly-review-sheet | A one-page weekly review for dental clinics with branches
+associate-dentist-mid-treatment-handover | Handing a half-finished dental case to another dentist
+moving-dental-stock-between-branches | Moving dental stock between branches without losing track
+standard-dental-procedure-names | One procedure list for every chair and every branch
+dental-chair-utilisation-measure | Measuring dental chair use without fooling yourself
+one-tooth-numbering-system-clinic-wide | Pick one tooth numbering system and use it everywhere
+charting-existing-planned-completed-work | Charting existing, planned and completed work separately
+filing-dental-xrays-and-clinical-photos | Filing dental X-rays and photos so they can be found
+same-day-dental-clinical-note-completion | Getting dental clinical notes finished the same day
+correcting-a-dental-record-entry | Correcting a wrong dental record entry the right way
+dental-record-copy-requests | A patient asks for their dental records: handling it
+dental-software-demo-script | A dental software demo script: make them show your Tuesday
+moving-dental-data-from-practo-ray | Moving off Practo Ray: what a dental clinic should verify
+paper-dental-charts-to-digital | Moving paper dental charts to software in sensible order
+ai-dental-front-desk-handoff-rules | AI at the dental front desk: what it must hand to a person
+testing-ai-receptionist-with-dental-calls | Test calls to run before an AI answers your dental phone
+voice-dictated-dental-notes-review | Dictated dental notes: the review step you cannot skip
+dental-software-internet-outage-plan | The internet is down: running a dental clinic for a day

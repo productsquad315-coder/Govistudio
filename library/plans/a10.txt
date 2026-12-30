@@ -1,0 +1,99 @@
+lead-response-rota-for-small-teams | Who answers new leads: a response rota for small teams
+web-enquiry-form-fields-sales-needs | Enquiry form fields your sales team will actually use
+follow-up-sequence-for-quiet-leads | A follow-up sequence for leads that go quiet
+five-minute-lead-qualification-call | The five-minute call that qualifies a new lead
+lost-lead-reason-codes | Lost lead reason codes that tell you what to fix
+sales-pipeline-stages-with-exit-rules | Sales pipeline stages with exit rules, not hopes
+duplicate-lead-records-merge-rules | Duplicate leads: how to stop them and how to merge
+marketing-to-sales-lead-handoff-agreement | The marketing to sales handoff, written on one page
+reactivating-lapsed-customers-from-your-list | How to reactivate lapsed customers without spamming
+asking-for-referrals-after-a-job | Asking for referrals: timing, wording and follow-through
+quote-template-scope-and-exclusions | A quote template that prevents scope arguments
+where-quotes-wait-turnaround-map | Why quotes go out late: map where they wait
+discount-approval-ladder-for-sales | A discount approval ladder your sales team can follow
+quote-follow-up-call-script | What to say when you call about a quote
+price-list-version-control | Price list version control for small sales teams
+quote-to-delivery-handover-checklist | Sales to delivery handover: a checklist for won jobs
+written-change-orders-for-extra-work | Change orders: getting extra work approved in writing
+proposal-section-library | Build a proposal library so quotes stop starting blank
+shared-inbox-ownership-rules | Shared inbox rules so two people never reply or none
+inbox-tagging-scheme-under-ten-tags | An inbox tagging scheme with fewer than ten tags
+first-reply-templates-that-move-things-forward | First reply templates that move a request forward
+complaint-handling-steps-and-log | Handling a complaint: steps, log fields and closure
+refund-request-decision-guide | Refund requests: a decision guide for front-line staff
+escalation-matrix-template-for-support | An escalation matrix template for a small support team
+response-time-targets-by-channel | Setting response time targets you can actually keep
+out-of-hours-auto-reply-wording | Out-of-hours auto-replies that set honest expectations
+handover-of-open-customer-cases-before-leave | Handing over open customer cases before leave
+checking-ai-drafted-customer-replies | Checking AI-drafted customer replies before sending
+customer-faq-from-sent-mail | Write your customer FAQ from the sent folder
+replying-to-an-angry-customer-email | How to reply to an angry customer email
+cutting-where-is-my-order-enquiries | Fewer "where is my order" messages: fix the gaps
+missed-call-callback-process | A missed call process that gets people called back
+business-phone-answering-script | A phone answering script for the first thirty seconds
+warm-call-transfer-without-repeating | Transferring calls so callers never start over
+voicemail-greeting-and-message-log | Voicemail that works: greeting, checks and message log
+phone-menu-design-for-small-business | Phone menus for small firms: fewer options, less rage
+call-recording-decisions-before-you-start | Call recording: decisions to make before switching on
+one-page-marketing-calendar | A one-page marketing calendar a small team can run
+campaign-link-naming-rules | Campaign link naming rules that keep reports readable
+email-list-hygiene-routine | A monthly email list hygiene routine
+content-approval-workflow-two-reviewers | Content approval without endless feedback rounds
+tracking-where-enquiries-come-from | Tracking where enquiries really come from
+customer-review-request-routine | A review request routine that does not pester
+landing-page-pre-launch-checklist | A pre-launch checklist for campaign landing pages
+brand-asset-folder-structure | A brand asset folder that stops wrong logos going out
+invoice-fields-that-prevent-payment-delays | Invoice details that stop payment being held up
+job-done-to-invoice-raised-trigger | Job finished, invoice not raised: closing the gap
+payment-reminder-message-sequence | Payment reminder messages from before due to overdue
+collections-call-promise-to-pay | Collections calls: getting a specific promise to pay
+disputed-invoice-process | A disputed invoice process that keeps cash moving
+customer-credit-limit-review | Setting and reviewing customer credit limits
+weekly-aged-receivables-review | A weekly aged receivables review in thirty minutes
+stop-supply-rules-for-overdue-accounts | Stop-supply rules for overdue accounts
+new-customer-billing-setup-checklist | New customer billing setup: ask before the first invoice
+credit-note-request-and-approval | Credit notes: who can raise them and why they matter
+monthly-bookkeeper-handoff-pack | The monthly handoff pack your bookkeeper wants
+receipt-capture-habit-for-teams | Getting staff to submit receipts the same day
+month-end-close-checklist-small-company | A month-end close checklist for a small company
+unknown-bank-transactions-reconciliation | Unknown bank transactions: clearing the suspense list
+owner-accountant-question-log | One question log for you and your accountant
+thirteen-week-cash-flow-forecast | How to run a thirteen-week cash flow forecast
+one-page-expense-policy | An expense policy that fits on one page
+petty-cash-float-rules | Petty cash rules that survive a count
+company-card-controls-checklist | Company card controls before you hand out cards
+software-subscription-renewal-audit | Audit your software subscriptions before they renew
+reimbursement-claim-workflow | Staff reimbursement claims from spend to payment
+vendor-bank-detail-change-check | Vendor bank detail changes: verify before you pay
+purchase-request-form-fields | A purchase request form people will fill in
+spending-approval-limits-table | A spending approval limits table and how to write it
+three-way-match-for-small-firms | Three-way matching without an accounts department
+supplier-onboarding-form | Supplier onboarding: what to collect before ordering
+comparing-supplier-quotes-like-for-like | Comparing supplier quotes like for like
+contract-renewal-register | A contract renewal register that warns you early
+goods-received-check-at-the-door | Checking deliveries at the door before you sign
+approvals-stuck-delegation-rules | Approvals stuck with one person: delegation rules
+job-description-from-first-ninety-days | Write a job description from the first ninety days
+application-screening-scorecard | A screening scorecard for job applications
+structured-interview-plan-small-panel | Plan a structured interview with a two-person panel
+candidate-update-message-templates | Candidate messages for every stage of hiring
+offer-accepted-to-day-one-checklist | From offer accepted to day one: what to arrange
+first-week-plan-for-a-new-hire | A first week plan that gets a new hire doing real work
+joiner-mover-leaver-access-checklist | Access checklist for joiners, movers and leavers
+leaver-handover-document-template | A handover document template for someone leaving
+leave-requests-and-cover-planning | Leave requests with cover planned, not assumed
+one-page-sop-template | A one-page SOP template with a worked example
+which-processes-to-document-first | Which processes to document first, and which to skip
+sop-owners-and-review-dates | Keeping SOPs current with owners and review triggers
+internal-knowledge-base-article-format | An internal knowledge base format people can scan
+screen-recording-to-written-procedure | Turn a screen recording into a written procedure
+capturing-knowledge-from-long-serving-staff | Capturing what long-serving staff know before it goes
+team-file-naming-convention | A file naming convention your team will follow
+meeting-agenda-built-around-decisions | Write meeting agendas around decisions
+action-log-that-gets-checked | An action log that gets checked, not just filled
+weekly-team-meeting-in-45-minutes | A 45-minute weekly team meeting with a fixed shape
+recurring-meeting-audit | Audit recurring meetings and cancel the dead ones
+weekly-owner-dashboard-few-numbers | A weekly owner dashboard with only a few numbers
+metric-definitions-sheet | A metric definitions sheet ends arguments over numbers
+monthly-report-commentary-that-helps | Monthly report commentary that says what to do
+spreadsheet-single-source-of-truth-rules | Rules for a spreadsheet the whole team relies on

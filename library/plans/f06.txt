@@ -1,0 +1,88 @@
+logistics/proof-of-delivery-exception-reader | Proof-of-delivery exception reader
+logistics/detention-claim-builder-gate-times | Detention claim builder from gate times
+logistics/freight-invoice-audit-against-rate-cards | Carrier freight invoice audit
+logistics/load-tender-email-intake | Load tender email intake into the TMS
+logistics/carrier-onboarding-document-checker | Carrier onboarding packet checker
+logistics/export-shipment-document-mismatch-checker | Commercial invoice and packing list mismatch checker
+logistics/driver-hours-feasibility-check-for-dispatch | Driver hours feasibility check before dispatch
+logistics/consignee-delivery-appointment-booking | Consignee delivery appointment booker
+logistics/shipment-status-enquiry-responder | Shipment status enquiry responder
+logistics/damaged-and-short-freight-claim-assembler | Over, short and damaged claim file assembler
+logistics/vehicle-defect-report-triage | Pre-trip vehicle defect report triage
+logistics/fuel-card-transaction-route-matcher | Fuel card transaction and GPS matcher
+logistics/reweigh-and-reclass-dispute-preparer | Reweigh and reclass charge dispute preparer
+logistics/reefer-temperature-excursion-reviewer | Reefer temperature excursion reviewer
+logistics/container-free-time-and-empty-return-watcher | Container free time and empty return watcher
+logistics/toll-charge-to-trip-matcher | Toll statement to trip matcher
+logistics/dangerous-goods-booking-completeness-checker | Dangerous goods booking completeness checker
+logistics/last-mile-address-correction-before-dispatch | Last mile address correction before loading
+logistics/driver-trip-settlement-preparer | Driver trip settlement preparer
+logistics/backhaul-load-suggestion-for-returning-trucks | Backhaul suggestion for returning trucks
+logistics/pallet-exchange-balance-reconciler | Pallet exchange balance reconciler
+logistics/inbound-trailer-dock-door-assignment | Inbound trailer dock door assigner
+wholesale/emailed-purchase-order-to-sales-order | Emailed purchase order to sales order entry
+wholesale/customer-part-number-cross-reference | Customer part number cross-reference matcher
+wholesale/backorder-substitute-item-suggester | Backorder substitute item suggester
+wholesale/supplier-price-file-change-loader | Supplier price file change loader
+wholesale/customer-short-payment-deduction-matcher | Short payment deduction matcher
+wholesale/supplier-rebate-accrual-tracker | Supplier rebate accrual tracker
+wholesale/credit-hold-release-briefing | Credit hold release briefing
+wholesale/supplier-order-acknowledgement-comparer | Supplier order acknowledgement comparer
+wholesale/dead-stock-review-list-builder | Dead stock review list builder
+wholesale/short-dated-lot-clearance-warning | Short-dated lot warning and clearance list
+wholesale/product-recall-lot-trace | Product recall lot trace
+wholesale/tender-line-item-matching | Tender and bid list line matcher
+wholesale/ship-and-debit-claim-preparer | Ship and debit claim preparer
+wholesale/goods-receiving-discrepancy-reader | Goods receiving discrepancy reader
+wholesale/return-authorisation-request-triage | Return authorisation request triage
+wholesale/lapsed-product-line-buying-alert | Lapsed product line alert for account reps
+wholesale/warehouse-short-pick-handler | Short pick exception handler
+wholesale/remittance-advice-cash-application | Remittance advice cash application
+wholesale/new-item-record-from-spec-sheets | New item record builder from spec sheets
+wholesale/replenishment-order-minimums-planner | Supplier minimum and freight allowance planner
+wholesale/copy-invoice-and-delivery-proof-requests | Accounts document request responder
+wholesale/order-cycle-cutoff-reminder | Route cut-off order reminder
+field-services/compressor-warranty-claim-preparer | Compressor warranty claim preparer
+field-services/after-hours-no-cooling-call-triage | After-hours heating and cooling call triage
+field-services/refrigerant-cylinder-usage-log | Refrigerant cylinder usage log assembler
+field-services/equipment-nameplate-photo-to-asset-record | Nameplate photo to asset record
+field-services/technician-notes-to-invoice-draft | Technician notes to invoice draft
+field-services/repair-or-replace-option-drafter | Repair or replace option sheet drafter
+field-services/replacement-part-identification-from-serial | Replacement part identifier
+field-services/maintenance-agreement-visit-scheduler | Maintenance agreement visit scheduler
+field-services/permit-and-inspection-status-tracker | Permit and inspection status tracker
+field-services/repeat-visit-callback-pattern-finder | Callback pattern finder
+field-services/supplier-bill-to-job-cost-allocator | Supplier bill to job cost allocator
+field-services/backflow-test-report-filing | Backflow test report filing
+field-services/drain-camera-inspection-report-writer | Drain camera inspection report writer
+field-services/electrical-panel-upgrade-photo-intake | Panel upgrade photo intake
+field-services/technician-skill-and-licence-dispatch-matcher | Technician skill and licence matcher
+field-services/truck-stock-replenishment-from-parts-used | Truck stock replenishment from parts used
+field-services/electrical-test-sheet-completeness-checker | Electrical test sheet completeness checker
+field-services/manufacturer-equipment-registration-filer | Equipment registration filer
+field-services/monitored-equipment-alarm-triage | Monitored equipment alarm triage
+field-services/property-manager-spend-limit-watcher | Not-to-exceed limit watcher
+field-services/electrical-drawing-symbol-takeoff | Electrical drawing symbol takeoff
+field-services/technician-timesheet-and-job-reconciler | Technician timesheet reconciler
+automotive/vehicle-identity-and-history-intake | Vehicle identity and history intake
+automotive/spoken-inspection-to-vehicle-health-report | Spoken inspection to vehicle health report
+automotive/declined-work-follow-up | Declined work follow-up
+automotive/repair-estimate-labour-line-drafter | Estimate labour line drafter
+automotive/parts-supplier-quote-comparison | Parts supplier quote comparison
+automotive/collision-repair-supplement-builder | Collision repair supplement builder
+automotive/damage-photo-estimate-intake-sorter | Damage photo intake sorter
+automotive/warranty-replaced-part-retention-tracker | Warranty replaced part retention tracker
+automotive/service-contract-authorisation-packet | Service contract authorisation packet
+automotive/seasonal-tyre-storage-tracker | Seasonal tyre storage tracker
+automotive/core-return-credit-tracker | Core return credit tracker
+automotive/open-recall-check-at-booking | Open recall check at booking
+automotive/workshop-bay-and-technician-scheduler | Workshop bay and technician planner
+automotive/parts-delay-promise-time-watcher | Promise time watcher for delayed parts
+automotive/car-wash-membership-billing-queries | Car wash membership billing query handler
+automotive/roadside-breakdown-tow-dispatch-intake | Breakdown and tow call intake
+automotive/courtesy-car-loan-booking | Courtesy car booking and handover
+automotive/invoice-explanation-before-collection | Pre-collection invoice explainer
+automotive/sublet-work-status-tracker | Sublet work tracker
+automotive/intermittent-fault-symptom-interview | Intermittent fault symptom interview
+automotive/body-shop-paint-materials-reconciler | Paint and materials reconciler
+automotive/after-hours-key-drop-intake | After-hours key drop intake

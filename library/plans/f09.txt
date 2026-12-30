@@ -1,0 +1,88 @@
+sales/lost-deal-reason-coder | Lost-deal reason coder for honest pipeline reviews
+sales/discount-request-approval-router | Discount request router with a margin floor check
+sales/rfq-line-item-catalogue-matcher | RFQ line matcher from customer lists to your SKUs
+sales/purchase-order-quote-mismatch-checker | Purchase order checker against the quote you sent
+sales/sales-call-promise-extractor | Sales call promise extractor for spoken commitments
+sales/tender-bid-no-bid-screener | Tender screener for bid or no-bid decisions
+sales/security-questionnaire-answer-drafter | Security questionnaire drafter from approved answers
+sales/customer-redline-deviation-flagger | Redline flagger for customer changes to your terms
+sales/expiring-quote-reprice-checker | Expiring quote checker for stale costs and stock
+sales/sales-to-delivery-handover-brief | Sales to delivery handover brief builder
+sales/reseller-deal-registration-conflict-checker | Deal registration conflict checker for resellers
+sales/champion-job-change-watcher | Champion departure watcher for open and won accounts
+sales/contract-renewal-notice-window-tracker | Renewal notice window tracker built from contracts
+sales/repeat-order-gap-detector | Reorder gap detector for accounts that go quiet
+sales/commission-statement-discrepancy-checker | Commission statement checker before payout
+sales/forecast-commit-evidence-checker | Forecast commit checker that asks for evidence
+sales/trial-account-stall-detector | Trial stall detector that names the blocked step
+sales/inbound-enquiry-owner-assignment | Enquiry owner matcher for territories and accounts
+sales/quote-missing-item-checker | Quote completeness checker for forgotten items
+sales/trade-credit-application-precheck | Trade credit application pre-checker
+sales/first-meeting-account-brief-builder | First meeting account brief with sources shown
+sales/sample-request-outcome-tracker | Sample request tracker that records what happened
+marketing/product-claim-substantiation-checker | Marketing claim checker against your evidence file
+marketing/search-term-negative-keyword-reviewer | Search term reviewer for negative keywords
+marketing/ad-landing-page-match-checker | Ad and landing page mismatch checker
+marketing/campaign-link-tagging-checker | Campaign link tag builder and checker
+marketing/testimonial-permission-tracker | Testimonial permission tracker for customer quotes
+marketing/customer-language-phrase-miner | Customer phrase miner for sales copy
+marketing/ageing-web-page-refresh-finder | Ageing page finder for website refresh work
+marketing/product-feed-rejection-fixer | Product feed rejection fixer for shopping listings
+marketing/trade-show-lead-note-merger | Trade show badge scan and booth note merger
+marketing/email-bounce-suppression-sorter | Email bounce sorter and suppression list keeper
+marketing/cross-team-send-collision-guard | Send collision guard across marketing and sales email
+marketing/dealer-brand-usage-checker | Dealer and franchisee brand usage checker
+marketing/competitor-pricing-page-watcher | Competitor page watcher that reports real changes
+marketing/creator-deliverable-verifier | Creator deliverable checker before payment
+marketing/how-did-you-hear-answer-coder | "How did you hear about us" answer coder
+marketing/webinar-question-follow-up-sorter | Webinar question sorter for follow-up
+marketing/spec-sheet-listing-copy-drafter | Listing copy drafter from supplier spec sheets
+marketing/translation-glossary-consistency-checker | Translation checker for product terms
+marketing/ad-creative-fatigue-monitor | Ad fatigue monitor that separates causes
+marketing/business-listing-hours-consistency-checker | Business listing checker for hours and addresses
+marketing/co-op-advertising-claim-checker | Co-op advertising claim checker for dealer refunds
+marketing/promotion-stock-clash-checker | Promotion calendar checker against stock and staff
+customer-service/refund-request-policy-checker | Refund request checker against written policy
+customer-service/warranty-claim-evidence-triage | Warranty claim triage from serials and photos
+customer-service/incident-ticket-clustering | Ticket clustering that spots one shared fault
+customer-service/support-reply-quality-reviewer | Support reply reviewer against a QA scorecard
+customer-service/help-article-gap-finder | Help article gap finder from solved tickets
+customer-service/repeat-contact-escalation-flagger | Repeat contact flagger before a complaint escalates
+customer-service/damaged-delivery-photo-assessor | Damaged delivery photo assessor for claims
+customer-service/return-reason-defect-coder | Return reason coder that informs product fixes
+customer-service/response-deadline-breach-predictor | Ticket deadline predictor for service targets
+customer-service/open-ticket-shift-handover | Shift handover summary for open tickets
+customer-service/order-status-question-responder | Where is my order responder with carrier checks
+customer-service/cancellation-request-handler | Cancellation request handler that does not stall
+customer-service/complaint-register-builder | Complaint register builder from every channel
+customer-service/account-change-request-verifier | Account change request checker against takeover
+customer-service/spare-part-photo-identifier | Spare part identifier from customer photos
+customer-service/goodwill-credit-limit-checker | Goodwill credit checker for agent offers
+customer-service/reopened-ticket-reply-classifier | Closed ticket reply classifier for reopens
+customer-service/support-conversation-translation-bridge | Translation bridge for support conversations
+customer-service/public-review-reply-drafter | Public review reply drafter with fact checks
+customer-service/technician-visit-necessity-screener | Visit screener: remote fix or technician
+customer-service/unexpected-charge-explainer | Unexpected charge explainer for billing queries
+customer-service/vulnerable-customer-signal-flagger | Vulnerable customer signal flagger for agents
+voice-and-messaging/voicemail-urgency-sorter | Voicemail sorter by urgency and owner
+voice-and-messaging/spoken-intent-call-router | Spoken intent call router to replace keypad menus
+voice-and-messaging/delivery-window-confirmation-caller | Delivery window confirmation caller
+voice-and-messaging/whatsapp-order-capture | WhatsApp order capture into sales orders
+voice-and-messaging/field-voice-note-job-record | Field voice note to job record converter
+voice-and-messaging/call-recording-card-redaction | Call recording redaction for card numbers
+voice-and-messaging/text-opt-out-reply-handler | Opt-out reply handler beyond the word STOP
+voice-and-messaging/message-template-rejection-precheck | Message template pre-checker before submission
+voice-and-messaging/callback-queue-scheduler | Callback queue scheduler for busy phone lines
+voice-and-messaging/call-wrap-up-note-writer | Call wrap-up note writer for agents
+voice-and-messaging/work-group-chat-action-extractor | Work group chat action and decision extractor
+voice-and-messaging/inbound-nuisance-call-screener | Nuisance call screener for a business line
+voice-and-messaging/spoken-detail-readback-verifier | Read-back checker for names and numbers on calls
+voice-and-messaging/messaging-reply-window-manager | Reply window manager for business chat
+voice-and-messaging/lone-worker-check-in-monitor | Lone worker check-in monitor by text
+voice-and-messaging/photo-fault-report-intake | Photo fault report intake over chat
+voice-and-messaging/payment-promise-reminder-caller | Payment reminder caller that records promises
+voice-and-messaging/shift-cover-text-broadcaster | Shift cover broadcaster by text message
+voice-and-messaging/caller-language-detector | Caller language detector and handoff
+voice-and-messaging/warm-transfer-summary-generator | Transfer summary so callers do not repeat
+voice-and-messaging/disruption-broadcast-reply-triage | Disruption broadcast reply sorter
+voice-and-messaging/recycled-number-detector | Changed and recycled phone number detector

@@ -1,0 +1,99 @@
+gp-token-queue-walk-ins-and-bookings | Running a GP token queue with walk-ins and bookings
+planning-the-evening-rush-at-family-clinic | Planning the evening rush at a family clinic
+linking-family-members-in-gp-records | Linking family members without mixing their records
+medical-certificate-requests-front-desk | Medical certificate requests: a front desk routine
+repeat-prescription-requests-gp-desk | Handling repeat prescription requests at a GP clinic
+gp-home-visit-request-handling | Home visit requests: what to capture before you say yes
+closing-the-loop-on-gp-referrals | Closing the loop on referrals from a GP clinic
+making-sure-every-lab-report-is-seen | Making sure every lab report gets a doctor's eyes
+fever-season-surge-plan-for-clinics | A fever season surge plan for a small clinic
+locum-doctor-handover-pack | The handover pack a locum doctor needs on day one
+family-clinic-opening-closing-checklist | Opening and closing checklist for a family clinic
+adult-vaccination-recall-general-practice | Running adult vaccine recalls in a general practice
+dressing-and-injection-room-queue | Keeping the dressing and injection room in order
+pre-employment-medical-batch-scheduling | Scheduling pre-employment medicals in batches
+weekly-paediatric-vaccination-due-list | How to run a weekly vaccination due list
+transfer-in-vaccine-card-reconciliation | Entering an old vaccine card for a new child patient
+paediatric-vaccine-fridge-batch-log | Vaccine fridge and batch log for a child clinic
+growth-records-admin-paediatric-clinic | Keeping growth records clean enough to chart
+newborn-first-visit-registration | Registering a newborn: what the desk should capture
+sibling-and-twin-appointment-booking | Booking siblings and twins without chaos
+school-health-form-season-paediatrics | Getting through school health form season
+guardian-permissions-separated-parents | Who can book, collect and hear: guardians at the desk
+sick-and-well-child-waiting-separation | Separating sick and well children in a small clinic
+vaccine-reminder-messages-for-parents | Vaccine reminder messages parents act on
+rebooking-postponed-child-vaccinations | When a vaccine is postponed: keep it on the list
+society-vaccination-camp-operations | Running a vaccination camp at a school or society
+teenage-patient-privacy-front-desk | Teenage patients and privacy at the front desk
+orthopaedic-cast-follow-up-register | A cast register so no plaster is forgotten
+orthopaedic-post-op-follow-up-calendar | Building a post-operative follow-up calendar in ortho
+suture-removal-booking-workflow | Booking suture removal before the patient leaves
+orthopaedic-implant-record-log | An implant log you can search years later
+xray-before-review-sequencing | Getting the X-ray done before the ortho review
+plaster-room-workflow-and-supplies | Plaster room workflow: supplies, slots and handoffs
+ortho-to-physiotherapy-handoff | Handing patients from orthopaedics to physiotherapy
+arthroscopy-day-care-logistics | Day-care arthroscopy: the logistics checklist
+implant-vendor-coordination-before-surgery | Coordinating the implant vendor before surgery day
+fracture-walk-ins-at-reception | Fracture walk-ins: what reception does first
+brace-and-crutch-lending-register | Lending braces, crutches and walkers without losses
+orthopaedic-injection-course-scheduling | Scheduling a course of joint injections
+antenatal-visit-schedule-tracker | An antenatal visit tracker that survives real life
+missed-antenatal-visit-follow-up | Following up a missed antenatal visit
+expected-delivery-month-list-obstetrics | Using a due-month list to plan the obstetric diary
+antenatal-scan-booking-coordination | Coordinating antenatal scans with an outside centre
+delivery-hospital-handover-file | The delivery file: what travels to the hospital
+postnatal-follow-up-and-paediatric-handoff | Postnatal follow-up and the handoff to paediatrics
+discreet-communication-gynaecology-clinic | Discreet calls and messages in a gynaecology clinic
+chaperone-cover-gynaecology-opd | Making sure a chaperone is there when needed
+obstetric-scan-statutory-paperwork-desk | Keeping scan room paperwork complete every day
+screening-result-recall-gynaecology | Tracking cervical screening results and recalls
+contraceptive-device-review-recall | Recalling patients for device reviews and replacements
+antenatal-class-batch-administration | Organising antenatal classes by due month
+labour-night-call-log | The night call log for an obstetric practice
+obstetrician-called-away-opd-delays | When the obstetrician leaves OPD for a delivery
+stopping-reminders-after-pregnancy-loss | Stopping pregnancy reminders after a loss
+ivf-cycle-coordination-board | An IVF cycle board the whole team can read
+ivf-monitoring-scan-morning-block | Running the early morning follicle scan block
+partner-scheduling-in-fertility-treatment | Scheduling both partners in fertility treatment
+ivf-consent-form-tracking | Tracking IVF consents before each step
+ivf-timed-injection-confirmation-calls | Confirming timed injection instructions were received
+egg-retrieval-day-logistics | Egg retrieval day: who does what, hour by hour
+embryo-storage-renewal-reminders | Managing embryo storage renewals without surprises
+cancelled-ivf-cycle-admin-workflow | When a cycle is cancelled: the admin that follows
+fertility-result-day-communication | Planning how fertility results reach couples
+outstation-ivf-patient-coordination | Coordinating IVF patients who travel from out of town
+first-fertility-consultation-intake | What to collect before a first fertility consultation
+semen-sample-collection-desk-process | A dignified process for semen sample collection
+fertility-injection-medicine-pickup | Getting cycle medicines to patients on time
+ecg-and-echo-referral-tracking | Tracking ECG and echo referrals to completion
+echo-room-slot-planning | Planning echo room slots around real scan types
+ecg-to-doctor-review-handoff | From ECG machine to doctor review without gaps
+stress-test-day-booking-and-prep | Booking stress tests so patients arrive prepared
+holter-monitor-lending-log | A Holter lending log: devices out and due back
+cardiac-follow-up-recall-register | A recall register for long-term heart patients
+after-discharge-cardiac-follow-up-booking | Booking follow-ups after a cardiac hospital stay
+home-bp-reading-submissions | Collecting home BP readings without losing them
+chest-pain-walk-in-reception-protocol | Reception protocol when someone reports chest pain
+outside-cardiac-records-intake | Taking in outside cardiac reports, films and discs
+surgical-fitness-clearance-requests | Managing pre-surgery cardiac clearance requests
+diabetes-quarterly-recall-register | A recall register for diabetes reviews
+annual-diabetes-review-coordination | Coordinating the annual diabetes review in one visit
+fasting-sample-morning-flow | Running the fasting and post-meal sample morning
+glucose-log-collection-from-patients | Getting glucose logs before the consultation
+thyroid-recheck-recall-list | Keeping thyroid rechecks from drifting
+educator-and-dietitian-slot-chaining | Chaining doctor, educator and dietitian slots
+lapsed-chronic-patient-reactivation | Calling back chronic patients who stopped coming
+glucose-sensor-fitting-appointments | Running glucose sensor fitting and download visits
+ureteric-stent-removal-date-register | A stent register: every insertion needs a removal date
+uroflowmetry-full-bladder-queue | Queueing uroflowmetry when bladders set the pace
+catheter-change-schedule-tracking | Tracking catheter change dates for home patients
+day-care-cystoscopy-list-planning | Planning a day-care cystoscopy list
+lithotripsy-session-coordination | Coordinating stone lithotripsy sessions and reviews
+mens-health-discreet-clinic-communication | Discreet handling of men's health appointments
+urology-biopsy-report-follow-up | Chasing biopsy reports and booking the discussion
+prostate-review-recall-urology | Running recalls for long-term prostate patients
+bladder-diary-collection-urology | Getting bladder diaries filled in and returned
+returning-missed-calls-at-family-clinic | Returning missed calls at a family clinic
+diabetes-screening-camp-follow-up | Following up people from a sugar screening camp
+next-day-call-after-urology-day-procedure | The next-day call after a urology day procedure
+gynaecology-minor-procedure-day-planning | Planning a minor gynaecology procedure day

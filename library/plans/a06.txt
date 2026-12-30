@@ -1,0 +1,109 @@
+# file 01: choosing and switching software
+clinic-software-shortlist-from-one-working-day | Shortlist clinic software using one working day
+demo-questions-for-clinic-management-software | Questions to ask at a clinic software demo
+what-to-check-before-migrating-clinic-software | What to check before migrating clinic software
+clinic-software-switch-week-plan | A week-by-week plan for switching clinic software
+running-old-and-new-clinic-software-in-parallel | Should you run old and new software in parallel?
+opening-balances-when-changing-clinic-software | Opening balances when you change clinic software
+duplicate-patient-records-cleanup-routine | Cleaning duplicate patient records before they spread
+clinic-software-contract-exit-clauses | Contract clauses that decide how you can leave
+training-clinic-staff-on-new-software | Training clinic staff on new software by role
+clinic-software-trial-scorecard | A trial-week scorecard for clinic software
+# file 02: named competitors and data
+practo-ray-alternatives-how-to-compare | Practo Ray alternatives: how to compare them
+kivihealth-alternatives-what-to-test | KiviHealth alternatives: what to test first
+export-data-from-practo-ray | How to export your clinic data from Practo Ray
+checking-a-practo-ray-export-before-import | Checking a Practo Ray export before you import it
+leaving-practo-ray-and-your-online-listing | Leaving Practo Ray: what about your online listing?
+practo-ray-stay-or-switch-diagnosis | Stay on Practo Ray or switch? Diagnose first
+getting-your-data-out-of-kivihealth | Getting your data out of KiviHealth: what to ask
+practo-ray-vs-kivihealth-questions-for-both | Practo Ray vs KiviHealth: ask both these
+paper-registers-to-clinic-software | Moving from paper registers to clinic software
+excel-patient-list-import-preparation | Preparing an Excel patient list for import
+# file 03: front desk
+clinic-system-down-fallback-plan | What the front desk does when the system is down
+front-desk-opening-checklist-clinic | A front desk opening checklist for clinics
+end-of-day-closing-routine-for-clinics | The end-of-day close: cash, UPI and open visits
+front-desk-shift-handover-note | A front desk shift handover note that works
+walk-ins-and-appointments-one-queue | Walk-ins and appointments in one queue
+when-the-doctor-runs-late-script | When the doctor runs late: who tells whom
+patient-registration-fields-worth-asking | Which registration fields are worth asking for
+missed-call-recovery-for-clinics | Recovering missed calls at a busy clinic desk
+phone-call-triage-rules-front-desk | What the front desk may answer and must pass on
+no-show-handling-without-arguments | Handling no-shows without arguing at the desk
+waitlist-to-fill-cancelled-slots | Filling cancelled slots from a waitlist
+# file 04: WhatsApp
+clinic-whatsapp-shared-number-rules | Rules for a shared clinic WhatsApp number
+appointment-reminder-message-templates-clinic | Appointment reminder messages you can copy
+whatsapp-consent-and-opt-out-at-clinics | Asking permission to message patients on WhatsApp
+sending-reports-on-whatsapp-safely | Sending reports on WhatsApp without mix-ups
+after-hours-whatsapp-replies-clinic | What your clinic should reply after hours
+payment-reminder-messages-clinic | Payment reminder messages that stay polite
+whatsapp-complaints-from-patients | When a patient complains on WhatsApp
+moving-patient-chats-off-personal-phones | Moving patient chats off staff personal phones
+clinic-closed-day-broadcast-message | Telling booked patients the clinic is closed
+# file 05: GST invoicing
+clinic-gst-invoice-workflow | A clinic invoicing workflow from visit to receipt
+gst-questions-to-ask-your-accountant-clinic | GST questions a clinic should take to its accountant
+credit-notes-and-cancelled-clinic-bills | Cancelled bills, credit notes and refunds
+clinic-item-master-and-price-list | Building a clean service and price list
+advance-payments-and-receipts-in-clinics | Handling advances: receipt now, invoice later
+monthly-accountant-handover-pack-clinic | The monthly pack to send your accountant
+corporate-and-company-billing-for-clinics | Billing a company for its employees' visits
+# file 06: instalments and collections
+instalment-plan-terms-to-put-in-writing | What to write into a patient instalment plan
+clinic-dues-ageing-review-weekly | A weekly review of patient dues by age
+collecting-balances-before-patient-leaves | Asking for payment before the patient walks out
+discount-approval-rules-clinic | Who can give a discount, and how it is recorded
+cash-handling-controls-small-clinic | Cash controls for a small clinic
+upi-payment-matching-at-clinic-desk | Matching UPI and card payments to the right bill
+package-payments-and-unused-sessions | Packages: tracking paid sessions not yet used
+writing-off-old-patient-dues | When to write off old patient dues
+# file 07: insurance, inventory and pharmacy
+insurance-claim-file-checklist-clinic | The claim file checklist before you submit
+tracking-pre-authorisation-requests | Tracking pre-authorisation requests to an answer
+rejected-insurance-claims-log | Keeping a log of rejected and queried claims
+claim-settlement-reconciliation-clinic | Reconciling claim payments against what you billed
+explaining-patient-share-before-treatment-insurance | Explaining what insurance may not cover
+clinic-consumables-reorder-levels | Setting reorder levels for clinic consumables
+monthly-stock-count-routine-clinic | A monthly stock count that takes one sitting
+expiry-date-control-clinic-store | Controlling expiry dates in a small store
+purchase-orders-and-goods-received-clinic | Purchase order, delivery, bill: the three-way check
+supplier-comparison-for-clinics | Judging suppliers beyond the unit price
+# file 08: pharmacy, staff, audit
+in-house-dispensing-counter-workflow | Running a small dispensing counter in your clinic
+stock-used-in-procedures-tracking | Tracking stock used up during procedures
+clinic-staff-roster-building | Building a clinic roster around peak hours
+leave-and-backup-cover-clinic-staff | Planning leave and backup cover in a small team
+visiting-consultant-scheduling-and-payout | Visiting consultants: slots, payouts and records
+clinic-software-roles-and-permissions | Who should see what in clinic software
+staff-exit-access-removal-checklist | When a staff member leaves: the access checklist
+shared-logins-why-and-how-to-stop | Ending shared logins at the front desk
+clinic-audit-log-monthly-review | What to look for in a monthly audit log review
+two-factor-sign-in-rollout-clinic | Rolling out two-factor sign-in to clinic staff
+# file 09: DPDP, breach, portal
+dpdp-patient-data-inventory-clinic | Listing where your patient data actually sits
+dpdp-consent-records-at-registration | Recording consent at registration, purpose by purpose
+patient-data-access-request-handling | Handling a patient's request for their records
+patient-data-correction-and-erasure-requests | When a patient asks you to correct or erase data
+verifying-who-is-asking-for-records | Checking who is asking before you share records
+clinic-data-breach-register-what-to-record | What to record in a clinic breach register
+lost-phone-or-wrong-recipient-first-hour | Sent to the wrong person: the first hour
+clinic-vendor-data-questions | Data questions to put to every clinic vendor
+patient-portal-launch-checklist | Launching a patient portal without extra calls
+online-booking-rules-for-clinic-portal | Rules to set before you open online booking
+# file 10: reports, opening, second branch, AI
+owner-daily-numbers-clinic | The daily figures a clinic owner should see
+monthly-clinic-owner-review-meeting | Running a monthly clinic review in one hour
+collections-versus-billing-report | Billed, collected and due: read them separately
+opening-a-clinic-operations-checklist | Opening a clinic: the operations checklist
+second-branch-readiness-check | Are you ready for a second clinic branch?
+what-to-standardise-across-clinic-branches | What to standardise across branches
+moving-patients-between-branches-records-dues | When one patient visits two of your branches
+ai-assistant-tasks-for-clinic-front-desk | What an AI assistant can do at a clinic desk
+checking-ai-patient-summaries | Checking an AI patient summary before trusting it
+voice-commands-in-a-clinic-setting | Using voice commands in a busy clinic
+piloting-ai-in-a-clinic | Piloting an AI assistant in one clinic task
+clinic-data-backup-and-export-routine | Keeping your own export of clinic records
+patient-source-tracking-clinic | Finding out where your patients come from
+follow-up-recall-list-routine | Working the follow-up list every week

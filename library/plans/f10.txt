@@ -1,0 +1,88 @@
+finance/ai-bank-statement-line-matcher | A bank-line matcher that explains every match
+finance/supplier-statement-reconciliation-assistant | Supplier statement reconciliation assistant
+finance/purchase-order-receipt-invoice-match-checker | Three-way match checker for orders, receipts and bills
+finance/duplicate-supplier-payment-catcher | Catching duplicate supplier payments before release
+finance/supplier-bank-detail-change-verifier | Verifying supplier bank detail change requests
+finance/remittance-advice-cash-allocator | Allocating customer receipts from remittance advices
+finance/overdue-invoice-follow-up-drafter | Overdue invoice follow-ups that check the facts first
+finance/customer-short-payment-reason-classifier | Sorting customer short payments by reason
+finance/staff-expense-claim-policy-checker | Expense claim checker that reads the receipt and policy
+finance/petty-cash-voucher-digitiser | Turning petty cash vouchers into a reconciled log
+finance/month-end-accrual-candidate-finder | Finding missing accruals before month end closes
+finance/month-end-close-task-chaser | A month-end close chaser that follows dependencies
+finance/weekly-payment-run-proposal-builder | Building the weekly payment run proposal
+finance/customer-credit-limit-review-assistant | Customer credit limit reviews with evidence attached
+finance/intercompany-balance-mismatch-finder | Finding why intercompany balances do not agree
+finance/budget-variance-commentary-drafter | Drafting budget variance notes from the ledger
+finance/fixed-asset-versus-repair-sorter | Sorting purchases into asset or repair for review
+finance/missing-card-receipt-chaser | Chasing missing company card receipts
+finance/payment-gateway-settlement-reconciler | Reconciling payment gateway settlements to orders
+finance/purchase-register-supplier-filing-matcher | Matching your purchase register to supplier filings
+finance/audit-sample-evidence-collector | Collecting evidence for audit sample requests
+finance/suspense-account-item-investigator | Clearing items parked in the suspense account
+people/shift-swap-request-rule-checker | Checking shift swap requests before a manager sees them
+people/leave-request-team-clash-checker | Leave requests checked for team cover clashes
+people/attendance-exception-resolver | Resolving missed punches before payroll cut-off
+people/monthly-payroll-change-collector | Collecting payroll changes into one checked sheet
+people/payslip-query-explainer | Explaining why this month's payslip changed
+people/training-certificate-expiry-tracker | Tracking training certificates before they lapse
+people/team-skills-matrix-updater | Keeping a team skills matrix current from evidence
+people/probation-review-evidence-pack | Preparing probation reviews before the date passes
+people/interview-slot-coordinator | Coordinating interview slots across busy panels
+people/offer-letter-drafter-from-approved-terms | Drafting offer letters only from approved terms
+people/employee-exit-clearance-tracker | Tracking exit clearance until every item closes
+people/staff-licence-document-expiry-watch | Watching licence and permit expiry for staff
+people/policy-acknowledgement-follow-up | Following up on unread policy changes
+people/hr-request-inbox-router | Routing the HR inbox without reading too much
+people/job-description-drafter-from-manager-interview | Drafting a job description from a manager interview
+people/employment-verification-letter-preparer | Preparing employment verification letters on request
+people/training-needs-request-consolidator | Merging training requests into one annual plan
+people/course-feedback-theme-summariser | Summarising training feedback into changes
+people/timesheet-project-code-assigner | Assigning project codes to vague timesheet entries
+people/overtime-request-pre-checker | Pre-checking overtime requests against the roster
+people/role-change-access-review | Updating system access when someone changes role
+people/exit-interview-theme-tracker | Tracking themes across exit interviews carefully
+procurement/supplier-quote-normaliser | A supplier quote normaliser for like-for-like comparison
+procurement/purchase-requisition-completeness-checker | Catching incomplete purchase requisitions early
+procurement/spend-approval-router | Routing purchase approvals to the right person
+procurement/contract-renewal-notice-watcher | Watching contract renewal and notice dates
+procurement/supplier-onboarding-document-collector | Collecting new supplier documents without chasing by hand
+procurement/purchase-order-acknowledgement-checker | Checking supplier order acknowledgements line by line
+procurement/supplier-delivery-date-chaser | Chasing delivery dates on open purchase orders
+procurement/delivery-note-goods-receipt-capture | Capturing delivery notes into goods receipts
+procurement/reorder-point-exception-checker | Reorder alerts that know what is already coming
+procurement/item-master-duplicate-merger | Cleaning duplicate items from the item master
+procurement/off-contract-purchase-spotter | Spotting purchases that bypass agreed suppliers
+procurement/supplier-performance-scorecard-assembler | Assembling supplier scorecards from real records
+procurement/request-for-quotation-drafter | Drafting a quotation request suppliers can price
+procurement/tender-questionnaire-answer-drafter | Drafting tender questionnaire answers from a library
+procurement/contract-clause-house-position-comparer | Comparing supplier contracts with your usual terms
+procurement/rejected-goods-return-claim-builder | Building return claims for rejected goods
+procurement/meeting-minutes-action-register | Turning meeting notes into an action register
+procurement/incoming-post-scan-sorter | Sorting scanned office post to the right desk
+procurement/business-travel-request-preparer | Preparing business travel options within policy
+procurement/office-asset-custody-register | Keeping the office equipment register honest
+procurement/software-subscription-seat-auditor | Auditing software subscriptions and unused seats
+procurement/facilities-repair-request-triage | Triaging office and site repair requests
+ai-engineering/human-approval-gates-for-agent-actions | Approval gates: where an AI agent must stop and ask
+ai-engineering/evaluation-sets-from-real-cases | Building an evaluation set from your own cases
+ai-engineering/retrieval-with-source-citations | Retrieval that shows which page the answer came from
+ai-engineering/least-privilege-tool-permissions | Tool permissions: give the agent only what the job needs
+ai-engineering/prompt-injection-defence-for-document-agents | Prompt injection defence for agents that read documents
+ai-engineering/retry-and-backoff-for-agent-steps | Retries: which failed steps are safe to try again
+ai-engineering/idempotency-keys-for-agent-writes | Idempotency keys that stop an agent doing things twice
+ai-engineering/audit-logs-that-reconstruct-decisions | Audit logs that let you reconstruct an AI decision
+ai-engineering/structured-output-validation-layer | Validating model output before anything uses it
+ai-engineering/confidence-thresholds-and-abstention | Teaching a system when to say it is not sure
+ai-engineering/human-review-queue-design | Designing a review queue people will not rubber stamp
+ai-engineering/shadow-mode-before-go-live | Shadow mode: testing an agent beside the real process
+ai-engineering/model-fallback-when-provider-fails | Fallback plans for when the model is unavailable
+ai-engineering/prompt-and-model-version-control | Version control for prompts, models and rules
+ai-engineering/agent-run-budget-and-loop-limits | Run limits that stop an agent looping or overspending
+ai-engineering/personal-data-masking-before-model-calls | Masking personal data before it reaches a model
+ai-engineering/permission-aware-document-retrieval | Retrieval that respects who may read each file
+ai-engineering/knowledge-index-freshness-and-deletion | Keeping a knowledge index current after files change
+ai-engineering/live-output-sampling-and-drift-checks | Spot checks that notice quality slipping after launch
+ai-engineering/kill-switch-and-action-reversal | Kill switches and undo for AI actions
+ai-engineering/agent-memory-scope-and-expiry | What an agent should remember, and for how long
+ai-engineering/failed-job-holding-queue | A holding queue for work the agent could not finish

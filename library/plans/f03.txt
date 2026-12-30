@@ -1,0 +1,88 @@
+therapy/chiropractic-prepaid-visit-balance-reconciler | Chiropractic visit pack balance reconciler
+therapy/chiropractic-outside-film-intake-checker | Outside X-ray and MRI intake checker for chiropractors
+therapy/chiropractic-visit-note-gap-checker | Adjustment visit note gap checker
+therapy/chiropractic-short-slot-table-allocator | Treatment table allocator for short chiropractic visits
+therapy/accident-claim-document-bundler-for-chiropractors | Accident claim paperwork bundler for chiropractors
+therapy/school-accommodation-report-request-tracker | School report request tracker for occupational therapy
+therapy/hand-splint-job-tracker | Splint job tracker for hand therapy
+therapy/occupational-therapy-home-visit-brief-builder | Home visit brief builder for occupational therapists
+therapy/sensory-gym-equipment-inspection-log | Sensory gym equipment inspection logger
+therapy/family-home-practice-sheet-assembler | Home practice sheet assembler for therapy families
+therapy/parent-voice-note-filing-for-speech-therapy | Parent voice note filing for speech therapy
+therapy/communication-device-loan-register | Loan register assistant for communication devices
+therapy/hearing-report-chaser-before-speech-intake | Hearing report chaser before speech intake
+therapy/social-communication-group-roster-builder | Group session roster builder for speech therapy
+therapy/food-diary-photo-transcriber-for-dietitians | Food diary photo transcriber for dietitians
+therapy/diet-chart-version-and-language-manager | Diet chart version and language manager
+therapy/pre-review-lab-value-collator-for-dietitians | Lab value collator before dietitian reviews
+therapy/psychiatry-repeat-prescription-request-router | Repeat prescription request router for psychiatry
+therapy/urgent-message-handoff-for-counselling-practices | Urgent message handoff for counselling practices
+therapy/couples-and-family-session-consent-tracker | Consent tracker for couple and family counselling
+therapy/minimal-disclosure-attendance-letter-drafter | Attendance letter drafter with minimal disclosure
+therapy/psychological-test-form-stock-counter | Psychological test form and licence counter
+diagnostics/sample-rejection-explainer-for-collection-staff | Sample rejection explainer for collection staff
+diagnostics/test-preparation-instruction-sender | Test preparation instruction sender for labs
+diagnostics/handwritten-requisition-test-code-mapper | Handwritten requisition to test code mapper
+diagnostics/tube-and-label-set-builder | Tube and label set builder for phlebotomy
+diagnostics/home-collection-route-planner | Home sample collection route planner
+diagnostics/sample-transport-temperature-watcher | Sample transport temperature watcher
+diagnostics/turnaround-time-breach-early-warning | Turnaround time early warning for lab benches
+diagnostics/critical-result-callback-log-tracker | Critical result callback log tracker
+diagnostics/referral-lab-send-out-tracker | Send-out test tracker for referral labs
+diagnostics/unmatched-analyser-result-queue | Unmatched analyser result queue assistant
+diagnostics/add-on-test-feasibility-checker | Add-on test request checker for stored samples
+diagnostics/reagent-kit-run-out-forecaster | Reagent kit run-out forecaster
+diagnostics/quality-control-run-gatekeeper | Quality control run gatekeeper before reporting
+diagnostics/amended-report-recipient-notifier | Amended report notifier for every earlier recipient
+diagnostics/report-release-identity-check | Report release identity check at the front desk
+diagnostics/mri-safety-form-completeness-checker | MRI safety form completeness checker
+diagnostics/prior-imaging-study-finder | Prior imaging study finder before reporting
+diagnostics/radiology-report-side-mismatch-checker | Side and body part mismatch checker for reports
+diagnostics/radiologist-worklist-distributor | Radiologist worklist distributor
+diagnostics/scanner-downtime-rebooking-assistant | Scanner downtime rebooking assistant
+diagnostics/ultrasound-register-form-completeness-checker | Ultrasound register and form completeness checker
+diagnostics/health-camp-roster-result-reconciler | Health camp roster and result reconciler
+traditional-medicine/panchakarma-room-and-therapist-scheduler | Panchakarma room and therapist scheduler
+traditional-medicine/therapy-oil-requisition-from-bookings | Therapy oil requisition built from bookings
+traditional-medicine/fresh-decoction-batch-log-assistant | Fresh decoction batch log assistant
+traditional-medicine/ayurveda-dispensing-label-writer | Dispensing label writer for Ayurveda pharmacies
+traditional-medicine/classical-formulation-name-matcher | Formulation name matcher for purchase orders
+traditional-medicine/near-expiry-shelf-picker-for-preparations | Shelf picker for short-dated Ayurveda stock
+traditional-medicine/raw-herb-receipt-batch-recorder | Raw herb receipt and batch recorder
+traditional-medicine/therapy-order-versus-session-log-reconciler | Therapy order and session log reconciler
+traditional-medicine/pre-therapy-instruction-sheet-sender | Instruction sheet sender before panchakarma courses
+traditional-medicine/residential-stay-package-extras-tracker | Residential stay package and extras tracker
+traditional-medicine/outstation-stay-enquiry-intake | Outstation treatment stay enquiry intake
+traditional-medicine/monsoon-season-therapy-demand-planner | Monsoon season therapy booking planner
+traditional-medicine/linen-and-treatment-table-turnaround-planner | Linen and therapy table turnaround planner
+traditional-medicine/inpatient-insurance-file-assembler-for-ayush | Insurance file assembler for Ayurveda admissions
+traditional-medicine/clinic-message-cure-claim-screener | Cure claim screener for clinic messages
+traditional-medicine/homeopathy-coded-label-register | Coded remedy label register for homeopathy
+traditional-medicine/homeopathy-potency-stock-reorder-planner | Potency shelf reorder planner for homeopathy
+traditional-medicine/remedy-refill-request-collector | Remedy refill request collector
+traditional-medicine/medicine-courier-dispatch-tracker | Medicine courier dispatch tracker
+traditional-medicine/homeopathy-case-taking-transcript-organiser | Case-taking transcript organiser for homeopaths
+traditional-medicine/paper-case-card-digitiser | Paper case card digitiser for long-running files
+traditional-medicine/between-visit-symptom-diary-collector | Between-visit diary collector for homeopathy
+veterinary/deceased-pet-reminder-suppressor | Deceased pet message suppressor
+veterinary/multi-owner-pet-record-merger | Owner and pet record tidier for vet clinics
+veterinary/pet-travel-vaccination-certificate-checker | Travel certificate record checker for pets
+veterinary/boarding-admission-document-gate | Boarding admission document checker
+veterinary/procedure-estimate-and-consent-builder | Vet procedure estimate and consent builder
+veterinary/inpatient-running-bill-estimate-watcher | Inpatient bill versus estimate watcher
+veterinary/inpatient-owner-update-drafter | Owner update drafter for admitted pets
+veterinary/surgery-day-drop-off-confirmation | Surgery day drop-off confirmation assistant
+veterinary/discharge-sheet-assembler-for-pet-owners | Discharge sheet assembler for pet owners
+veterinary/kennel-card-and-handling-flag-printer | Kennel card and handling flag printer
+veterinary/after-hours-pet-emergency-call-handoff | After-hours call handoff to the on-call vet
+veterinary/controlled-drug-register-reconciler | Controlled drug register reconciler for vets
+veterinary/microchip-registration-follow-up | Microchip registration follow-up assistant
+veterinary/pet-insurance-claim-pack-builder | Pet insurance claim pack builder
+veterinary/weight-entry-error-catcher | Weight entry error catcher for vet records
+veterinary/cattle-shed-voice-record-capture | Voice record capture for cattle shed visits
+veterinary/dairy-farm-visit-run-planner | Dairy farm visit run planner
+veterinary/milk-withdrawal-date-notice-sender | Milk withdrawal date notice sender
+veterinary/livestock-insurance-claim-file-checker | Livestock insurance claim file checker
+veterinary/stray-sterilisation-intake-release-log | Stray sterilisation intake and release log
+veterinary/sponsored-rescue-case-ledger | Sponsor ledger for rescued animal cases
+veterinary/prescription-diet-repeat-order-prompter | Prescription pet food repeat order prompter

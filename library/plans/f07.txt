@@ -1,0 +1,88 @@
+retail/phantom-stock-finder-from-sales-silence | Phantom stock finder that reads sales silence
+retail/goods-in-check-against-purchase-order | Goods-in checker for delivery notes and purchase orders
+retail/seasonal-markdown-timing-adviser | Markdown timing adviser for seasonal stock
+retail/return-reason-fault-cluster-detector | Return reason detector for faulty product lines
+retail/supplier-spec-to-product-listing-drafter | Product listing drafter from supplier spec sheets
+retail/shelf-label-and-till-price-auditor | Shelf label and till price mismatch auditor
+retail/till-void-and-refund-exception-watcher | Till exception watcher for voids and refunds
+retail/apparel-size-curve-allocator | Size curve allocator for apparel buying
+retail/inter-store-stock-transfer-suggester | Inter-store stock transfer suggester
+retail/uncollected-click-and-collect-chaser | Uncollected click and collect order chaser
+retail/online-grocery-substitution-suggester | Substitution suggester for online grocery picking
+retail/short-date-pull-list-builder | Short-date pull list builder for shop floors
+retail/consignment-sales-settlement-preparer | Consignment settlement preparer for shop owners
+retail/marketplace-payout-deduction-reconciler | Marketplace payout and deduction reconciler
+retail/special-order-promise-date-watcher | Special order watcher for promised dates
+retail/duplicate-item-master-record-finder | Duplicate item record finder for retail stock files
+retail/planogram-photo-compliance-checker | Planogram photo checker for shelf layouts
+retail/loyalty-points-misuse-detector | Loyalty points misuse detector for store counters
+retail/warranty-claim-pack-assembler | Warranty claim pack assembler for appliance shops
+retail/daily-cycle-count-task-picker | Daily cycle count picker for shop stockrooms
+retail/promotion-aftermath-sales-analyser | Promotion aftermath analyser for halo and dip
+retail/spare-part-fitment-question-answerer | Part fitment answerer for hardware and accessory shops
+restaurants/recipe-cost-drift-watcher | Recipe cost drift watcher for kitchen managers
+restaurants/daily-kitchen-prep-list-generator | Daily prep list generator for restaurant kitchens
+restaurants/sold-out-item-sync-across-channels | Sold-out item sync across till and delivery apps
+restaurants/delivery-app-missing-item-dispute-assembler | Delivery app dispute assembler for missing items
+restaurants/ingredient-swap-allergen-matrix-flagger | Allergen matrix flagger for supplier swaps
+restaurants/fridge-temperature-log-exception-monitor | Fridge temperature exception monitor for kitchens
+restaurants/par-level-supplier-order-drafter | Par level order drafter for supplier cut-offs
+restaurants/kitchen-waste-log-categoriser | Kitchen waste log categoriser for head chefs
+restaurants/menu-engineering-mix-and-margin-report | Menu engineering report on mix and margin
+restaurants/table-allocation-suggester-for-bookings | Table allocation suggester for dinner bookings
+restaurants/large-party-preorder-collector | Pre-order collector for large party bookings
+restaurants/kitchen-ticket-time-bottleneck-analyser | Ticket time bottleneck analyser for the pass
+restaurants/bar-pour-variance-checker | Bar pour variance checker for spirits and kegs
+restaurants/tip-pool-split-calculator-checker | Tip pool split checker for service teams
+restaurants/review-complaint-to-shift-and-dish-tagger | Review complaint tagger by shift and dish
+restaurants/manager-handover-log-summariser | Manager handover summariser between shifts
+restaurants/takeaway-quote-time-throttle | Takeaway quote time setter based on kitchen load
+restaurants/walk-in-wait-time-estimator | Walk-in wait time estimator for the host stand
+restaurants/end-of-day-cash-up-difference-explainer | Cash-up difference explainer for closing managers
+restaurants/menu-translation-with-allergen-guard | Menu translation drafter with an allergen guard
+restaurants/prep-batch-label-and-use-by-printer | Prep batch labeller with use-by dates
+restaurants/mid-shift-staff-cut-suggester | Mid-shift send-home suggester for floor managers
+salons/colour-formula-record-from-voice-note | Colour formula recorder from a stylist voice note
+salons/service-duration-learner-for-booking | Service duration learner for salon booking
+salons/patch-test-gate-before-colour-appointments | Patch test gate checker before colour appointments
+salons/colour-bar-usage-reconciler | Colour bar usage reconciler for salon owners
+salons/cancelled-slot-waitlist-matcher | Cancelled slot matcher for salon waitlists
+salons/stylist-commission-statement-checker | Stylist commission statement checker
+salons/prepaid-package-session-balance-tracker | Prepaid package balance tracker for salons
+salons/membership-failed-payment-follow-up | Failed membership payment follow-up for salons
+salons/consultation-form-answer-flagger | Consultation form flagger for therapists
+salons/bridal-party-morning-timeline-builder | Bridal party timeline builder for wedding mornings
+salons/inspiration-photo-service-time-triage | Inspiration photo triage for big colour changes
+salons/redo-request-triage-within-guarantee | Redo request triage for salon service guarantees
+salons/tool-disinfection-log-gap-checker | Tool disinfection log gap checker for salons
+salons/spa-room-and-device-clash-checker | Spa room and device clash checker
+salons/price-list-consistency-checker | Price list consistency checker across channels
+salons/before-and-after-photo-consent-gate | Photo consent gate for before and after posts
+salons/booth-rent-statement-builder | Booth rent statement builder for chair renters
+salons/apprentice-model-matching-and-sign-off-log | Apprentice model matcher and sign-off tracker
+salons/morning-huddle-day-sheet-briefer | Morning huddle brief from the salon day sheet
+salons/sick-stylist-column-reshuffler | Sick day column reshuffler for salon front desks
+salons/late-arrival-fit-or-rebook-adviser | Late arrival adviser: fit the service or rebook
+salons/checkout-home-care-note-drafter | Home care note drafter at salon checkout
+hospitality/banquet-function-sheet-drafter | Banquet function sheet drafter for hotels
+hospitality/housekeeping-room-sequence-planner | Housekeeping room sequence planner
+hospitality/early-check-in-late-checkout-adviser | Early check-in and late checkout adviser
+hospitality/online-travel-agent-rate-parity-watcher | Rate parity watcher across travel booking sites
+hospitality/group-rooming-list-mismatch-checker | Group rooming list checker for block bookings
+hospitality/booking-note-guest-request-extractor | Guest request extractor from booking notes
+hospitality/room-fault-ticket-and-block-router | Room fault router that knows about arrivals
+hospitality/night-audit-exception-list | Night audit exception list for front office
+hospitality/in-stay-guest-message-triage | In-stay guest message triage for front desks
+hospitality/lost-property-description-matcher | Lost property matcher for hotels and venues
+hospitality/function-diary-option-expiry-chaser | Function diary option date chaser
+hospitality/event-enquiry-first-quote-drafter | First quote drafter for event enquiries
+hospitality/travel-agent-virtual-card-charge-checker | Virtual card charge checker for hotel bookings
+hospitality/event-final-numbers-and-dietary-consolidator | Final numbers and dietary list consolidator
+hospitality/overbooking-walk-risk-adviser | Overbooking walk risk adviser for reservations
+hospitality/linen-count-and-laundry-reconciler | Linen count and laundry return reconciler
+hospitality/event-supplier-load-in-schedule-checker | Event supplier load-in schedule checker
+hospitality/wedding-change-request-ledger | Wedding change ledger from emails and messages
+hospitality/room-revenue-pickup-commentary-writer | Room pickup commentary writer for revenue meetings
+hospitality/event-final-bill-against-function-sheet | Event final bill checker against the function sheet
+hospitality/arrival-room-allocation-suggester | Arrival room allocation suggester
+hospitality/dinner-seating-plan-constraint-solver | Seating plan builder for dinners and receptions

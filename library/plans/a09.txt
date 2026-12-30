@@ -1,0 +1,99 @@
+choose-first-ai-project-scorecard | Picking your first AI project with a scorecard
+one-page-ai-project-brief | The one-page brief to write before any AI project
+measure-baseline-before-ai | Measure the job before you hand any of it to AI
+when-plain-rules-beat-ai | When a plain rule beats an AI model
+narrow-first-version-ai-project | Cutting an AI idea down to a first version
+pilot-exit-criteria-ai | Decide how an AI pilot ends before it starts
+naming-owner-for-ai-system | Every AI system needs a named owner
+map-workflow-before-automating | Map the workflow before you automate it
+ai-payback-worked-arithmetic | Will this AI project pay for itself?
+shadow-mode-pilot-guide | Running an AI system in shadow mode first
+ai-autonomy-levels-per-action | Suggest, draft or act: how far AI should go
+ask-staff-before-automating-task | Questions for the person whose task you automate
+build-buy-configure-by-layer | Build or buy AI: decide layer by layer
+check-existing-software-ai-features | Check your current software before buying AI
+test-ai-demo-with-own-files | Make the AI demo run on your own files
+ai-vendor-data-handling-questions | What to ask an AI vendor about your data
+ai-contract-ownership-clauses | Who owns the work in an AI contract
+ai-contract-exit-portability | Exit terms to agree before signing for AI
+ai-statement-of-work-acceptance | Writing acceptance terms into an AI contract
+ai-model-change-notice-clause | When your AI vendor changes the model underneath
+ai-pricing-models-compared | Per seat, per use or fixed: AI pricing shapes
+ai-service-levels-what-to-ask | Service levels for an AI system you depend on
+ai-vendor-subprocessor-chain | Who else handles your data behind an AI vendor
+ai-vendor-reference-call-questions | Questions for an AI vendor's reference customer
+paid-proof-of-concept-structure | How to structure a paid AI proof of concept
+ai-proposal-warning-signs | Warning signs in an AI project proposal
+ai-maintenance-agreement-scope | What AI maintenance should cover after launch
+hosted-versus-open-weight-models | Hosted or open-weight model: what changes for you
+who-should-build-your-ai | Freelancer, agency or in-house for AI work
+short-ai-request-for-proposal | A short AI request for proposal you can copy
+clean-documents-for-ai-assistant | Cleaning documents before an AI reads them
+single-source-of-truth-for-ai | Retiring old documents so AI quotes the right one
+duplicate-records-before-ai | Fix duplicate records before adding AI
+ai-data-inventory-sheet | List every piece of data your AI will touch
+labelling-guide-for-ai-examples | Writing a labelling guide two people agree on
+scanned-documents-ai-readiness | Are your scans good enough for AI to read?
+spreadsheet-readiness-for-ai | Preparing a working spreadsheet for AI
+send-less-personal-data-to-ai | Send the model less personal data
+ai-privacy-checklist-before-launch | A privacy walk-through before an AI launch
+collect-test-cases-from-history | Build test cases from your own past work
+retrieval-explained-for-owners | Retrieval, explained for a business owner
+tool-use-explained-for-owners | Tool use: how a model takes actions
+evaluation-sets-explained | What an evaluation set is and how to make one
+context-window-explained | Context windows: what the model can see at once
+tokens-explained-and-counted | Tokens: the unit behind AI limits and bills
+embeddings-and-semantic-search | Search by meaning: embeddings in plain words
+system-instructions-versus-prompts | System instructions and prompts: who says what
+prompting-retrieval-or-fine-tuning | Prompting, retrieval or fine-tuning?
+agent-loops-and-stop-limits | How an AI agent loops, and where to stop it
+structured-outputs-explained | Making AI fill in fields instead of prose
+model-confidence-is-not-accuracy | An AI that sounds sure may still be wrong
+why-ai-answers-vary | Why the same question gets different AI answers
+model-training-cutoff-explained | What an AI model does not know about today
+ai-reading-images-and-pdfs | How AI reads photos and PDFs, and where it slips
+let-code-do-the-arithmetic | Let code do the sums, not the language model
+what-chatbot-memory-means | What it means when an AI remembers
+chunking-why-ai-misses-answers | Why your document assistant misses answers
+connectors-and-mcp-explained | Connectors and MCP, explained without code
+ai-acceptance-test-checklist | An acceptance test checklist for AI systems
+grading-rubric-for-ai-answers | A grading sheet for judging AI answers
+precision-and-recall-for-managers | Missed cases or false alarms: choose your error
+test-ai-with-unanswerable-questions | Test AI with questions it should not answer
+regression-testing-ai-changes | Retest after every change to an AI system
+staff-user-testing-ai-tool | Let staff try to break the AI before launch
+test-ai-mixed-language-input | Testing AI on mixed-language messages
+sampling-live-ai-outputs | How to spot-check AI work after launch
+ai-go-live-checklist | The go-live checklist for an AI system
+manual-fallback-when-ai-is-down | Your manual fallback for when AI stops
+design-ai-review-screen | Design a review screen people will actually use
+stop-rubber-stamping-ai-drafts | How to stop staff rubber-stamping AI drafts
+actions-that-need-human-approval | Which AI actions should wait for approval
+ai-handoff-to-human-design | Designing the handoff from AI to a person
+use-corrections-to-improve-ai | Turn staff corrections into a better system
+telling-customers-about-ai | Telling customers when AI is answering
+prompt-injection-explained | Prompt injection: when a document gives orders
+least-access-for-ai-agents | Give an AI agent only the access its job needs
+separate-accounts-for-ai-systems | Give your AI system its own login
+audit-log-for-ai-actions | What your AI audit log should record
+personal-ai-accounts-at-work | Staff are using personal AI accounts for work
+protecting-ai-api-keys | Keeping AI API keys from leaking
+ai-mistake-incident-playbook | A playbook for when the AI gets it wrong
+assistant-permissions-data-leaks | Stop an AI assistant showing files it should not
+staff-ai-use-policy-template | A staff AI use policy that fits on two pages
+ai-training-session-plan | A 90-minute AI training session for staff
+teach-staff-to-check-ai-output | Teaching staff how to check AI output
+talking-about-jobs-and-ai | Talking to your team about AI and their jobs
+prompt-habits-for-staff | Five-part requests that get better AI drafts
+ai-system-register | Keep a register of every AI tool you run
+reduce-ai-made-up-answers | How to cut down made-up AI answers
+ai-drift-how-to-notice | Drift: when a working AI slowly gets worse
+silent-failures-in-ai-workflows | Silent failures: when AI workflows stop quietly
+ai-spend-caps-and-alerts | Set spending caps before AI surprises you
+lower-ai-running-costs | Lowering AI running costs without losing quality
+monthly-ai-review-meeting | A monthly review agenda for your AI systems
+ai-monitoring-signals | Five signals to watch on a live AI system
+switching-ai-model-versions | Moving to a new AI model without breaking things
+retiring-an-ai-system | How to retire an AI system cleanly
+failed-ai-pilot-review | What to do when an AI pilot fails
+how-long-to-keep-ai-logs | How long to keep AI conversation logs

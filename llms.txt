@@ -3,7 +3,7 @@
 > Govistudio builds AI agents that work inside the tools a business already uses — booking systems, CRMs, email and spreadsheets — to answer enquiries, book appointments, follow up on leads, and move data between systems, around the clock. Lead vertical: dental, aesthetics and specialty clinics. Govistudio also builds for law, accounting, real estate, agencies and e-commerce businesses of 10 to 200 people across the US and UK. This site does not publish invented metrics, prices, or client results.
 
 ## Products
-- [GoviDental AI](https://www.govistudio.com/products/govidental/): AI front-desk and patient-communication software for dental clinics.
+- [GoviHMS](https://www.govistudio.com/products/govihms/): AI front-desk and patient-communication software for dental clinics.
 - [ConcreteOS](https://www.govistudio.com/products/concreteos/): Operations and money software for ready-mix concrete plants.
 
 ## Clinic Systems (lead vertical)
@@ -22,6 +22,58 @@
 - [Blog](https://www.govistudio.com/blog/): Plain-language explainers on AI in business.
 - [Privacy Policy](https://www.govistudio.com/privacy/)
 - [Terms of Use](https://www.govistudio.com/terms/)
+
+## Library
+- [All guides](https://www.govistudio.com/blog/): 429 articles. Machine-readable list: https://www.govistudio.com/api/feed.json
+  - [Clinic management](https://www.govistudio.com/blog/topics/clinic-management): 47
+  - [Dental clinics](https://www.govistudio.com/blog/topics/dental-clinics): 41
+  - [AI basics for business](https://www.govistudio.com/blog/topics/ai-basics-for-business): 17
+  - [AI decisions for owners](https://www.govistudio.com/blog/topics/ai-decisions-for-owners): 38
+  - [Construction, manufacturing and trades](https://www.govistudio.com/blog/topics/construction-manufacturing-and-trades): 48
+  - [Labs, imaging, traditional medicine and vets](https://www.govistudio.com/blog/topics/labs-imaging-traditional-medicine-and-vets): 36
+  - [Retail, food, logistics and services](https://www.govistudio.com/blog/topics/retail-food-logistics-and-services): 49
+  - [Sales, service, finance and people](https://www.govistudio.com/blog/topics/sales-service-finance-and-people): 21
+  - [Skin, hair, eye and ENT clinics](https://www.govistudio.com/blog/topics/skin-hair-eye-and-ent-clinics): 38
+  - [Specialist and family medicine](https://www.govistudio.com/blog/topics/specialist-and-family-medicine): 48
+  - [Therapy and rehabilitation](https://www.govistudio.com/blog/topics/therapy-and-rehabilitation): 46
+- [All AI system explainers](https://www.govistudio.com/ai/): 714 pages. Machine-readable list: https://www.govistudio.com/api/ai-feeds.json
+  - [Dental clinics](https://www.govistudio.com/ai/dental): 28
+  - [Dermatology clinics](https://www.govistudio.com/ai/dermatology): 28
+  - [Cosmetic clinics](https://www.govistudio.com/ai/cosmetic): 17
+  - [physiotherapy](https://www.govistudio.com/ai/physiotherapy): 6
+  - [Clinic front desk](https://www.govistudio.com/ai/clinic-front-desk): 22
+  - [Clinic billing and insurance](https://www.govistudio.com/ai/clinic-billing): 22
+  - [Clinic records and privacy](https://www.govistudio.com/ai/clinic-records): 20
+  - [General practice and paediatrics](https://www.govistudio.com/ai/family-medicine): 22
+  - [Gynaecology and fertility](https://www.govistudio.com/ai/womens-health): 22
+  - [Cardiology, diabetes, urology and orthopaedics](https://www.govistudio.com/ai/specialist-care): 16
+  - [Therapy, nutrition and counselling](https://www.govistudio.com/ai/therapy): 22
+  - [Labs and imaging centres](https://www.govistudio.com/ai/diagnostics): 22
+  - [Ayurveda and homeopathy](https://www.govistudio.com/ai/traditional-medicine): 18
+  - [Ready-mix concrete](https://www.govistudio.com/ai/concrete): 22
+  - [Construction](https://www.govistudio.com/ai/construction): 22
+  - [Manufacturing](https://www.govistudio.com/ai/manufacturing): 8
+  - [Logistics and transport](https://www.govistudio.com/ai/logistics): 22
+  - [Wholesale distribution](https://www.govistudio.com/ai/wholesale): 22
+  - [HVAC, plumbing and electrical](https://www.govistudio.com/ai/field-services): 5
+  - [Retail and e-commerce](https://www.govistudio.com/ai/retail): 22
+  - [Restaurants and cafes](https://www.govistudio.com/ai/restaurants): 22
+  - [Salons and beauty](https://www.govistudio.com/ai/salons): 14
+  - [Law firms](https://www.govistudio.com/ai/legal): 22
+  - [Accounting firms](https://www.govistudio.com/ai/accounting): 22
+  - [Real estate](https://www.govistudio.com/ai/real-estate): 22
+  - [Sales](https://www.govistudio.com/ai/sales): 22
+  - [Marketing](https://www.govistudio.com/ai/marketing): 22
+  - [Customer service](https://www.govistudio.com/ai/customer-service): 14
+  - [Finance](https://www.govistudio.com/ai/finance): 22
+  - [HR and training](https://www.govistudio.com/ai/people): 22
+  - [Procurement and admin](https://www.govistudio.com/ai/procurement): 22
+  - [How AI systems work](https://www.govistudio.com/ai/core): 15
+  - [AI systems by job](https://www.govistudio.com/ai/use-cases): 25
+  - [AI by industry](https://www.govistudio.com/ai/industries): 20
+  - [Planning and comparisons](https://www.govistudio.com/ai/comparisons): 10
+  - [Costs and returns](https://www.govistudio.com/ai/roi): 10
+  - [Implementation](https://www.govistudio.com/ai/implementation): 20
 
 ## Contact
 - Email: hello@govistudio.com

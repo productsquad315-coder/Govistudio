@@ -1,0 +1,99 @@
+home-collection-route-planning-diagnostic-labs | Planning home sample collection routes
+lab-accession-number-scheme | Designing an accession number your lab can trust
+tube-labelling-at-collection-point | Labelling tubes where the blood is drawn
+sample-rejection-and-recollection-register | A rejection register that cuts repeat pricks
+lab-report-turnaround-promise-by-test | Setting report turnaround promises test by test
+lab-report-dispatch-checklist | A dispatch checklist before a lab report leaves
+critical-result-phone-call-log | Logging urgent result calls so none go missing
+referring-doctor-sheet-for-labs | What to keep on file for every referring doctor
+send-out-test-tracking-sheet | Tracking tests you send to a reference lab
+fasting-instructions-before-blood-tests | Getting fasting and preparation messages right
+lab-reagent-stock-and-expiry-control | Reagent stock: expiry, lots and reorder points
+analyser-breakdown-backup-plan | What your lab does when an analyser stops
+collection-centre-sample-handover-log | The handover log between collection centre and lab
+phlebotomist-kit-and-end-of-day-check | Phlebotomist kit and end of day reconciliation
+amended-lab-report-process | Issuing a corrected lab report without confusion
+report-status-calls-at-lab-front-desk | Cutting "is my report ready" calls
+add-on-test-requests-on-stored-samples | Handling add-on tests on a stored sample
+lab-test-master-list-upkeep | Keeping your test master list clean
+corporate-health-check-camp-day-plan | Running a company health check camp
+merging-duplicate-patient-records-in-labs | Fixing duplicate patient records at the lab desk
+scan-slot-lengths-by-study-type | Sizing scan slots by study, not by machine
+mri-screening-form-before-arrival | Collecting MRI screening answers before arrival
+scan-preparation-message-templates | Scan preparation messages patients can follow
+contrast-study-booking-paperwork | Paperwork to settle before a contrast study
+radiology-reporting-worklist-rules | Rules for the radiologist's reporting queue
+teleradiology-handover-checklist | Sending studies to an off-site radiologist
+emergency-and-walk-in-scan-holds | Holding scan slots for urgent and walk-in cases
+scanner-downtime-rebooking-plan | Rebooking patients when a scanner is down
+delivering-scan-images-to-patients | Film, disc or link: handing over scan images
+collecting-prior-scans-for-comparison | Getting old scans in before the radiologist reads
+incomplete-scan-referral-slips | When a scan referral slip is incomplete
+ultrasound-room-turnover-workflow | Keeping the ultrasound room moving
+sonologist-session-roster-planning | Rostering sonologist sessions against demand
+obstetric-ultrasound-paperwork-check | Checking ultrasound paperwork before the scan starts
+portable-xray-home-visit-booking | Booking portable X-ray home visits
+imaging-no-show-and-late-arrival-handling | Handling late and missing scan patients
+repeat-image-log-for-radiographers | A repeat image log radiographers will use
+wrong-name-or-side-correction-imaging | Correcting a wrong name or side on a study
+imaging-consumables-stock-control | Stock control for an imaging centre's consumables
+report-follow-up-with-referring-doctors | Making sure referrers actually get imaging reports
+panchakarma-therapist-and-room-roster | Building a Panchakarma therapist and room roster
+multi-day-panchakarma-course-scheduling | Scheduling a multi-day Panchakarma course
+therapy-oil-and-decoction-stock | Tracking therapy oil and decoction use
+panchakarma-linen-laundry-cycle | Planning linen so therapy rooms never wait
+therapy-room-reset-checklist | A therapy room reset checklist between patients
+therapist-allocation-by-patient-preference | Matching therapists to patient preferences
+interrupted-panchakarma-course-rules | Writing rules for interrupted therapy courses
+residential-panchakarma-admission-paperwork | Admission paperwork for residential Panchakarma
+panchakarma-pre-arrival-message-pack | What to send before a Panchakarma stay
+ayurveda-medicine-batch-register | A batch register for medicines you prepare
+therapist-to-vaidya-session-handoff | The note a therapist hands back to the vaidya
+therapy-equipment-maintenance-log | Maintenance log for steam and therapy equipment
+ayurveda-dispensary-expiry-control | Keeping expired medicines off the dispensary shelf
+residential-diet-kitchen-order-flow | Getting diet orders from doctor to kitchen
+overseas-enquiries-for-ayurveda-centres | Answering overseas enquiries for a therapy stay
+peak-season-capacity-for-ayurveda-centres | Planning for your busy therapy season
+new-therapist-onboarding-at-panchakarma-centre | Onboarding a new Panchakarma therapist
+panchakarma-discharge-folder | The discharge folder after a therapy course
+oily-floor-safety-in-therapy-areas | Managing oily floors and slips in therapy areas
+ayurveda-first-visit-front-desk-flow | The first visit at an Ayurveda clinic
+homeopathy-long-case-record-layout | Laying out a long case record you can reread
+case-taking-slot-planning-homeopathy | Booking time for long first consultations
+homeopathy-follow-up-record-sheet | A follow-up sheet that shows change over time
+homeopathy-dispensary-potency-stock | Organising remedy stock by name and potency
+dispensed-remedy-labelling-homeopathy | Labelling remedies you dispense
+couriering-medicines-to-outstation-patients | Couriering medicines to outstation patients
+repeat-medicine-requests-workflow | Handling "please send the same medicine" requests
+digitising-old-homeopathy-case-files | Moving old case files to digital records
+paper-case-file-retrieval-system | A filing system that finds old case sheets
+consultation-to-dispensing-counter-slip | The slip between consultation and dispensing
+pre-visit-case-questionnaire-homeopathy | A questionnaire to send before case taking
+case-handover-between-homeopaths | Handing a patient to another doctor in your practice
+photos-and-reports-in-case-files | Filing patient photos and reports in a case record
+globule-and-vial-reorder-levels | Reorder levels for vials, globules and packing
+family-linked-records-in-family-practice | Linking family members without mixing records
+lapsed-follow-up-list-homeopathy | Working the list of missed follow-ups
+dispensing-near-miss-log | A near-miss log for the dispensing counter
+remote-consultation-desk-routine-homeopathy | Running the desk for remote consultations
+branch-remedy-stock-transfer | Moving remedy stock between two branches
+pet-and-owner-record-structure | Structuring pet and owner records
+pet-vaccination-reminder-setup | Setting up vaccination reminders for pets
+pet-owner-reminder-message-scripts | Reminder messages pet owners will act on
+deceased-or-rehomed-pet-record-handling | Stopping reminders after a pet dies or moves
+pet-boarding-admission-checklist | A boarding admission checklist that avoids disputes
+boarding-daily-care-board | The daily care board for boarding pets
+pet-boarding-peak-season-bookings | Taking boarding bookings before holiday rush
+vet-and-grooming-shared-scheduling | Scheduling vet visits and grooming under one roof
+cat-and-dog-waiting-room-flow | Arranging arrivals so cats and dogs stay calm
+pet-surgery-drop-off-and-pickup | Running drop-off and pickup on surgery day
+inpatient-cage-card-veterinary | What goes on an inpatient cage card
+vet-estimate-and-consent-at-counter | Presenting estimates and consent to pet owners
+vet-home-visit-kit-and-route | Planning a vet's home visit round
+veterinary-pharmacy-cold-storage | Stock and cold storage in a vet pharmacy
+veterinary-restricted-medicine-register | Keeping the restricted medicine register straight
+rescue-animal-intake-process | Intake for strays and rescue animals
+large-animal-farm-visit-records | Records for farm and dairy visits
+multi-pet-household-appointments | Booking households with several pets
+veterinary-after-hours-call-handling | Handling after-hours calls at a vet clinic
+microchip-number-recording-and-lookup | Recording microchip numbers you can search

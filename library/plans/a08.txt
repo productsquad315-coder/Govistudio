@@ -1,0 +1,99 @@
+cod-order-confirmation-before-dispatch | Confirming cash on delivery orders before you ship
+return-to-origin-parcels-what-to-do | Parcels coming back undelivered: what to do
+ecommerce-return-inspection-grading | Grading returned goods at the returns bench
+size-exchange-requests-apparel-store | Size exchanges for an online clothing store
+shelf-gap-checks-with-phone-photos | Finding empty shelves with phone photos
+shop-stock-count-mismatch-causes | Why shop stock never matches the system
+expiry-date-tracking-grocery-store | Tracking expiry dates in a grocery shop
+festive-season-stock-order-planning | Planning festive season stock orders
+dead-stock-clearance-decision | Deciding what to do with stock that will not sell
+product-listing-data-from-supplier-sheets | Turning supplier sheets into product listings
+marketplace-overselling-across-channels | Stopping overselling across marketplaces
+marketplace-settlement-reconciliation | Checking marketplace settlements line by line
+whatsapp-orders-at-a-neighbourhood-shop | Taking WhatsApp orders at a neighbourhood shop
+shop-credit-khata-follow-up | Following up shop credit without losing customers
+billing-counter-price-override-checks | Watching price overrides at the billing counter
+packing-proof-for-delivery-damage-claims | Packing proof for wrong or damaged item claims
+product-page-questions-before-purchase | Answering product questions before the sale
+restaurant-prep-list-from-bookings | Building the daily prep list from bookings
+food-waste-log-that-gets-used | A kitchen waste log that changes the buying
+recipe-costing-when-ingredient-prices-move | Recipe costing when ingredient prices move
+table-reservation-no-shows-restaurant | Handling restaurant reservation no-shows
+phone-orders-during-dinner-rush | Phone orders during the dinner rush
+delivery-app-order-missing-items | Missing item complaints on delivery orders
+kitchen-receiving-check-deliveries | Checking supplier deliveries at the kitchen door
+allergen-questions-front-of-house | Allergen questions at the table
+cafe-staff-roster-peak-hours | Rostering cafe staff around real peak hours
+restaurant-review-replies-kitchen-feedback | Turning restaurant reviews into kitchen fixes
+catering-enquiry-to-confirmed-order | Taking a catering enquiry to a confirmed order
+cloud-kitchen-menu-item-performance | Which menu items to keep, fix or drop
+kitchen-temperature-logs-that-are-real | Fridge temperature logs you can trust
+salon-deposit-policy-long-colour-services | Deposits for long salon services
+salon-service-timing-and-column-booking | Booking salon services by real timings
+salon-colour-formula-records | Keeping colour formulas the next stylist can use
+salon-rebooking-before-client-leaves | Rebooking salon clients before they leave
+salon-backbar-product-usage-stock | Tracking backbar product use in a salon
+salon-stylist-leaving-client-handover | When a stylist leaves: looking after clients
+salon-package-balance-disputes | Ending arguments over prepaid salon packages
+salon-walk-in-wait-estimates | Giving walk-ins an honest waiting time
+bridal-booking-schedule-salon | Scheduling a bridal booking from trial to day
+hotel-housekeeping-room-status-handoff | Room status between housekeeping and front desk
+hotel-ota-booking-messages | Handling guest messages from booking sites
+hotel-overbooking-walk-procedure | What to do when the hotel is oversold
+hotel-pre-arrival-message-sequence | Pre-arrival messages that prevent desk queues
+hotel-night-audit-exceptions | What to check in the night audit
+hotel-maintenance-requests-from-rooms | Getting room faults fixed and closed
+hotel-group-booking-rooming-list | Managing group bookings and rooming lists
+hotel-lost-property-register | A lost property process guests can trust
+banquet-function-sheet-changes | Controlling late changes to banquet function sheets
+hotel-checkin-document-queue | Cutting the check-in queue at a small hotel
+distributor-orders-from-whatsapp-messages | Turning retailer messages into clean orders
+salesman-beat-plan-outlet-visits | Making the salesman beat plan more useful
+credit-limit-hold-decision-distributor | When to hold an order for unpaid dues
+scheme-and-discount-claims-to-brands | Claiming back schemes given to retailers
+near-expiry-stock-rotation-distributor | Moving near-expiry stock before it is lost
+short-supply-allocation-between-retailers | Sharing short stock between retailers fairly
+goods-return-notes-distributor | Controlling goods returns from retailers
+warehouse-picking-errors-causes | Finding why the warehouse picks the wrong item
+supplier-order-acknowledgement-chasing | Chasing supplier confirmations before shortages
+case-versus-piece-order-errors | Case or piece: stopping unit errors in orders
+proof-of-delivery-chasing-transport | Chasing proof of delivery so you can bill
+vehicle-detention-waiting-time-records | Recording vehicle waiting time you can bill
+freight-bill-audit-before-payment | Checking freight bills before you pay them
+delivery-route-planning-constraints | Route planning rules software needs to know
+driver-breakdown-call-procedure | A breakdown call procedure for transporters
+fleet-document-renewal-tracker | Tracking vehicle and driver document renewals
+fuel-slip-and-mileage-checks | Checking fuel slips against trips
+shipment-status-enquiries-transport | Answering where is my shipment calls
+vehicle-loading-plan-multi-drop | Loading a multi-drop vehicle in the right order
+failed-delivery-reasons-last-mile | Failed delivery reasons worth recording
+transport-enquiry-quoting-freight | Quoting freight enquiries without missing extras
+property-lead-first-call-qualification | The first call with a property enquiry
+property-listing-stale-inventory | Keeping property listings current
+site-visit-scheduling-real-estate | Site visits that buyers actually attend
+rental-tenant-maintenance-tickets | Sorting tenant repair requests
+rent-collection-follow-up-property-manager | Rent follow-up for property managers
+lease-renewal-tracker-property | A lease renewal tracker that starts early
+move-in-move-out-inspection | Move-in and move-out inspections that hold up
+booking-payment-schedule-reminders-developer | Payment reminders for booked property buyers
+broker-channel-partner-lead-clash | When two brokers claim the same buyer
+coaching-admission-enquiry-follow-up | Following up coaching admission enquiries
+school-fee-reminder-messages | Fee reminders parents will not resent
+student-absence-alerts-to-parents | Same-day absence alerts that are accurate
+coaching-test-marking-and-feedback | Using AI in coaching test marking
+school-bus-route-change-requests | Handling school bus change requests
+timetable-substitution-teacher-absent | Arranging substitute teachers each morning
+coaching-doubt-solving-chatbot-limits | A doubt-solving bot for coaching students
+school-certificate-request-desk | Running the school certificate request desk
+accounting-firm-client-document-collection | Collecting documents from accounting clients
+bank-statement-categorisation-review | Reviewing AI-coded bank entries
+law-firm-client-intake-conflict-check | Client intake and conflict checks at a law firm
+law-firm-court-date-diary | Keeping the court date diary reliable
+law-firm-time-entries-billing | Capturing billable time before it is forgotten
+ai-contract-review-first-pass | Using AI for a first pass on contracts
+accounting-firm-deadline-workboard | A workboard for recurring client filings
+agency-client-approval-rounds | Getting agency work approved without endless rounds
+agency-scope-creep-change-requests | Catching scope creep in agency retainers
+agency-monthly-client-report | A monthly client report people read
+recruitment-agency-resume-screening | AI resume screening for a recruitment agency
+travel-agency-quote-changes | Keeping travel quotes right through changes

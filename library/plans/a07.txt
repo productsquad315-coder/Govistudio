@@ -1,0 +1,99 @@
+rmc-order-booking-details-before-first-load | What to confirm before booking a concrete pour
+reconcile-challans-against-concrete-contract-quantity | Reconciling delivery challans with contract quantity
+rejected-concrete-load-record-and-follow-up | When a concrete load is rejected at site
+transit-mixer-turnaround-time-breakdown | Where transit mixer turnaround time goes
+batch-slip-challan-invoice-mismatch-checks | Batch slip, challan and invoice mismatches
+rmc-raw-material-stock-reconciliation | Reconciling cement, aggregate and admixture stock
+concrete-cube-test-register-traceability | A cube test register you can trace back
+concrete-dispatch-sequencing-on-pour-day | Sequencing concrete trucks on a heavy pour day
+rmc-plant-end-of-day-closing-checklist | End of day closing checklist for an RMC plant
+weighbridge-slip-matching-for-inward-material | Matching weighbridge slips to supplier bills
+concrete-pump-booking-and-pipeline-planning | Booking concrete pumps without clashes
+builder-short-quantity-complaint-investigation | Handling a short quantity complaint on concrete
+collections-follow-up-for-concrete-suppliers | Collections follow-up for concrete supply accounts
+transit-mixer-diesel-consumption-checks | Checking diesel use across transit mixers
+plant-breakdown-mid-pour-response-plan | Plant breakdown in the middle of a pour
+ready-mix-concrete-quotation-terms-checklist | What a ready-mix concrete quotation should state
+daily-site-progress-report-format | A daily site report that people actually read
+site-material-indent-to-purchase-order | From site material indent to purchase order
+measurement-records-to-running-account-bill | From site measurements to the running bill
+extra-work-variation-records-for-contractors | Recording extra work before it is forgotten
+subcontractor-measurement-and-payment-checks | Checking subcontractor bills before payment
+construction-labour-attendance-and-gang-records | Labour attendance records across gangs
+snag-list-workflow-before-handover | Running a snag list to closure before handover
+retention-money-tracking-for-contractors | Tracking retention money so it is not forgotten
+building-estimate-mistakes-before-quoting | Estimate mistakes to catch before quoting a job
+reinforcement-steel-reconciliation-on-site | Reconciling reinforcement steel on site
+cement-consumption-check-against-work-done | Checking cement use against work done
+construction-drawing-revision-control-on-site | Keeping old drawings off the site
+site-photo-records-that-support-bills | Site photos that support your bills
+hindrance-register-for-construction-delays | A hindrance register for delays on site
+shuttering-and-scaffolding-hire-tracking | Tracking hired shuttering and scaffolding
+site-petty-cash-records-and-approvals | Site petty cash without month end guesswork
+post-handover-defect-complaint-tracking | Tracking defect complaints after handover
+three-week-lookahead-planning-for-sites | A three week lookahead for a building site
+hardware-dealer-whatsapp-order-to-invoice | Turning WhatsApp orders into correct invoices
+contractor-credit-limits-for-material-dealers | Credit limits for contractor accounts
+ageing-report-to-collection-calls-for-dealers | Turning an ageing report into collection calls
+tile-shade-and-batch-lot-tracking | Tracking tile shade and batch lots
+transit-damage-claims-with-suppliers | Claiming transit damage from a supplier
+quoting-a-house-material-list | Quoting a handwritten house material list
+part-delivery-balance-tracking-for-dealers | Tracking part deliveries and pending balances
+hardware-store-dead-stock-review | Reviewing dead stock in a hardware store
+hardware-item-master-naming-cleanup | Cleaning up item names in a hardware shop
+quotation-validity-when-material-rates-move | Quotation validity when material rates move
+site-delivery-proof-for-building-materials | Proof of delivery at a building site
+unused-material-return-policy-for-dealers | Taking back unused building material
+supplier-scheme-and-discount-claim-tracking | Tracking supplier scheme claims
+dealer-pending-supplier-order-follow-up | Chasing pending orders with your suppliers
+cut-to-size-order-errors-plywood-glass | Avoiding cut to size order mistakes
+shop-floor-job-card-design | Designing a job card the shop floor will fill
+job-shop-quotation-costing-sheet | Costing a job work quotation line by line
+reading-customer-enquiries-and-drawings-for-rfq | Turning a customer enquiry into a complete RFQ
+manufacturer-purchase-order-follow-up-routine | A purchase follow-up routine for small factories
+material-shortage-list-before-production | Finding shortages before production starts
+incoming-material-inspection-records | Incoming inspection records that get used
+customer-quality-complaint-investigation-steps | Investigating a customer quality complaint
+rejection-and-rework-register-for-factories | A rejection and rework register that drives fixes
+machine-breakdown-log-that-shows-patterns | A machine breakdown log that shows patterns
+preventive-maintenance-checklists-for-small-plants | Preventive maintenance for a small plant
+die-mould-and-tool-tracking | Knowing where every die and tool is
+outside-job-work-challan-tracking | Tracking material sent out for job work
+weekly-production-plan-for-small-factories | A weekly production plan that survives Tuesday
+factory-shift-handover-notes-template | Shift handover notes for a factory floor
+batch-traceability-for-small-manufacturers | Batch traceability without a big system
+pre-dispatch-document-check-for-manufacturers | A pre-dispatch check for factory shipments
+measuring-instrument-calibration-register | Keeping a calibration register current
+customer-purchase-order-review-before-acceptance | Reviewing a customer PO before accepting it
+shop-floor-drawing-revision-control | Drawing revisions on a machine shop floor
+cycle-counting-for-factory-stores | Cycle counting a factory store
+downtime-reason-codes-for-machines | Downtime reason codes operators will use
+factory-scrap-recording-and-sale-control | Recording factory scrap before it is sold
+ac-breakdown-call-intake-questions | Questions to ask on an AC breakdown call
+technician-daily-schedule-for-service-firms | Building a technician's day that holds
+annual-maintenance-contract-visit-planning | Planning AMC visits across the year
+field-service-report-signed-at-site | A service report the customer will sign
+service-van-stock-list-for-fewer-return-visits | Van stock that cuts return visits
+compressor-warranty-claim-paperwork | Paperwork for a compressor warranty claim
+plumbing-leak-call-triage-on-phone | Triage for plumbing leak calls
+electrical-work-site-visit-quotation | Quoting electrical work after a site visit
+air-conditioner-installation-site-survey | Site survey before quoting an AC installation
+repeat-visit-review-for-service-businesses | Reviewing repeat visits without blame
+after-hours-emergency-call-rules | Rules for after hours service calls
+technician-arrival-window-messages | Arrival messages that stop where-are-you calls
+amc-renewal-follow-up-for-service-firms | Following up AMC renewals before they lapse
+replaced-part-return-and-labelling | What to do with the old part after a repair
+electrical-panel-maintenance-report-for-clients | Panel maintenance reports clients can act on
+garage-vehicle-intake-job-card-walkaround | Vehicle intake that prevents later disputes
+extra-repair-approval-on-whatsapp | Getting approval for extra repair work
+workshop-spare-parts-request-flow | Moving spare parts requests from bay to store
+garage-bay-and-mechanic-scheduling | Scheduling bays and mechanics in a garage
+vehicles-waiting-for-parts-tracker | Tracking vehicles waiting for parts
+vehicle-parts-warranty-claim-evidence | Evidence for a vehicle parts warranty claim
+usage-based-vehicle-service-reminders | Service reminders based on how a vehicle is used
+garage-comeback-job-handling | Handling a comeback job at a garage
+two-wheeler-service-delivery-handover | Handing back a serviced two-wheeler
+accident-repair-insurance-job-workflow | Running an accident repair insurance job
+fleet-vehicle-service-record-keeping | Service records for a small fleet customer
+battery-and-tyre-warranty-record-keeping | Battery and tyre warranty records at the counter
+comparing-building-material-supplier-quotes | Comparing supplier quotes on the same basis

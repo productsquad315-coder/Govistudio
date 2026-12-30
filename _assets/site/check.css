@@ -1,0 +1,11 @@
+.brand__logo-image{display:block;width:clamp(7rem,11vw,9.5rem);height:auto;mix-blend-mode:multiply}
+.brand__symbol{display:none!important}
+.mnav__brand-logo{display:block;width:clamp(8rem,32vw,11rem)}
+.mnav__brand-logo img{display:block;width:100%;height:auto}
+.govistudio-footer-logo{display:block;width:min(22rem,78vw);height:auto;mix-blend-mode:screen}
+/* Palette fixes: dark ink on sky, readable text on every surface */
+.btn,.btn--secondary,.btn--md,.btn--primary,.btn--accent{color:#06222e!important}
+.btn:hover{background:#8fd8ee!important;border-color:#8fd8ee!important}
+.btn svg,.btn .icon{stroke:#06222e!important}
+.road-journey-shell .journey__click{color:#06222e!important}
+.deck--products .deck-card__front .btn{color:#06222e!important}

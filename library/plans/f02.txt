@@ -1,0 +1,88 @@
+family-medicine/vaccination-due-list-builder | Vaccination due-list builder for paediatric clinics
+family-medicine/vaccine-card-photo-transcriber | Vaccine card transcriber for new child patients
+family-medicine/vaccine-vial-batch-recorder | Vaccine batch and vial recorder at the injection table
+family-medicine/vaccine-fridge-order-forecaster | Vaccine order forecaster from the due list
+family-medicine/newborn-discharge-summary-registrar | Newborn registration from a discharge summary
+family-medicine/school-health-form-prefiller | School health form pre-filler for paediatricians
+family-medicine/school-vaccine-camp-consent-collector | Consent collector for school vaccination camps
+family-medicine/school-screening-sheet-data-entry | School screening sheet entry and parent slips
+family-medicine/growth-measurement-entry-checker | Growth measurement entry checker for child records
+family-medicine/sick-leave-certificate-request-drafter | Sick leave certificate request drafter for GPs
+family-medicine/repeat-prescription-request-sorter | Repeat prescription request sorter for GP clinics
+family-medicine/home-visit-round-planner | Home visit round planner for family doctors
+family-medicine/same-day-sick-child-slot-release | Same-day slot release planner for sick children
+family-medicine/family-shared-number-record-linker | Family record linker for shared mobile numbers
+family-medicine/sibling-appointment-bundler | Sibling appointment bundler for paediatric desks
+family-medicine/guardian-permission-register-checker | Guardian permission checker for child visits
+family-medicine/adult-child-contact-handover | Record contact handover when a child turns adult
+family-medicine/fitness-certificate-exam-pack-builder | Fitness certificate exam pack builder
+family-medicine/approved-handout-language-versioner | Parent handout language versioner for clinics
+family-medicine/night-parent-message-router | Overnight parent message router for paediatrics
+family-medicine/home-sample-collection-coordinator | Home sample collection coordinator for GP patients
+family-medicine/family-reimbursement-paper-packer | OPD reimbursement paper packer for families
+womens-health/ivf-cycle-day-message-planner | IVF cycle-day message planner
+womens-health/antenatal-visit-calendar-builder | Antenatal visit calendar builder
+womens-health/stimulation-scan-slot-allocator | Follicle scan slot allocator for stimulation cycles
+womens-health/egg-retrieval-theatre-list-builder | Egg retrieval day theatre list builder
+womens-health/andrology-sample-slot-planner | Andrology sample slot planner
+womens-health/ivf-consent-pack-checker | IVF consent pack completeness checker
+womens-health/embryology-label-witness-log-reconciler | Embryology witnessing log reconciler
+womens-health/embryo-storage-renewal-tracker | Embryo storage renewal tracker
+womens-health/cryotank-nitrogen-refill-log-monitor | Cryotank nitrogen refill log monitor
+womens-health/fertility-injection-stock-forecaster | Fertility injection stock forecaster
+womens-health/cancelled-cycle-credit-calculator | Cancelled cycle credit calculator
+womens-health/donor-surrogacy-file-checklist-keeper | Donor and surrogacy file checklist keeper
+womens-health/fertility-registry-return-collector | Fertility registry return data collector
+womens-health/beta-hcg-result-call-scheduler | Pregnancy test result call scheduler
+womens-health/period-day-one-call-logger | Day one period call logger
+womens-health/partner-record-consent-linker | Partner record and consent linker
+womens-health/maternity-package-bill-reconciler | Maternity package bill reconciler
+womens-health/expected-delivery-month-register | Expected delivery month capacity register
+womens-health/obstetric-scan-register-checker | Obstetric scan register completeness checker
+womens-health/postnatal-follow-up-handover-builder | Postnatal follow-up handover builder
+womens-health/cervical-screening-recall-list-builder | Cervical screening recall list builder
+womens-health/chaperone-scan-room-roster-builder | Chaperone and scan room roster builder
+specialist-care/holter-recorder-loan-scheduler | Holter recorder loan scheduler
+specialist-care/treadmill-test-preparation-message-builder | Treadmill test preparation message builder
+specialist-care/pacemaker-check-register-keeper | Pacemaker follow-up register keeper
+specialist-care/inr-test-recall-chaser | INR test recall chaser
+specialist-care/angiography-preauth-pack-assembler | Angiography pre-authorisation pack assembler
+specialist-care/cardiac-implant-sticker-recorder | Cardiac implant sticker recorder
+specialist-care/diabetes-annual-checks-due-tracker | Diabetes annual checks due tracker
+specialist-care/glucose-diary-photo-compiler | Glucose diary photo compiler
+specialist-care/sensor-and-pen-needle-refill-forecaster | Sensor and pen needle refill reminder planner
+specialist-care/diabetes-education-batch-scheduler | Diabetes education batch scheduler
+specialist-care/fasting-post-meal-sample-timer | Fasting and post-meal sample timer
+specialist-care/ureteric-stent-removal-tracker | Ureteric stent removal tracker
+specialist-care/uroflow-full-bladder-queue-manager | Uroflow full-bladder queue manager
+specialist-care/lithotripsy-session-day-planner | Lithotripsy machine session planner
+specialist-care/bladder-diary-compiler | Bladder diary compiler
+specialist-care/urology-specimen-report-chaser | Urology specimen report chaser
+specialist-care/orthopaedic-loaner-implant-set-coordinator | Loaner implant set coordinator for orthopaedics
+specialist-care/plaster-cast-review-date-tracker | Plaster cast review date tracker
+specialist-care/fracture-clinic-xray-first-router | Fracture clinic X-ray-first router
+specialist-care/post-surgery-physio-handover-drafter | Post-surgery physiotherapy handover drafter
+specialist-care/return-to-work-note-drafter | Return-to-work note drafter for orthopaedics
+specialist-care/surgical-fitness-clearance-chaser | Surgical fitness clearance chaser
+eye-ent/cataract-list-lens-availability-matcher | Cataract list lens availability matcher
+eye-ent/surgical-eye-side-document-checker | Operative eye side document checker
+eye-ent/cataract-claim-paper-assembler | Cataract claim paper assembler
+eye-ent/post-cataract-drop-chart-builder | Post-cataract eye drop chart builder
+eye-ent/intravitreal-injection-series-scheduler | Eye injection series scheduler
+eye-ent/dilation-waiting-room-timer | Dilation waiting room timer
+eye-ent/refraction-lane-queue-balancer | Refraction lane queue balancer
+eye-ent/visual-field-repeat-slot-planner | Visual field repeat slot planner
+eye-ent/eye-scanner-export-patient-matcher | Eye scanner export to patient matcher
+eye-ent/spectacle-order-lab-tracker | Spectacle order and lab tracker
+eye-ent/contact-lens-trial-reorder-tracker | Contact lens trial and reorder tracker
+eye-ent/eye-camp-referral-follow-up-lister | Eye camp referral follow-up lister
+eye-ent/corneal-graft-waiting-list-register | Corneal graft waiting list register
+eye-ent/hearing-aid-trial-loan-tracker | Hearing aid trial loan tracker
+eye-ent/hearing-aid-service-warranty-reminder | Hearing aid service and warranty reminder
+eye-ent/audiometry-booth-session-scheduler | Audiometry booth session scheduler
+eye-ent/newborn-hearing-rescreen-tracker | Newborn hearing rescreen tracker
+eye-ent/implant-mapping-session-planner | Cochlear implant mapping session planner
+eye-ent/ent-endoscopy-clip-filer | ENT endoscopy clip filer
+eye-ent/nasendoscope-reprocessing-log-matcher | Nasendoscope reprocessing log matcher
+eye-ent/allergy-shot-visit-series-planner | Allergy shot visit series planner
+eye-ent/school-holiday-tonsil-surgery-waitlist-planner | School holiday ENT surgery waitlist planner

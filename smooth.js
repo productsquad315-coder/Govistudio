@@ -8,7 +8,7 @@
   css.textContent = `
     .fcase__media{transform:perspective(1100px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg)) scale(var(--ts,1));transition:transform .6s cubic-bezier(.2,.7,.2,1);will-change:transform;transform-style:preserve-3d}
     .fcase__media.is-tilt{transition:transform .12s linear}
-    .fcase__media::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:5;opacity:var(--to,0);transition:opacity .5s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.16),rgba(189,108,247,.08) 28%,transparent 55%);mix-blend-mode:screen}`;
+    .fcase__media::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:5;opacity:var(--to,0);transition:opacity .5s;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.16),rgba(98,195,224,.08) 28%,transparent 55%);mix-blend-mode:screen}`;
   document.head.append(css);
 
   let active = null;

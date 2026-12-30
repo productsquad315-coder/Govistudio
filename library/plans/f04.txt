@@ -1,0 +1,88 @@
+clinic-front-desk/walk-in-wait-time-estimator | Walk-in wait time estimator for a clinic queue
+clinic-front-desk/patient-chat-message-sorter | Patient chat sorter for the front desk inbox
+clinic-front-desk/intake-form-completeness-checker | Intake form completeness checker
+clinic-front-desk/id-photo-registration-field-reader | ID photo reader for patient registration
+clinic-front-desk/doctor-running-late-notifier | Doctor running late notifier
+clinic-front-desk/cancelled-slot-waitlist-filler | Waitlist filler for cancelled slots
+clinic-front-desk/appointment-slot-length-suggester | Appointment slot length suggester
+clinic-front-desk/patient-message-translation-assistant | Translation assistant for patient messages
+clinic-front-desk/self-check-in-appointment-matcher | Self check-in matcher for arriving patients
+clinic-front-desk/reception-shift-handover-summary | Reception shift handover summary
+clinic-front-desk/voice-command-appointment-booking | Voice commands for booking appointments
+clinic-front-desk/family-visit-slot-grouper | Family visit slot grouper
+clinic-front-desk/pre-visit-instruction-sender | Pre-visit instruction sender
+clinic-front-desk/approved-answer-clinic-question-bot | Clinic question bot with approved answers only
+clinic-front-desk/reschedule-request-slot-finder | Reschedule request handler for clinics
+clinic-front-desk/priority-queue-order-assistant | Queue order assistant with written priority rules
+clinic-front-desk/room-and-equipment-clash-detector | Room and equipment clash detector
+clinic-front-desk/desk-complaint-capture-router | Complaint capture and routing at the desk
+clinic-front-desk/patient-feedback-comment-sorter | Patient feedback comment sorter
+clinic-front-desk/next-day-appointment-list-checker | Next-day appointment list checker
+clinic-front-desk/vendor-and-rep-enquiry-sorter | Vendor and medical rep enquiry sorter
+clinic-front-desk/doctor-leave-reschedule-planner | Doctor leave reschedule planner
+clinic-billing/unbilled-visit-detector | Unbilled visit detector
+clinic-billing/insurance-card-pre-visit-check | Pre-visit insurance detail collector
+clinic-billing/preauthorisation-document-pack-builder | Pre-authorisation document pack builder
+clinic-billing/insurer-query-letter-reader | Insurer query letter reader
+clinic-billing/claim-rejection-reason-sorter | Claim rejection reason sorter
+clinic-billing/pending-claim-follow-up-tracker | Pending claim follow-up tracker
+clinic-billing/insurer-settlement-claim-reconciler | Insurer settlement reconciliation
+clinic-billing/day-end-collection-reconciler | Day-end collection reconciliation
+clinic-billing/upi-receipt-invoice-matcher | UPI receipt to invoice matcher
+clinic-billing/unusual-discount-flagger | Unusual discount flagger
+clinic-billing/treatment-estimate-draft-builder | Treatment estimate drafter
+clinic-billing/overdue-balance-reminder-drafter | Overdue balance reminder drafter
+clinic-billing/instalment-plan-missed-payment-watcher | Instalment plan missed payment watcher
+clinic-billing/prepaid-package-balance-tracker | Prepaid package balance tracker
+clinic-billing/double-charge-invoice-detector | Double charge detector for patient invoices
+clinic-billing/corporate-account-monthly-statement-builder | Corporate account monthly statement builder
+clinic-billing/payer-rate-list-mismatch-checker | Payer rate list mismatch checker
+clinic-billing/refund-request-ledger-checker | Refund request checker
+clinic-billing/advance-deposit-adjustment-checker | Advance deposit adjustment checker
+clinic-billing/visiting-doctor-share-statement-checker | Visiting doctor share statement checker
+clinic-billing/patient-bill-question-explainer | Bill question explainer
+clinic-billing/invoice-field-completeness-checker | Invoice field checker before issue
+clinic-records/duplicate-patient-record-matcher | Duplicate patient record matcher
+clinic-records/audit-log-anomaly-summary | Audit log anomaly summary
+clinic-records/scanned-paper-file-classifier | Scanned paper file classifier
+clinic-records/misfiled-document-name-checker | Misfiled document checker
+clinic-records/missing-consent-record-finder | Missing consent record finder
+clinic-records/patient-data-request-assembler | Patient data request assembler
+clinic-records/third-party-detail-redaction-assistant | Redaction assistant for record copies
+clinic-records/wrong-recipient-message-checker | Wrong recipient checker for outgoing reports
+clinic-records/staff-access-role-review-assistant | Staff access review assistant
+clinic-records/dormant-and-departed-login-finder | Departed and dormant login finder
+clinic-records/unsigned-visit-note-chaser | Unsigned visit note chaser
+clinic-records/dictated-visit-note-drafter | Dictated visit note drafter
+clinic-records/referral-letter-draft-from-record | Referral letter drafter
+clinic-records/patient-certificate-request-drafter | Certificate and summary request drafter
+clinic-records/old-case-card-digitiser | Old case card digitiser
+clinic-records/conflicting-record-field-finder | Conflicting record field finder
+clinic-records/privacy-incident-timeline-builder | Privacy incident timeline builder
+clinic-records/record-retention-review-lister | Record retention review lister
+clinic-records/shared-phone-number-resolver | Shared phone number resolver
+clinic-records/teaching-case-de-identification-assistant | De-identification assistant for teaching cases
+clinic-records/incoming-lab-report-patient-matcher | Incoming lab report matcher
+clinic-records/outside-records-first-visit-summary | Outside records summary for a first visit
+clinic-management/consumable-reorder-point-suggester | Consumable reorder point suggester
+clinic-management/stock-expiry-date-watch | Stock expiry watch
+clinic-management/supplier-bill-purchase-order-matcher | Supplier bill to purchase order matcher
+clinic-management/stock-count-variance-investigator | Stock count variance investigator
+clinic-management/supplier-price-change-alert | Supplier price change alert
+clinic-management/staff-roster-draft-builder | Staff roster draft builder
+clinic-management/equipment-service-due-tracker | Equipment service due tracker
+clinic-management/owner-daily-digest | Owner's daily clinic digest
+clinic-management/hourly-appointment-demand-forecast | Appointment demand forecast by hour
+clinic-management/room-utilisation-gap-analyser | Room utilisation gap analyser
+clinic-management/expense-receipt-categoriser | Expense receipt categoriser
+clinic-management/procedure-consumable-usage-estimator | Procedure consumable usage estimator
+clinic-management/clinic-fridge-temperature-monitor | Clinic fridge temperature monitor
+clinic-management/licence-renewal-date-tracker | Licence and contract renewal tracker
+clinic-management/outsourced-lab-job-tracker | Outsourced lab job tracker
+clinic-management/public-review-reply-drafter | Public review reply drafter
+clinic-management/referral-source-tally-assistant | Referral source tally assistant
+clinic-management/steriliser-cycle-log-checker | Steriliser cycle log checker
+clinic-management/biomedical-waste-log-gap-checker | Biomedical waste log gap checker
+clinic-management/attendance-payroll-exception-lister | Attendance exceptions before payroll
+clinic-management/plain-language-report-question-answerer | Plain language questions on clinic reports
+clinic-management/branch-stock-transfer-suggester | Branch stock transfer suggester

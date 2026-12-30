@@ -1,110 +1,3869 @@
 {
-  "version": "https://jsonfeed.org/version/1.1",
-  "title": "Govistudio",
-  "home_page_url": "https://www.govistudio.com/",
-  "feed_url": "https://www.govistudio.com/api/feed.json",
-  "items": [
-    {
-      "id": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide/",
-      "url": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide/",
-      "title": "What Is AI in Business (Simple Guide)",
-      "summary": "Most business owners hear \"AI\" and picture robots or supercomputers. The reality is far simpler — and far more relevant to how traditional businesses…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/how-ai-works-in-business/",
-      "url": "https://www.govistudio.com/blog/how-ai-works-in-business/",
-      "title": "How AI Works in Business",
-      "summary": "Understanding how AI works in business does not require a computer science degree. It requires understanding one simple idea: AI is software that learns…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders/",
-      "url": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders/",
-      "title": "AI Explained for Non-Tech Founders",
-      "summary": "You built your business without machine learning. You probably do not know what a neural network is, and that is fine. Here is what you actually need to…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-traditional-businesses/",
-      "url": "https://www.govistudio.com/blog/ai-for-traditional-businesses/",
-      "title": "AI for Traditional Businesses",
-      "summary": "Traditional businesses — manufacturers, distributors, service firms, retailers, healthcare providers, logistics companies — are not the businesses most…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-basics-for-companies/",
-      "url": "https://www.govistudio.com/blog/ai-basics-for-companies/",
-      "title": "AI Basics for Companies",
-      "summary": "Before investing in AI, companies need a clear understanding of what it is, what it is not, and how it creates value in a business context. This is that…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained/",
-      "url": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained/",
-      "title": "AI Systems vs Tools Explained",
-      "summary": "The difference between an AI system and an AI tool is the difference between building a capability and buying a feature. Both have their place, but…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-vs-automation-explained/",
-      "url": "https://www.govistudio.com/blog/ai-vs-automation-explained/",
-      "title": "AI vs Automation Explained",
-      "summary": "AI and automation are often used interchangeably. They are not the same thing. Understanding the difference helps businesses make better decisions about…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-beginners-in-business/",
-      "url": "https://www.govistudio.com/blog/ai-for-beginners-in-business/",
-      "title": "AI for Beginners in Business",
-      "summary": "If you have never implemented AI before and do not know where to start, this guide is for you. No jargon. No hype. Just the fundamentals you need to make…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/how-ai-is-changing-businesses/",
-      "url": "https://www.govistudio.com/blog/how-ai-is-changing-businesses/",
-      "title": "How AI Is Changing Businesses",
-      "summary": "AI is not changing businesses by replacing them with robots. It is changing them by removing the manual friction that limits how fast they can grow, how…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses/",
-      "url": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses/",
-      "title": "AI Use Cases in Real Businesses",
-      "summary": "Every AI conversation eventually comes back to the same question: \"Show me where it actually works.\" This is that answer — real use cases, real business…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-daily-business-operations/",
-      "url": "https://www.govistudio.com/blog/ai-for-daily-business-operations/",
-      "title": "AI for Daily Business Operations",
-      "summary": "The most valuable AI is not the AI that makes headlines — it is the AI running quietly in the background of your operations, handling the daily work that…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-office-work-automation/",
-      "url": "https://www.govistudio.com/blog/ai-for-office-work-automation/",
-      "title": "AI for Office Work Automation",
-      "summary": "Office work is the invisible cost in most businesses. It is the hours spent on data entry, report preparation, email management, document handling, and…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-decision-making/",
-      "url": "https://www.govistudio.com/blog/ai-for-decision-making/",
-      "title": "AI for Decision-Making",
-      "summary": "Every business makes thousands of decisions every week. Most of them are never recognized as decisions at all — they are just the routine judgments that…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-for-business-growth/",
-      "url": "https://www.govistudio.com/blog/ai-for-business-growth/",
-      "title": "AI for Business Growth",
-      "summary": "Growth is the most common business objective and one of the most consistent AI value drivers. When AI handles the operational work, your business can grow…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/ai-systems-overview/",
-      "url": "https://www.govistudio.com/blog/ai-systems-overview/",
-      "title": "AI Systems Overview",
-      "summary": "This overview covers what AI systems are, how they are structured, where they deliver value, and how traditional businesses can approach them"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses/",
-      "url": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses/",
-      "title": "How to Use AI in Traditional Businesses",
-      "summary": "Using AI in a traditional business does not require a technology team or a large IT budget. It requires clarity about your business processes, a…"
-    },
-    {
-      "id": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company/",
-      "url": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company/",
-      "title": "How to Implement AI in Your Company",
-      "summary": "Implementation is where AI investments succeed or fail. The technology is rarely the problem. The process of deploying it correctly is what determines…"
-    }
-  ]
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Govistudio",
+ "home_page_url": "https://www.govistudio.com/",
+ "feed_url": "https://www.govistudio.com/api/feed.json",
+ "items": [
+  {
+   "id": "https://www.govistudio.com/blog/ai-basics-for-companies",
+   "url": "https://www.govistudio.com/blog/ai-basics-for-companies",
+   "title": "AI Basics for Companies",
+   "summary": "Before investing in AI, companies need a clear understanding of what it is, what it is not, and how it creates value in a business context. This is that…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders",
+   "url": "https://www.govistudio.com/blog/ai-explained-for-non-tech-founders",
+   "title": "AI Explained for Non-Tech Founders",
+   "summary": "You built your business without machine learning. You probably do not know what a neural network is, and that is fine. Here is what you actually need to…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-beginners-in-business",
+   "url": "https://www.govistudio.com/blog/ai-for-beginners-in-business",
+   "title": "AI for Beginners in Business",
+   "summary": "If you have never implemented AI before and do not know where to start, this guide is for you. No jargon. No hype. Just the fundamentals you need to make…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-business-growth",
+   "url": "https://www.govistudio.com/blog/ai-for-business-growth",
+   "title": "AI for Business Growth",
+   "summary": "Growth is the most common business objective and one of the most consistent AI value drivers. When AI handles the operational work, your business can grow…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-daily-business-operations",
+   "url": "https://www.govistudio.com/blog/ai-for-daily-business-operations",
+   "title": "AI for Daily Business Operations",
+   "summary": "The most valuable AI is not the AI that makes headlines — it is the AI running quietly in the background of your operations, handling the daily work that…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-decision-making",
+   "url": "https://www.govistudio.com/blog/ai-for-decision-making",
+   "title": "AI for Decision-Making",
+   "summary": "Every business makes thousands of decisions every week. Most of them are never recognized as decisions at all — they are just the routine judgments that…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-office-work-automation",
+   "url": "https://www.govistudio.com/blog/ai-for-office-work-automation",
+   "title": "AI for Office Work Automation",
+   "summary": "Office work is the invisible cost in most businesses. It is the hours spent on data entry, report preparation, email management, document handling, and…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-for-traditional-businesses",
+   "url": "https://www.govistudio.com/blog/ai-for-traditional-businesses",
+   "title": "AI for Traditional Businesses",
+   "summary": "Traditional businesses — manufacturers, distributors, service firms, retailers, healthcare providers, logistics companies — are not the businesses most…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-systems-overview",
+   "url": "https://www.govistudio.com/blog/ai-systems-overview",
+   "title": "AI Systems Overview",
+   "summary": "This overview covers what AI systems are, how they are structured, where they deliver value, and how traditional businesses can approach them",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained",
+   "url": "https://www.govistudio.com/blog/ai-systems-vs-tools-explained",
+   "title": "AI Systems vs Tools Explained",
+   "summary": "The difference between an AI system and an AI tool is the difference between building a capability and buying a feature. Both have their place, but…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses",
+   "url": "https://www.govistudio.com/blog/ai-use-cases-in-real-businesses",
+   "title": "AI Use Cases in Real Businesses",
+   "summary": "Every AI conversation eventually comes back to the same question: \"Show me where it actually works.\" This is that answer — real use cases, real business…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-vs-automation-explained",
+   "url": "https://www.govistudio.com/blog/ai-vs-automation-explained",
+   "title": "AI vs Automation Explained",
+   "summary": "AI and automation are often used interchangeably. They are not the same thing. Understanding the difference helps businesses make better decisions about…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/how-ai-is-changing-businesses",
+   "url": "https://www.govistudio.com/blog/how-ai-is-changing-businesses",
+   "title": "How AI Is Changing Businesses",
+   "summary": "AI is not changing businesses by replacing them with robots. It is changing them by removing the manual friction that limits how fast they can grow, how…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/how-ai-works-in-business",
+   "url": "https://www.govistudio.com/blog/how-ai-works-in-business",
+   "title": "How AI Works in Business",
+   "summary": "Understanding how AI works in business does not require a computer science degree. It requires understanding one simple idea: AI is software that learns…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company",
+   "url": "https://www.govistudio.com/blog/how-to-implement-ai-in-your-company",
+   "title": "How to Implement AI in Your Company",
+   "summary": "Implementation is where AI investments succeed or fail. The technology is rarely the problem. The process of deploying it correctly is what determines…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses",
+   "url": "https://www.govistudio.com/blog/how-to-use-ai-in-traditional-businesses",
+   "title": "How to Use AI in Traditional Businesses",
+   "summary": "Using AI in a traditional business does not require a technology team or a large IT budget. It requires clarity about your business processes, a…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide",
+   "url": "https://www.govistudio.com/blog/what-is-ai-in-business-simple-guide",
+   "title": "What Is AI in Business (Simple Guide)",
+   "summary": "Most business owners hear \"AI\" and picture robots or supercomputers. The reality is far simpler — and far more relevant to how traditional businesses…",
+   "tags": [
+    "AI basics for business"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-front-desk-opening-checklist",
+   "url": "https://www.govistudio.com/blog/dental-front-desk-opening-checklist",
+   "title": "A dental front desk opening checklist for the first 30 minutes",
+   "summary": "What a dental receptionist should check before the first patient: diary gaps, lab cases due, sterilised kits, overnight messages and dues.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-toothache-phone-call-booking-script",
+   "url": "https://www.govistudio.com/blog/dental-toothache-phone-call-booking-script",
+   "title": "Toothache calls: a phone script that books without diagnosing",
+   "summary": "A front desk script for callers in dental pain: the questions to ask, when to interrupt the dentist, and the words a receptionist should avoid.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-walk-in-queue-rules",
+   "url": "https://www.govistudio.com/blog/dental-walk-in-queue-rules",
+   "title": "Walk-in patients at a dental clinic: queue rules that hold",
+   "summary": "How to slot walk-ins between dental appointments without making booked patients wait, with a simple priority order the desk can explain aloud.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/new-dental-patient-intake-form-fields",
+   "url": "https://www.govistudio.com/blog/new-dental-patient-intake-form-fields",
+   "title": "What a new dental patient form should ask, and why",
+   "summary": "A field-by-field guide to a dental intake form that the chair actually reads: identity, medical flags, dental history and contact choices.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-front-desk-day-end-close",
+   "url": "https://www.govistudio.com/blog/dental-front-desk-day-end-close",
+   "title": "Closing a dental front desk: the ten-minute day-end routine",
+   "summary": "Match the diary to bills, confirm tomorrow's lab cases, and chase the loose ends before the shutter comes down at your dental clinic.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chairside-to-front-desk-checkout-slip",
+   "url": "https://www.govistudio.com/blog/chairside-to-front-desk-checkout-slip",
+   "title": "The checkout handover from dental chair to front desk",
+   "summary": "A short checkout slip that tells reception what was done, what to bill and what to book next, so patients are not asked twice at the counter.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/booking-notes-for-anxious-dental-patients",
+   "url": "https://www.govistudio.com/blog/booking-notes-for-anxious-dental-patients",
+   "title": "Booking anxious dental patients: what to note and pass on",
+   "summary": "How reception can spot a nervous dental patient, record what helps them, and arrange the slot so the chair team is prepared before they arrive.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/booking-childrens-dental-visits-front-desk",
+   "url": "https://www.govistudio.com/blog/booking-childrens-dental-visits-front-desk",
+   "title": "Booking a child's dental visit: questions for the front desk",
+   "summary": "What reception should ask a parent before booking a child's dental appointment: timing, guardian details, history and who will attend.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-treatment-cost-questions-on-phone",
+   "url": "https://www.govistudio.com/blog/dental-treatment-cost-questions-on-phone",
+   "title": "How to answer \"how much is a root canal?\" on the phone",
+   "summary": "A way for dental reception to answer fee questions honestly without quoting a case nobody has examined, with scripts and a written fee sheet.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-receptionist-first-week-training",
+   "url": "https://www.govistudio.com/blog/dental-receptionist-first-week-training",
+   "title": "A first-week training plan for a new dental receptionist",
+   "summary": "A day-by-day plan covering the diary, dental terms, tooth numbering, lab cases, money handling and what a new receptionist must never decide.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-appointment-length-table",
+   "url": "https://www.govistudio.com/blog/dental-appointment-length-table",
+   "title": "Building an appointment length table for your dental chairs",
+   "summary": "Time real sittings, include setup and turnover, and build a per-dentist table so your dental diary stops promising what the chair cannot do.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/emergency-buffer-slots-dental-diary",
+   "url": "https://www.govistudio.com/blog/emergency-buffer-slots-dental-diary",
+   "title": "Holding emergency slots in a dental diary without waste",
+   "summary": "How many emergency gaps to hold, where to place them, when to release them, and how to log use so the dental diary reflects real demand.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/visiting-dental-consultant-day-scheduling",
+   "url": "https://www.govistudio.com/blog/visiting-dental-consultant-day-scheduling",
+   "title": "Scheduling a visiting orthodontist or implantologist day",
+   "summary": "Batch patients for a visiting dental specialist, confirm attendance, prepare records and kits, and avoid an empty chair or a crowded one.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-running-late-protocol",
+   "url": "https://www.govistudio.com/blog/dental-running-late-protocol",
+   "title": "When the dental chair runs late: who tells whom, and when",
+   "summary": "Set a delay threshold, give reception the right words, and decide which dental patients to move when a sitting overruns badly.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-short-notice-waitlist",
+   "url": "https://www.govistudio.com/blog/dental-short-notice-waitlist",
+   "title": "A short-notice list that can fill a cancelled dental chair",
+   "summary": "What to record on a dental waitlist, how to match a freed slot to the right patient, and the message that gets a quick yes or no.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-chair-turnover-task-split",
+   "url": "https://www.govistudio.com/blog/dental-chair-turnover-task-split",
+   "title": "Turning over a dental chair: who does what between patients",
+   "summary": "A task split for assistant, dentist and reception between dental patients, so surfaces, instruments, notes and billing do not collide.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/root-canal-multi-sitting-booking",
+   "url": "https://www.govistudio.com/blog/root-canal-multi-sitting-booking",
+   "title": "Booking root canal sittings as a series, not one at a time",
+   "summary": "Plan all root canal visits and the crown discussion together, so patients do not stop after the pain settles and the dental diary stays realistic.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-morning-huddle-agenda",
+   "url": "https://www.govistudio.com/blog/dental-morning-huddle-agenda",
+   "title": "A morning huddle agenda built around the dental diary",
+   "summary": "A ten-minute dental team huddle that covers today's risks, lab cases, special patients and open gaps, with a short written record.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-chair-breakdown-plan",
+   "url": "https://www.govistudio.com/blog/dental-chair-breakdown-plan",
+   "title": "A dental chair or compressor fails mid-day: the desk plan",
+   "summary": "What to do when a dental chair, compressor or suction stops working: safety first, sort the diary, tell patients, and record the fault.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-evening-weekend-slot-rules",
+   "url": "https://www.govistudio.com/blog/dental-evening-weekend-slot-rules",
+   "title": "Who gets the evening and Sunday dental slots",
+   "summary": "Rules for sharing scarce dental appointment times fairly, so long procedures and working patients get them and reviews do not use them up.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-lab-prescription-slip-fields",
+   "url": "https://www.govistudio.com/blog/dental-lab-prescription-slip-fields",
+   "title": "The dental lab slip: fields that prevent a phone call",
+   "summary": "What a dental lab prescription slip should carry, from tooth numbers and material to stage and return date, plus a check before dispatch.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/crown-and-bridge-case-tracking-register",
+   "url": "https://www.govistudio.com/blog/crown-and-bridge-case-tracking-register",
+   "title": "A crown and bridge tracking register your desk can trust",
+   "summary": "Track every dental lab case through sent, received, checked and fitted, with dates and owners, so nothing sits unnoticed in a drawer.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/booking-crown-fit-visits-around-lab-dates",
+   "url": "https://www.govistudio.com/blog/booking-crown-fit-visits-around-lab-dates",
+   "title": "Stop booking crown fits before the lab has delivered",
+   "summary": "How to set crown fit dates with a buffer, confirm only after the case is received, and word the change kindly when the dental lab is late.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/crown-shade-photo-handover",
+   "url": "https://www.govistudio.com/blog/crown-shade-photo-handover",
+   "title": "Shade selection records: getting colour to the lab intact",
+   "summary": "A routine for recording tooth shade with guide tabs and photographs, labelling the images and sending them so the dental lab can use them.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dental-lab-remake-log",
+   "url": "https://www.govistudio.com/blog/dental-lab-remake-log",
+   "title": "A crown remake log that shows where the fault starts",
+   "summary": "Log every dental remake and adjustment with a cause code, review it monthly with the lab, and fix the clinic steps that repeat.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/temporary-crown-follow-up-list",
+   "url": "https://www.govistudio.com/blog/temporary-crown-follow-up-list",
+   "title": "Patients wearing temporary crowns: the list to check weekly",
+   "summary": "A weekly list of dental patients still on temporaries, with why each is waiting and who calls, so provisional work does not become permanent.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/monthly-dental-lab-bill-reconciliation",
+   "url": "https://www.govistudio.com/blog/monthly-dental-lab-bill-reconciliation",
+   "title": "Reconciling the monthly dental lab bill case by case",
+   "summary": "Match each dental lab charge to a case sent, received and billed to a patient, and catch duplicates, free remakes and unbilled work.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/questions-to-ask-a-new-dental-lab",
+   "url": "https://www.govistudio.com/blog/questions-to-ask-a-new-dental-lab",
+   "title": "Questions to ask before sending cases to a new dental lab",
+   "summary": "Turnaround, pickup, materials, remake terms, digital files and data handling: what a dental clinic should settle before the first case.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/intraoral-scan-handoff-to-dental-lab",
+   "url": "https://www.govistudio.com/blog/intraoral-scan-handoff-to-dental-lab",
+   "title": "Sending intraoral scans to the lab without losing cases",
+   "summary": "Confirm upload, receipt and file quality for dental scans, and keep the case register complete when there is no physical box to notice.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/denture-stage-tracking-front-desk",
+   "url": "https://www.govistudio.com/blog/denture-stage-tracking-front-desk",
+   "title": "Tracking denture cases through impressions, try-in and fit",
+   "summary": "A stage-by-stage tracker for complete and partial dentures, with patient visits, lab trips, waiting days and the adjustment reviews.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/unfitted-crowns-sitting-in-the-drawer",
+   "url": "https://www.govistudio.com/blog/unfitted-crowns-sitting-in-the-drawer",
+   "title": "Unfitted crowns in the drawer: how to clear and prevent them",
+   "summary": "Audit the dental crowns and bridges never fitted, contact patients in order of risk, and change the booking steps that let them pile up.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/aligner-treatment-coordinator-checklist",
+   "url": "https://www.govistudio.com/blog/aligner-treatment-coordinator-checklist",
+   "title": "What an aligner treatment coordinator actually tracks",
+   "summary": "The records, approvals, deliveries, reviews and payments an aligner coordinator follows for each dental patient, with a weekly exception list.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/aligner-tray-delivery-and-issue-tracker",
+   "url": "https://www.govistudio.com/blog/aligner-tray-delivery-and-issue-tracker",
+   "title": "An aligner tray tracker from order to the patient's hand",
+   "summary": "Check aligner shipments on arrival, label sets by patient, record which trays were issued and spot who will run out before the next review.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lost-aligner-and-refinement-admin",
+   "url": "https://www.govistudio.com/blog/lost-aligner-and-refinement-admin",
+   "title": "Lost trays and refinements: the admin path at your clinic",
+   "summary": "What the desk records when an aligner is lost or cracked, who decides the next step, and how refinement rounds are ordered and charged.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/aligner-consult-to-start-handoff",
+   "url": "https://www.govistudio.com/blog/aligner-consult-to-start-handoff",
+   "title": "From aligner consultation to first tray without drop-offs",
+   "summary": "Map the steps between an aligner enquiry and fitting day, set who acts at each one, and find where interested dental patients go quiet.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/missed-braces-adjustment-visits",
+   "url": "https://www.govistudio.com/blog/missed-braces-adjustment-visits",
+   "title": "Missed braces adjustment visits: a follow-up routine",
+   "summary": "How to spot orthodontic patients who skip adjustments, call them in the right order, rebook around school and work, and record each attempt.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-case-stage-tracker",
+   "url": "https://www.govistudio.com/blog/implant-case-stage-tracker",
+   "title": "A stage tracker for implant cases that run for months",
+   "summary": "Track each dental implant patient through planning, surgery, healing, impressions and crown fit, with a next date and owner for each stage.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-component-traceability-record",
+   "url": "https://www.govistudio.com/blog/implant-component-traceability-record",
+   "title": "Implant lot numbers: a traceability record that works",
+   "summary": "Capture implant and component lot numbers at surgery and restoration, store them in the patient record and find affected cases quickly.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-surgery-day-readiness-check",
+   "url": "https://www.govistudio.com/blog/implant-surgery-day-readiness-check",
+   "title": "The day-before readiness check for implant surgery",
+   "summary": "Confirm patient, plan, imaging, components, kit, sterilisation, consent and payment the day before a dental implant sitting, not at the chair.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-patients-lost-during-healing-gap",
+   "url": "https://www.govistudio.com/blog/implant-patients-lost-during-healing-gap",
+   "title": "Keeping implant patients from vanishing during healing",
+   "summary": "Plan contacts during the months between implant surgery and restoration, so dental patients return for reviews and the final crown.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-case-file-consent-and-estimate",
+   "url": "https://www.govistudio.com/blog/implant-case-file-consent-and-estimate",
+   "title": "What belongs in an implant case file before surgery",
+   "summary": "A document checklist for a dental implant case: history, imaging, plan, alternatives discussed, consent, estimate stages and component details.",
+   "tags": [
+    "Dental clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dermatology-follow-up-visit-slot-design",
+   "url": "https://www.govistudio.com/blog/dermatology-follow-up-visit-slot-design",
+   "title": "Booking follow-ups and new patients in a skin clinic",
+   "summary": "How to split a dermatologist's session into new, review and procedure slots so short follow-ups stop pushing first visits late.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-clinic-clinical-photo-consent-form",
+   "url": "https://www.govistudio.com/blog/skin-clinic-clinical-photo-consent-form",
+   "title": "A consent form for clinical photos that staff can use",
+   "summary": "What a skin clinic photo consent form should say, how to present it at the desk, and how to record a partial or refused answer.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-photo-storage-naming-and-access",
+   "url": "https://www.govistudio.com/blog/skin-photo-storage-naming-and-access",
+   "title": "Where clinical photos should live and who opens them",
+   "summary": "A storage routine for dermatology photos: moving them off phones, naming them, limiting access and checking nothing is left behind.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/standardised-before-after-photography-station",
+   "url": "https://www.govistudio.com/blog/standardised-before-after-photography-station",
+   "title": "Setting up a photo corner that gives comparable shots",
+   "summary": "Lighting, distance, background and a laminated view card, so before and after skin photos can be compared fairly by any assistant.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/phototherapy-unit-session-register",
+   "url": "https://www.govistudio.com/blog/phototherapy-unit-session-register",
+   "title": "Running the phototherapy session register",
+   "summary": "The columns, checks and handoffs that keep a skin clinic's phototherapy unit accurate across repeated visits and different staff.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/phototherapy-attendance-gap-handling",
+   "url": "https://www.govistudio.com/blog/phototherapy-attendance-gap-handling",
+   "title": "When phototherapy patients miss sittings",
+   "summary": "A front desk workflow for missed phototherapy visits: spotting the gap early, making the call and getting the doctor's decision first.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-biopsy-sample-tracking-log",
+   "url": "https://www.govistudio.com/blog/skin-biopsy-sample-tracking-log",
+   "title": "Tracking skin biopsy samples from room to report",
+   "summary": "A chain of checks for biopsy specimens in a skin clinic, from labelling at the chair to the doctor reading the report and calling.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dermatology-minor-procedure-room-turnaround",
+   "url": "https://www.govistudio.com/blog/dermatology-minor-procedure-room-turnaround",
+   "title": "Turnaround checklist for the minor procedure room",
+   "summary": "What to clear, clean, restock and record between minor skin procedures so the next patient is not kept waiting on a missing item.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/acne-programme-package-front-desk-rules",
+   "url": "https://www.govistudio.com/blog/acne-programme-package-front-desk-rules",
+   "title": "Selling and running multi-visit acne care packages",
+   "summary": "Desk rules for multi-visit skin packages: what is included, how reviews are scheduled, and what happens when the plan changes.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dermatologist-queue-consult-and-procedure-mix",
+   "url": "https://www.govistudio.com/blog/dermatologist-queue-consult-and-procedure-mix",
+   "title": "Keeping consults moving when the doctor also does procedures",
+   "summary": "How a solo dermatologist clinic can order consults, quick procedures and reviews so the waiting room does not stall for an hour.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-clinic-pharmacy-counter-handoff",
+   "url": "https://www.govistudio.com/blog/skin-clinic-pharmacy-counter-handoff",
+   "title": "The handoff from dermatologist to the skin clinic counter",
+   "summary": "How prescriptions for creams, tablets and skincare should reach the counter, be explained and be checked without errors or pressure.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skincare-retail-stock-expiry-rotation",
+   "url": "https://www.govistudio.com/blog/skincare-retail-stock-expiry-rotation",
+   "title": "Stocking creams and sunscreens without expired boxes",
+   "summary": "A shelf and reorder routine for skin clinic retail stock: batch receiving, first expiry first out, and what to do with slow items.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/patch-testing-visit-series-scheduling",
+   "url": "https://www.govistudio.com/blog/patch-testing-visit-series-scheduling",
+   "title": "Booking patch testing as a visit series",
+   "summary": "Patch testing needs several visits on fixed days. How to book them together, prepare the patient and handle a broken sequence.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/tele-follow-up-photo-intake-dermatology",
+   "url": "https://www.govistudio.com/blog/tele-follow-up-photo-intake-dermatology",
+   "title": "Taking patient photos for online skin follow-ups",
+   "summary": "How to ask patients for usable skin photos before a video review, where they should be sent and when to convert to a clinic visit.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-allergy-and-history-intake-form",
+   "url": "https://www.govistudio.com/blog/skin-allergy-and-history-intake-form",
+   "title": "Intake form fields that save time in a skin clinic",
+   "summary": "The dermatology intake questions patients can answer before arriving, how to lay them out, and which answers staff should flag.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dermatology-long-course-review-recall",
+   "url": "https://www.govistudio.com/blog/dermatology-long-course-review-recall",
+   "title": "Recall lists for patients on long skin courses",
+   "summary": "How to make sure patients on extended skin treatment plans return for reviews and tests, using a list the doctor controls.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/pigmentation-patient-monsoon-summer-calendar",
+   "url": "https://www.govistudio.com/blog/pigmentation-patient-monsoon-summer-calendar",
+   "title": "Planning the skin clinic year around seasons",
+   "summary": "Using your own visit history to plan staffing, stock and procedure slots for seasonal peaks in a dermatology clinic.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dermatology-camp-lead-capture-and-follow-up",
+   "url": "https://www.govistudio.com/blog/dermatology-camp-lead-capture-and-follow-up",
+   "title": "Running a skin check camp without losing the leads",
+   "summary": "Registration, consent, referral slips and follow-up calls for a dermatology screening camp, so interested people actually get seen.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/cryotherapy-cautery-consumables-tray-setup",
+   "url": "https://www.govistudio.com/blog/cryotherapy-cautery-consumables-tray-setup",
+   "title": "Procedure trays and consumables for quick skin procedures",
+   "summary": "Standard tray lists, restock counts and gas or tip checks for short skin procedures, so nothing runs out in the middle of a list.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/skin-clinic-adverse-reaction-call-escalation",
+   "url": "https://www.govistudio.com/blog/skin-clinic-adverse-reaction-call-escalation",
+   "title": "When a patient calls about their skin after a procedure",
+   "summary": "A front desk escalation script and log for post-procedure calls: what to record, whom to reach and how fast to hand the call on.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/med-spa-package-session-ledger",
+   "url": "https://www.govistudio.com/blog/med-spa-package-session-ledger",
+   "title": "A session ledger for aesthetic packages",
+   "summary": "How a med spa can track every paid session, who delivered it and what remains, so balances are never argued from memory.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/package-expiry-freeze-and-transfer-policy",
+   "url": "https://www.govistudio.com/blog/package-expiry-freeze-and-transfer-policy",
+   "title": "Writing expiry, pause and transfer rules for packages",
+   "summary": "The questions to answer before a med spa sells a session package, with sample wording for expiry, pausing and moving sessions.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/unused-session-refund-worked-example",
+   "url": "https://www.govistudio.com/blog/unused-session-refund-worked-example",
+   "title": "Working out a refund on a half used package",
+   "summary": "Three ways to calculate a refund on a part used session package, shown with one made-up example, and how to document the choice.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/laser-room-daily-schedule-design",
+   "url": "https://www.govistudio.com/blog/laser-room-daily-schedule-design",
+   "title": "Building the daily schedule for a laser room",
+   "summary": "How to fill one laser room using slot lengths by body area, setup time, operator breaks and doctor availability, without overrun.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/laser-device-shared-across-branches",
+   "url": "https://www.govistudio.com/blog/laser-device-shared-across-branches",
+   "title": "Moving a shared device between two clinic branches",
+   "summary": "The calendar, packing, transport and check steps for a med spa that moves one aesthetic device between two branches each week.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/laser-room-entry-and-eyewear-checklist",
+   "url": "https://www.govistudio.com/blog/laser-room-entry-and-eyewear-checklist",
+   "title": "Opening and closing checklist for the laser room",
+   "summary": "A daily routine for a clinic laser room covering keys, eyewear, warning signs, reflective items and the end of day lock up.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/aesthetic-device-service-and-consumable-log",
+   "url": "https://www.govistudio.com/blog/aesthetic-device-service-and-consumable-log",
+   "title": "Device service log: counters, handpieces and downtime",
+   "summary": "What to record for each aesthetic device so that servicing, consumable reorders and warranty claims rest on written facts.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/device-breakdown-patient-rescheduling-plan",
+   "url": "https://www.govistudio.com/blog/device-breakdown-patient-rescheduling-plan",
+   "title": "When the laser breaks down on a full day",
+   "summary": "A one page plan for a device failure: who decides, which clients are called first, what to say and how packages are protected.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/therapist-skill-matrix-booking",
+   "url": "https://www.govistudio.com/blog/therapist-skill-matrix-booking",
+   "title": "A skill matrix so bookings match trained staff",
+   "summary": "Record which therapist may perform which service, on which device and with whose sign off, and make booking respect that list.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/treatment-room-and-therapist-double-booking",
+   "url": "https://www.govistudio.com/blog/treatment-room-and-therapist-double-booking",
+   "title": "Booking the room, device and person together",
+   "summary": "Why med spa clashes happen when rooms, machines and staff are booked separately, and how to set up one booking that needs all three.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/patch-test-and-waiting-window-booking",
+   "url": "https://www.govistudio.com/blog/patch-test-and-waiting-window-booking",
+   "title": "Booking test spots and waiting windows before sessions",
+   "summary": "How an aesthetic clinic can schedule test spots, the waiting period and the clinician's check so no full session starts too early.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/pre-session-phone-screening-questions",
+   "url": "https://www.govistudio.com/blog/pre-session-phone-screening-questions",
+   "title": "What to check by phone before an aesthetic session",
+   "summary": "A confirmation call script that catches recent sun, new medicines and other reasons to check with the clinician before the visit.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/aesthetic-consultation-quote-template",
+   "url": "https://www.govistudio.com/blog/aesthetic-consultation-quote-template",
+   "title": "A written treatment quote patients can understand",
+   "summary": "A template for quoting aesthetic treatment in plain terms: services, visits, what costs extra, validity and what is not promised.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/consultation-to-package-handover",
+   "url": "https://www.govistudio.com/blog/consultation-to-package-handover",
+   "title": "Handover from consultation to counsellor to desk",
+   "summary": "The three handoffs that turn a clinician's advice into booked sessions, with a short slip that stops details getting lost.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/marketing-use-of-before-after-photos",
+   "url": "https://www.govistudio.com/blog/marketing-use-of-before-after-photos",
+   "title": "Separate consent for using photos in marketing",
+   "summary": "How a clinic can ask for publicity consent on before and after images, track what each patient allowed, and publish only that.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/photo-consent-withdrawal-process",
+   "url": "https://www.govistudio.com/blog/photo-consent-withdrawal-process",
+   "title": "What to do when a patient withdraws photo consent",
+   "summary": "A step by step takedown process for a clinic when someone changes their mind about before and after images, with a log to keep.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/injectable-batch-traceability-register",
+   "url": "https://www.govistudio.com/blog/injectable-batch-traceability-register",
+   "title": "Recording batch numbers for injectables and fillers",
+   "summary": "A traceability register linking each vial or syringe batch to the patient, date and injector, so a recall can be answered quickly.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/opened-vial-and-consumable-inventory-control",
+   "url": "https://www.govistudio.com/blog/opened-vial-and-consumable-inventory-control",
+   "title": "Counting consumables that are used by the unit",
+   "summary": "How to control stock of items used in part, such as tips, cartridges and peel solutions, without counting every drop.",
+   "tags": [
+    "Skin, hair, eye and ENT clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-session-package-terms-sheet",
+   "url": "https://www.govistudio.com/blog/physio-session-package-terms-sheet",
+   "title": "What to write on a physio session package before selling it",
+   "summary": "The terms a physiotherapy clinic should put on one sheet before a patient pays for a block of sessions, with sample wording for each.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-package-session-ledger",
+   "url": "https://www.govistudio.com/blog/physio-package-session-ledger",
+   "title": "Keeping a physio package ledger that patients trust",
+   "summary": "How to record each session used against a physiotherapy package so balances match at the desk, with the therapist and on the patient's phone.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-package-pause-and-expiry-rules",
+   "url": "https://www.govistudio.com/blog/physio-package-pause-and-expiry-rules",
+   "title": "Pause and expiry rules for physiotherapy packages",
+   "summary": "A decision guide for physiotherapy clinics on when a session package should pause, extend or lapse, and who approves each case.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-unused-sessions-closure-workflow",
+   "url": "https://www.govistudio.com/blog/physio-unused-sessions-closure-workflow",
+   "title": "Closing a physio package with unused sessions",
+   "summary": "The steps from \"I want to stop\" to a closed account, so physiotherapy front desks handle unused package sessions the same way each time.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-mid-course-dropout-follow-up",
+   "url": "https://www.govistudio.com/blog/physio-mid-course-dropout-follow-up",
+   "title": "Following up physio patients who stop mid-course",
+   "summary": "A simple weekly routine for spotting physiotherapy patients who have stopped attending part-way, and contacting them without pestering.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-home-programme-handout-system",
+   "url": "https://www.govistudio.com/blog/physio-home-programme-handout-system",
+   "title": "Running home exercise handouts as a clinic system",
+   "summary": "How to create, version and hand over home exercise sheets so physiotherapy patients leave with the right one and therapists can check it.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-exercise-video-library-upkeep",
+   "url": "https://www.govistudio.com/blog/physio-exercise-video-library-upkeep",
+   "title": "Looking after a clinic's exercise video library",
+   "summary": "Naming, consent, review and retirement rules for a physiotherapy clinic that records its own exercise videos for patients.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-two-shift-therapist-roster",
+   "url": "https://www.govistudio.com/blog/physio-two-shift-therapist-roster",
+   "title": "Building a two-shift roster for physiotherapists",
+   "summary": "How to roster physiotherapists across morning and evening shifts while keeping continuity for patients and fairness for staff.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-therapist-leave-patient-handover",
+   "url": "https://www.govistudio.com/blog/physio-therapist-leave-patient-handover",
+   "title": "Handing over patients when a physio goes on leave",
+   "summary": "A handover list, patient message and cover plan for planned and sudden physiotherapist absence, so no booked patient arrives to surprise.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-bay-and-equipment-slot-planning",
+   "url": "https://www.govistudio.com/blog/physio-bay-and-equipment-slot-planning",
+   "title": "Booking treatment bays and machines, not only therapists",
+   "summary": "Why a physiotherapy calendar that books only therapists still causes queues, and how to plan bays, shared machines and floor space.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-home-visit-day-planning",
+   "url": "https://www.govistudio.com/blog/physio-home-visit-day-planning",
+   "title": "Planning a physiotherapist's home visit day",
+   "summary": "Zoning, travel buffers, equipment and confirmation calls for physiotherapy home visits, with a worked example of one therapist's day.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-home-visit-staff-safety-checks",
+   "url": "https://www.govistudio.com/blog/physio-home-visit-staff-safety-checks",
+   "title": "Safety check-ins for therapists doing home visits",
+   "summary": "A practical lone-working routine for physiotherapy clinics that send therapists into patients' homes, from screening to escalation.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-reports-to-referring-doctors",
+   "url": "https://www.govistudio.com/blog/physio-reports-to-referring-doctors",
+   "title": "Sending progress reports back to referring doctors",
+   "summary": "When a physiotherapy clinic should write to the referring doctor, what a short useful report contains, and how to get consent to send it.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-discharge-file-closing-checklist",
+   "url": "https://www.govistudio.com/blog/physio-discharge-file-closing-checklist",
+   "title": "Closing a physio file: the discharge admin checklist",
+   "summary": "Everything a physiotherapy clinic should finish on the day a patient is discharged, from summary and balance to bookings and reminders.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-outcome-forms-at-review-visits",
+   "url": "https://www.govistudio.com/blog/physio-outcome-forms-at-review-visits",
+   "title": "Getting outcome forms filled at physio review visits",
+   "summary": "How the front desk can get physiotherapy outcome questionnaires completed on time, without rushing patients or losing the scores.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-first-visit-slot-and-intake",
+   "url": "https://www.govistudio.com/blog/physio-first-visit-slot-and-intake",
+   "title": "How long to book for a new physio patient",
+   "summary": "Why first physiotherapy visits overrun, what to move before the appointment, and how to set a new-patient slot that holds.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-onsite-corporate-session-admin",
+   "url": "https://www.govistudio.com/blog/physio-onsite-corporate-session-admin",
+   "title": "Running physio sessions at a client's office",
+   "summary": "Contract points, sign-up rules, room needs and confidentiality for a physiotherapy clinic that runs on-site sessions for a company.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-sports-club-attendance-reports",
+   "url": "https://www.govistudio.com/blog/physio-sports-club-attendance-reports",
+   "title": "Attendance reporting for a sports club physio contract",
+   "summary": "What a physiotherapy clinic can report to a club or academy about athletes' attendance, what stays private, and how to set it up.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-tele-session-room-checklist",
+   "url": "https://www.govistudio.com/blog/physio-tele-session-room-checklist",
+   "title": "A pre-call checklist for physio video sessions",
+   "summary": "What a physiotherapy patient and therapist should set up before a video session: camera position, floor space, helper and fallback.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-evening-peak-waitlist-rules",
+   "url": "https://www.govistudio.com/blog/physio-evening-peak-waitlist-rules",
+   "title": "Running the evening physio waitlist fairly",
+   "summary": "How a physiotherapy clinic can rank, offer and fill cancelled evening slots without favouritism or endless phone calls.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-same-day-session-notes",
+   "url": "https://www.govistudio.com/blog/physio-same-day-session-notes",
+   "title": "Getting physio session notes finished the same day",
+   "summary": "Practical changes to scheduling, templates and review that stop physiotherapy session notes piling up until the weekend.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-insurer-approved-session-tracking",
+   "url": "https://www.govistudio.com/blog/physio-insurer-approved-session-tracking",
+   "title": "Tracking insurer-approved physio sessions",
+   "summary": "How to track approved physiotherapy sessions, validity dates and paperwork so treatment does not run past what an insurer agreed to.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-shared-patient-shift-handover",
+   "url": "https://www.govistudio.com/blog/physio-shared-patient-shift-handover",
+   "title": "Shift handover when two physios share a patient",
+   "summary": "A short routine so a physiotherapy patient seen by morning and evening therapists gets one consistent plan and not two.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/physio-late-cancellation-fee-rules",
+   "url": "https://www.govistudio.com/blog/physio-late-cancellation-fee-rules",
+   "title": "Writing a physio late cancellation rule you can apply",
+   "summary": "Choosing a notice period, what a late cancellation costs, when to waive it and how reception explains it in a physiotherapy clinic.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-short-slot-calendar-design",
+   "url": "https://www.govistudio.com/blog/chiropractic-short-slot-calendar-design",
+   "title": "Designing a chiropractic calendar around short visits",
+   "summary": "How to lay out a chiropractic day with 10 to 20 minute follow-ups and longer first visits so the queue does not build.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-care-plan-block-booking",
+   "url": "https://www.govistudio.com/blog/chiropractic-care-plan-block-booking",
+   "title": "Block booking a chiropractic visit plan",
+   "summary": "How to put a multi-week chiropractic care plan into the diary, with review points and easy changes, without locking patients in.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-walk-ins-and-booked-patients",
+   "url": "https://www.govistudio.com/blog/chiropractic-walk-ins-and-booked-patients",
+   "title": "Mixing walk-ins and booked chiropractic patients",
+   "summary": "Queue rules for a chiropractic clinic that takes both appointments and walk-ins, with what to tell people at the door.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-new-patient-forms-before-arrival",
+   "url": "https://www.govistudio.com/blog/chiropractic-new-patient-forms-before-arrival",
+   "title": "Getting chiropractic intake forms done before arrival",
+   "summary": "Which intake items a chiropractic clinic can collect in advance, which must wait for the practitioner, and how to chase gently.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-imaging-report-chasing",
+   "url": "https://www.govistudio.com/blog/chiropractic-imaging-report-chasing",
+   "title": "Chasing outside imaging reports before a chiro visit",
+   "summary": "A tracking routine so X-ray and scan reports from other centres reach the chiropractor before the patient is on the table.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-family-back-to-back-booking",
+   "url": "https://www.govistudio.com/blog/chiropractic-family-back-to-back-booking",
+   "title": "Booking a family into a chiropractic clinic together",
+   "summary": "Back-to-back slots, separate records, consent for children and one bill: how to handle family visits without muddling them.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-prepaid-plan-desk-conversation",
+   "url": "https://www.govistudio.com/blog/chiropractic-prepaid-plan-desk-conversation",
+   "title": "How the front desk should explain a prepaid chiro plan",
+   "summary": "A plain script and written terms for offering chiropractic prepaid visit plans without pressure, promises or later surprises.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-preferred-practitioner-cover",
+   "url": "https://www.govistudio.com/blog/chiropractic-preferred-practitioner-cover",
+   "title": "When a patient wants one chiropractor and they are away",
+   "summary": "Recording practitioner preference, offering cover, and handling associate chiropractors so patients are not surprised in the room.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-room-turnover-flow",
+   "url": "https://www.govistudio.com/blog/chiropractic-room-turnover-flow",
+   "title": "Cutting dead time between chiropractic rooms",
+   "summary": "A walk-through of what happens between two chiropractic patients, and how to remove waits caused by cleaning, payment and rebooking.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chiropractic-periodic-visit-recall-consent",
+   "url": "https://www.govistudio.com/blog/chiropractic-periodic-visit-recall-consent",
+   "title": "Periodic visit reminders patients have agreed to",
+   "summary": "How a chiropractic clinic can remind past patients about periodic visits with consent, sensible timing and an easy way to stop.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-school-visit-coordination",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-school-visit-coordination",
+   "title": "Organising an occupational therapist's school visit",
+   "summary": "Permissions, timing, what to observe, travel and follow-up: the admin that makes an OT school visit useful to child and teacher.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-teacher-communication-consent",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-teacher-communication-consent",
+   "title": "Talking to a child's teacher: consent and channels",
+   "summary": "What an occupational therapy practice should agree with parents before contacting a teacher, and how to keep messages proportionate.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-parent-debrief-routine",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-parent-debrief-routine",
+   "title": "The five-minute parent debrief after an OT session",
+   "summary": "A repeatable way for occupational therapists to brief parents after a child's session without overrunning or saying it in public.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-goal-review-calendar",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-goal-review-calendar",
+   "title": "Keeping OT goal reviews from slipping",
+   "summary": "A simple calendar and ownership system so occupational therapy goals are reviewed on time and parents are part of each review.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-sensory-room-booking",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-sensory-room-booking",
+   "title": "Sharing one sensory room between several therapists",
+   "summary": "Booking rules, reset checklists and safety checks for a therapy centre where one sensory or gym room serves several therapists.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-materials-kit-tracking",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-materials-kit-tracking",
+   "title": "Tracking OT materials, kits and loaned equipment",
+   "summary": "How an occupational therapy practice can keep track of consumables, shared kits and items lent to families, without a full audit.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-report-writing-queue",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-report-writing-queue",
+   "title": "Managing the queue of occupational therapy reports",
+   "summary": "How to log, prioritise and schedule OT report requests so parents, schools and doctors get them when they were told they would.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-group-intake-admin",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-group-intake-admin",
+   "title": "Admin before a child joins an OT group",
+   "summary": "Screening, consent, ratios, fees and first-day logistics for an occupational therapy practice starting or filling a children's group.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-parent-observation-rules",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-parent-observation-rules",
+   "title": "Rules for parents observing therapy sessions",
+   "summary": "When parents may watch, where they sit, what they do, and how to protect other children, for occupational therapy and child centres.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/occupational-therapy-home-carryover-sheet",
+   "url": "https://www.govistudio.com/blog/occupational-therapy-home-carryover-sheet",
+   "title": "A home carry-over sheet parents will use",
+   "summary": "A one-page format for occupational therapy home suggestions that fits family routines and feeds back into the next session.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/therapy-centre-child-pickup-authorisation",
+   "url": "https://www.govistudio.com/blog/therapy-centre-child-pickup-authorisation",
+   "title": "Who may collect a child from your therapy centre",
+   "summary": "Pickup authorisation, ID checks and late-collection rules for paediatric therapy centres, with a short procedure for reception.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/therapy-centre-sick-child-attendance-rule",
+   "url": "https://www.govistudio.com/blog/therapy-centre-sick-child-attendance-rule",
+   "title": "A sick-child rule for paediatric therapy sessions",
+   "summary": "A clear stay-home rule, fair charging and a remote option for children's therapy centres handling coughs, fevers and late calls.",
+   "tags": [
+    "Therapy and rehabilitation"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/gp-token-queue-walk-ins-and-bookings",
+   "url": "https://www.govistudio.com/blog/gp-token-queue-walk-ins-and-bookings",
+   "title": "Running a GP token queue with walk-ins and bookings",
+   "summary": "How a general practice can run one token queue for walk-ins and booked patients, with rules staff can explain at the counter.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/planning-the-evening-rush-at-family-clinic",
+   "url": "https://www.govistudio.com/blog/planning-the-evening-rush-at-family-clinic",
+   "title": "Planning the evening rush at a family clinic",
+   "summary": "A worked way to plan a crowded evening session at a family clinic: count arrivals, move work earlier and staff the choke points.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/linking-family-members-in-gp-records",
+   "url": "https://www.govistudio.com/blog/linking-family-members-in-gp-records",
+   "title": "Linking family members without mixing their records",
+   "summary": "How a family practice can link households for booking and recall while keeping each person's medical record separate and private.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/medical-certificate-requests-front-desk",
+   "url": "https://www.govistudio.com/blog/medical-certificate-requests-front-desk",
+   "title": "Medical certificate requests: a front desk routine",
+   "summary": "A routine for sickness and fitness certificate requests at a GP clinic, covering intake, doctor review, register and reissue.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/repeat-prescription-requests-gp-desk",
+   "url": "https://www.govistudio.com/blog/repeat-prescription-requests-gp-desk",
+   "title": "Handling repeat prescription requests at a GP clinic",
+   "summary": "A repeat prescription routine for GP clinics: what the desk records, what only the doctor decides, and how patients hear back.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/gp-home-visit-request-handling",
+   "url": "https://www.govistudio.com/blog/gp-home-visit-request-handling",
+   "title": "Home visit requests: what to capture before you say yes",
+   "summary": "A home visit intake routine for family doctors: caller details, address, safety, escalation and the record after the visit.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/closing-the-loop-on-gp-referrals",
+   "url": "https://www.govistudio.com/blog/closing-the-loop-on-gp-referrals",
+   "title": "Closing the loop on referrals from a GP clinic",
+   "summary": "A referral register that shows whether your patient saw the specialist, whether a reply came back and who acts next.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/making-sure-every-lab-report-is-seen",
+   "url": "https://www.govistudio.com/blog/making-sure-every-lab-report-is-seen",
+   "title": "Making sure every lab report gets a doctor's eyes",
+   "summary": "How to match ordered tests against returned reports, route them to review and tell patients, without relying on memory.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/fever-season-surge-plan-for-clinics",
+   "url": "https://www.govistudio.com/blog/fever-season-surge-plan-for-clinics",
+   "title": "A fever season surge plan for a small clinic",
+   "summary": "Prepare a family clinic for a seasonal fever rush: triggers, seating, sample flow, supplies, staff cover and patient messages.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/locum-doctor-handover-pack",
+   "url": "https://www.govistudio.com/blog/locum-doctor-handover-pack",
+   "title": "The handover pack a locum doctor needs on day one",
+   "summary": "What to prepare for a visiting or locum doctor: access, routines, open items, referral contacts and the rules that must not slip.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/family-clinic-opening-closing-checklist",
+   "url": "https://www.govistudio.com/blog/family-clinic-opening-closing-checklist",
+   "title": "Opening and closing checklist for a family clinic",
+   "summary": "A practical opening and closing checklist for a family clinic, with owners for each line and what to do when a check fails.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/adult-vaccination-recall-general-practice",
+   "url": "https://www.govistudio.com/blog/adult-vaccination-recall-general-practice",
+   "title": "Running adult vaccine recalls in a general practice",
+   "summary": "How a GP clinic can find adults due for later vaccine doses, contact them properly and keep the recall list from going stale.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dressing-and-injection-room-queue",
+   "url": "https://www.govistudio.com/blog/dressing-and-injection-room-queue",
+   "title": "Keeping the dressing and injection room in order",
+   "summary": "Run a clinic's procedure room with its own list: doctor's orders, slot lengths, patient identity checks and supply restock.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/pre-employment-medical-batch-scheduling",
+   "url": "https://www.govistudio.com/blog/pre-employment-medical-batch-scheduling",
+   "title": "Scheduling pre-employment medicals in batches",
+   "summary": "How a GP clinic can handle company medicals in groups: intake list, station flow, consent, pending items and report release.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/weekly-paediatric-vaccination-due-list",
+   "url": "https://www.govistudio.com/blog/weekly-paediatric-vaccination-due-list",
+   "title": "How to run a weekly vaccination due list",
+   "summary": "A weekly routine for a paediatric clinic to find children due and overdue for vaccines, contact parents and prepare stock.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/transfer-in-vaccine-card-reconciliation",
+   "url": "https://www.govistudio.com/blog/transfer-in-vaccine-card-reconciliation",
+   "title": "Entering an old vaccine card for a new child patient",
+   "summary": "When a child arrives with a vaccine card from elsewhere, how to capture each dose, mark doubts and get the doctor's decision.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/paediatric-vaccine-fridge-batch-log",
+   "url": "https://www.govistudio.com/blog/paediatric-vaccine-fridge-batch-log",
+   "title": "Vaccine fridge and batch log for a child clinic",
+   "summary": "Keep vaccine stock traceable: receiving checks, shelf layout, temperature entries, batch linking and what to do in a power cut.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/growth-records-admin-paediatric-clinic",
+   "url": "https://www.govistudio.com/blog/growth-records-admin-paediatric-clinic",
+   "title": "Keeping growth records clean enough to chart",
+   "summary": "Measurement, entry and correction habits that keep a child's height, weight and head size records usable for the paediatrician.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/newborn-first-visit-registration",
+   "url": "https://www.govistudio.com/blog/newborn-first-visit-registration",
+   "title": "Registering a newborn: what the desk should capture",
+   "summary": "A first-visit registration routine for newborns: naming, identifiers, parent contacts, discharge papers and the next dates.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sibling-and-twin-appointment-booking",
+   "url": "https://www.govistudio.com/blog/sibling-and-twin-appointment-booking",
+   "title": "Booking siblings and twins without chaos",
+   "summary": "How a paediatric front desk can book two or more children together, sized correctly, with records that never get swapped.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/school-health-form-season-paediatrics",
+   "url": "https://www.govistudio.com/blog/school-health-form-season-paediatrics",
+   "title": "Getting through school health form season",
+   "summary": "Plan for the rush of school, sports and camp health forms in a paediatric clinic, with intake rules and turnaround promises.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/guardian-permissions-separated-parents",
+   "url": "https://www.govistudio.com/blog/guardian-permissions-separated-parents",
+   "title": "Who can book, collect and hear: guardians at the desk",
+   "summary": "Record who may bring a child, consent, pay and receive information, so reception is not forced to judge family disputes.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sick-and-well-child-waiting-separation",
+   "url": "https://www.govistudio.com/blog/sick-and-well-child-waiting-separation",
+   "title": "Separating sick and well children in a small clinic",
+   "summary": "Options for keeping coughing and feverish children apart from vaccine visits when a clinic has only one waiting room.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/vaccine-reminder-messages-for-parents",
+   "url": "https://www.govistudio.com/blog/vaccine-reminder-messages-for-parents",
+   "title": "Vaccine reminder messages parents act on",
+   "summary": "Message templates for child vaccine reminders, follow-ups and postponements, with rules on what to include and leave out.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/rebooking-postponed-child-vaccinations",
+   "url": "https://www.govistudio.com/blog/rebooking-postponed-child-vaccinations",
+   "title": "When a vaccine is postponed: keep it on the list",
+   "summary": "A short workflow for doses deferred by the doctor, so postponed vaccines get a new date and do not vanish from recall.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/society-vaccination-camp-operations",
+   "url": "https://www.govistudio.com/blog/society-vaccination-camp-operations",
+   "title": "Running a vaccination camp at a school or society",
+   "summary": "Planning checklist for an off-site vaccination camp: permissions, consent, cold box, stations, records and follow-up.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/teenage-patient-privacy-front-desk",
+   "url": "https://www.govistudio.com/blog/teenage-patient-privacy-front-desk",
+   "title": "Teenage patients and privacy at the front desk",
+   "summary": "How a paediatric or family clinic can give adolescents some privacy at booking, waiting and billing, within agreed rules.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/orthopaedic-cast-follow-up-register",
+   "url": "https://www.govistudio.com/blog/orthopaedic-cast-follow-up-register",
+   "title": "A cast register so no plaster is forgotten",
+   "summary": "Track every cast and splint from application to removal, with check calls, review dates and a route for urgent complaints.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/orthopaedic-post-op-follow-up-calendar",
+   "url": "https://www.govistudio.com/blog/orthopaedic-post-op-follow-up-calendar",
+   "title": "Building a post-operative follow-up calendar in ortho",
+   "summary": "Set up post-surgery visits from one operation date, with X-rays, wound checks and physio points booked in advance.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/suture-removal-booking-workflow",
+   "url": "https://www.govistudio.com/blog/suture-removal-booking-workflow",
+   "title": "Booking suture removal before the patient leaves",
+   "summary": "A simple routine that fixes the suture or staple removal date at discharge or closure and catches those who never return.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/orthopaedic-implant-record-log",
+   "url": "https://www.govistudio.com/blog/orthopaedic-implant-record-log",
+   "title": "An implant log you can search years later",
+   "summary": "What to record for each orthopaedic implant, how to capture stickers and how to answer a patient or manufacturer query.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/xray-before-review-sequencing",
+   "url": "https://www.govistudio.com/blog/xray-before-review-sequencing",
+   "title": "Getting the X-ray done before the ortho review",
+   "summary": "Order, route and time pre-review X-rays so the orthopaedic surgeon sees the patient once with images already in hand.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/plaster-room-workflow-and-supplies",
+   "url": "https://www.govistudio.com/blog/plaster-room-workflow-and-supplies",
+   "title": "Plaster room workflow: supplies, slots and handoffs",
+   "summary": "Organise the plaster room with task slips, timed slots, a par-level trolley and a clear handback to the surgeon.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ortho-to-physiotherapy-handoff",
+   "url": "https://www.govistudio.com/blog/ortho-to-physiotherapy-handoff",
+   "title": "Handing patients from orthopaedics to physiotherapy",
+   "summary": "The referral note, booking step and feedback loop that keep a surgeon and physiotherapist working from the same plan.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/arthroscopy-day-care-logistics",
+   "url": "https://www.govistudio.com/blog/arthroscopy-day-care-logistics",
+   "title": "Day-care arthroscopy: the logistics checklist",
+   "summary": "Timeline and checklist for a day-care arthroscopy, from booking and fitness papers to discharge, escort and next-day call.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/implant-vendor-coordination-before-surgery",
+   "url": "https://www.govistudio.com/blog/implant-vendor-coordination-before-surgery",
+   "title": "Coordinating the implant vendor before surgery day",
+   "summary": "A request, confirmation and return routine for implant sets and vendor support, so theatre day has no missing sizes.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/fracture-walk-ins-at-reception",
+   "url": "https://www.govistudio.com/blog/fracture-walk-ins-at-reception",
+   "title": "Fracture walk-ins: what reception does first",
+   "summary": "A reception routine for injured walk-ins: seat, alert, collect basics, handle outside films and keep the booked list moving.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/antenatal-visit-schedule-tracker",
+   "url": "https://www.govistudio.com/blog/antenatal-visit-schedule-tracker",
+   "title": "An antenatal visit tracker that survives real life",
+   "summary": "Build an antenatal schedule per patient that handles date revisions, extra visits, travel and transfers without losing anyone.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/missed-antenatal-visit-follow-up",
+   "url": "https://www.govistudio.com/blog/missed-antenatal-visit-follow-up",
+   "title": "Following up a missed antenatal visit",
+   "summary": "A same-week routine for missed antenatal appointments, with sensitive wording, escalation to the doctor and stop rules.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/expected-delivery-month-list-obstetrics",
+   "url": "https://www.govistudio.com/blog/expected-delivery-month-list-obstetrics",
+   "title": "Using a due-month list to plan the obstetric diary",
+   "summary": "List patients by expected delivery month to plan leave, hospital bookings, paperwork and antenatal classes ahead of time.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/antenatal-scan-booking-coordination",
+   "url": "https://www.govistudio.com/blog/antenatal-scan-booking-coordination",
+   "title": "Coordinating antenatal scans with an outside centre",
+   "summary": "Keep antenatal scans on time when imaging is elsewhere: request, booking window, report return and follow-up review.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/delivery-hospital-handover-file",
+   "url": "https://www.govistudio.com/blog/delivery-hospital-handover-file",
+   "title": "The delivery file: what travels to the hospital",
+   "summary": "Assemble a current delivery summary for each antenatal patient so a night admission does not start from a blank page.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/postnatal-follow-up-and-paediatric-handoff",
+   "url": "https://www.govistudio.com/blog/postnatal-follow-up-and-paediatric-handoff",
+   "title": "Postnatal follow-up and the handoff to paediatrics",
+   "summary": "Connect delivery to postnatal review and newborn care, so mother and baby both have dates, records and one named contact.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/discreet-communication-gynaecology-clinic",
+   "url": "https://www.govistudio.com/blog/discreet-communication-gynaecology-clinic",
+   "title": "Discreet calls and messages in a gynaecology clinic",
+   "summary": "Rules for phone calls, messages, bills and counter talk so a gynaecology patient's visit is not revealed to others.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/chaperone-cover-gynaecology-opd",
+   "url": "https://www.govistudio.com/blog/chaperone-cover-gynaecology-opd",
+   "title": "Making sure a chaperone is there when needed",
+   "summary": "Plan chaperone availability into the gynaecology session, record presence or refusal, and handle gaps without pressure.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/obstetric-scan-statutory-paperwork-desk",
+   "url": "https://www.govistudio.com/blog/obstetric-scan-statutory-paperwork-desk",
+   "title": "Keeping scan room paperwork complete every day",
+   "summary": "A daily completeness routine for the forms and registers around obstetric ultrasound, so gaps are caught the same day.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/screening-result-recall-gynaecology",
+   "url": "https://www.govistudio.com/blog/screening-result-recall-gynaecology",
+   "title": "Tracking cervical screening results and recalls",
+   "summary": "Follow each screening sample from collection to result, patient notification and the next recall date set by the doctor.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/contraceptive-device-review-recall",
+   "url": "https://www.govistudio.com/blog/contraceptive-device-review-recall",
+   "title": "Recalling patients for device reviews and replacements",
+   "summary": "Record each contraceptive device with its dates, run review and replacement recalls discreetly, and handle unknown devices.",
+   "tags": [
+    "Specialist and family medicine"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/home-collection-route-planning-diagnostic-labs",
+   "url": "https://www.govistudio.com/blog/home-collection-route-planning-diagnostic-labs",
+   "title": "Planning home sample collection routes",
+   "summary": "How a diagnostic lab can group home collection bookings into rounds that respect fasting windows, sample stability and traffic.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lab-accession-number-scheme",
+   "url": "https://www.govistudio.com/blog/lab-accession-number-scheme",
+   "title": "Designing an accession number your lab can trust",
+   "summary": "What an accession number should and should not contain, how it links patient, order and tubes, and the mistakes that cause mix-ups.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/tube-labelling-at-collection-point",
+   "url": "https://www.govistudio.com/blog/tube-labelling-at-collection-point",
+   "title": "Labelling tubes where the blood is drawn",
+   "summary": "A step by step labelling routine for phlebotomists, covering identification, timing, bedside labelling and the shortcuts that cause mix-ups.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sample-rejection-and-recollection-register",
+   "url": "https://www.govistudio.com/blog/sample-rejection-and-recollection-register",
+   "title": "A rejection register that cuts repeat pricks",
+   "summary": "The columns a lab rejection register needs, how to phone a patient for a fresh sample, and how to read the register each week.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lab-report-turnaround-promise-by-test",
+   "url": "https://www.govistudio.com/blog/lab-report-turnaround-promise-by-test",
+   "title": "Setting report turnaround promises test by test",
+   "summary": "How to set a delivery time for each test from batch schedules and cut-offs, and what the front desk should say when it slips.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lab-report-dispatch-checklist",
+   "url": "https://www.govistudio.com/blog/lab-report-dispatch-checklist",
+   "title": "A dispatch checklist before a lab report leaves",
+   "summary": "Checks to run before a lab report goes out by WhatsApp, email, print or doctor portal, so it reaches the right person intact.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/critical-result-phone-call-log",
+   "url": "https://www.govistudio.com/blog/critical-result-phone-call-log",
+   "title": "Logging urgent result calls so none go missing",
+   "summary": "How a lab can make sure results the pathologist marks urgent reach a doctor or patient, with a call log, escalation and read-back.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/referring-doctor-sheet-for-labs",
+   "url": "https://www.govistudio.com/blog/referring-doctor-sheet-for-labs",
+   "title": "What to keep on file for every referring doctor",
+   "summary": "A one page referrer record for diagnostic labs: contacts, report preferences, collection habits, escalation numbers and review dates.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/send-out-test-tracking-sheet",
+   "url": "https://www.govistudio.com/blog/send-out-test-tracking-sheet",
+   "title": "Tracking tests you send to a reference lab",
+   "summary": "Follow every outsourced sample from packing to returned report, with a manifest, a pending list and clear ownership of delays.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/fasting-instructions-before-blood-tests",
+   "url": "https://www.govistudio.com/blog/fasting-instructions-before-blood-tests",
+   "title": "Getting fasting and preparation messages right",
+   "summary": "How to turn a pathologist's preparation rules into booking messages patients follow, with timing, wording and a check at the counter.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lab-reagent-stock-and-expiry-control",
+   "url": "https://www.govistudio.com/blog/lab-reagent-stock-and-expiry-control",
+   "title": "Reagent stock: expiry, lots and reorder points",
+   "summary": "How to control lab reagents by lot and expiry, set reorder points from real use, and avoid running out before a long weekend.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/analyser-breakdown-backup-plan",
+   "url": "https://www.govistudio.com/blog/analyser-breakdown-backup-plan",
+   "title": "What your lab does when an analyser stops",
+   "summary": "A written plan for analyser failure: who decides, where samples go, how patients and doctors are told, and how results restart.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/collection-centre-sample-handover-log",
+   "url": "https://www.govistudio.com/blog/collection-centre-sample-handover-log",
+   "title": "The handover log between collection centre and lab",
+   "summary": "A simple two-sided record of samples leaving a collection centre and reaching the lab, with counts, times and temperature.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/phlebotomist-kit-and-end-of-day-check",
+   "url": "https://www.govistudio.com/blog/phlebotomist-kit-and-end-of-day-check",
+   "title": "Phlebotomist kit and end of day reconciliation",
+   "summary": "A morning kit checklist for field phlebotomists and an evening reconciliation of tubes, cash, unused labels and waste.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/amended-lab-report-process",
+   "url": "https://www.govistudio.com/blog/amended-lab-report-process",
+   "title": "Issuing a corrected lab report without confusion",
+   "summary": "How to amend a released lab report openly: hold the old version, mark the change, tell recipients and record why it happened.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/report-status-calls-at-lab-front-desk",
+   "url": "https://www.govistudio.com/blog/report-status-calls-at-lab-front-desk",
+   "title": "Cutting \"is my report ready\" calls",
+   "summary": "Reduce status calls by giving a clear promise at booking, sending milestone messages and giving the desk one screen to answer from.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/add-on-test-requests-on-stored-samples",
+   "url": "https://www.govistudio.com/blog/add-on-test-requests-on-stored-samples",
+   "title": "Handling add-on tests on a stored sample",
+   "summary": "A workflow for add-on requests: who can ask, whether the sample is still usable, how it is billed and how it shows on the report.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lab-test-master-list-upkeep",
+   "url": "https://www.govistudio.com/blog/lab-test-master-list-upkeep",
+   "title": "Keeping your test master list clean",
+   "summary": "How to own the lab test list: codes, tubes, ranges, prices and packages, with a change process that avoids silent errors.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/corporate-health-check-camp-day-plan",
+   "url": "https://www.govistudio.com/blog/corporate-health-check-camp-day-plan",
+   "title": "Running a company health check camp",
+   "summary": "Plan a corporate health check day: rosters, stations, labelling, fasting, report routing and the privacy terms agreed beforehand.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/merging-duplicate-patient-records-in-labs",
+   "url": "https://www.govistudio.com/blog/merging-duplicate-patient-records-in-labs",
+   "title": "Fixing duplicate patient records at the lab desk",
+   "summary": "Why labs create duplicate patient records, how to prevent them at registration and how to merge safely without mixing results.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/scan-slot-lengths-by-study-type",
+   "url": "https://www.govistudio.com/blog/scan-slot-lengths-by-study-type",
+   "title": "Sizing scan slots by study, not by machine",
+   "summary": "Why one fixed slot length breaks an imaging day, and how to time each study type, add change-over and build a realistic template.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/mri-screening-form-before-arrival",
+   "url": "https://www.govistudio.com/blog/mri-screening-form-before-arrival",
+   "title": "Collecting MRI screening answers before arrival",
+   "summary": "An operational guide to sending MRI screening questions early, routing any yes to the radiographer and rechecking on the day.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/scan-preparation-message-templates",
+   "url": "https://www.govistudio.com/blog/scan-preparation-message-templates",
+   "title": "Scan preparation messages patients can follow",
+   "summary": "Message templates for imaging preparation, with placeholders your radiologist fills in, send timings and a day-before check.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/contrast-study-booking-paperwork",
+   "url": "https://www.govistudio.com/blog/contrast-study-booking-paperwork",
+   "title": "Paperwork to settle before a contrast study",
+   "summary": "The documents, checks and owners to complete before a contrast scan slot, so nothing is discovered with the patient on the table.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/radiology-reporting-worklist-rules",
+   "url": "https://www.govistudio.com/blog/radiology-reporting-worklist-rules",
+   "title": "Rules for the radiologist's reporting queue",
+   "summary": "How to order an imaging report worklist by urgency and promise time, handle unreportable studies and track what is overdue.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/teleradiology-handover-checklist",
+   "url": "https://www.govistudio.com/blog/teleradiology-handover-checklist",
+   "title": "Sending studies to an off-site radiologist",
+   "summary": "What to send with each study to a remote reader, how to confirm receipt, handle urgent cases and agree terms in advance.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/emergency-and-walk-in-scan-holds",
+   "url": "https://www.govistudio.com/blog/emergency-and-walk-in-scan-holds",
+   "title": "Holding scan slots for urgent and walk-in cases",
+   "summary": "Decide how many slots to hold for urgent scans, when to release unused holds and who is allowed to bump a booked patient.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/scanner-downtime-rebooking-plan",
+   "url": "https://www.govistudio.com/blog/scanner-downtime-rebooking-plan",
+   "title": "Rebooking patients when a scanner is down",
+   "summary": "A plan for the hour a scanner fails: triage the day's list, message patients, use partner centres and clear the backlog.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/delivering-scan-images-to-patients",
+   "url": "https://www.govistudio.com/blog/delivering-scan-images-to-patients",
+   "title": "Film, disc or link: handing over scan images",
+   "summary": "Compare film, disc, drive and online links for giving patients their scan images, with access control and reissue rules.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/collecting-prior-scans-for-comparison",
+   "url": "https://www.govistudio.com/blog/collecting-prior-scans-for-comparison",
+   "title": "Getting old scans in before the radiologist reads",
+   "summary": "A routine for asking patients to bring or upload earlier imaging, logging what arrived and returning physical films safely.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/incomplete-scan-referral-slips",
+   "url": "https://www.govistudio.com/blog/incomplete-scan-referral-slips",
+   "title": "When a scan referral slip is incomplete",
+   "summary": "How an imaging desk resolves vague or missing details on referral slips without guessing the study, the side or the question.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ultrasound-room-turnover-workflow",
+   "url": "https://www.govistudio.com/blog/ultrasound-room-turnover-workflow",
+   "title": "Keeping the ultrasound room moving",
+   "summary": "Divide work between sonologist, assistant and desk so the ultrasound couch is not idle while forms, gel and typing catch up.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sonologist-session-roster-planning",
+   "url": "https://www.govistudio.com/blog/sonologist-session-roster-planning",
+   "title": "Rostering sonologist sessions against demand",
+   "summary": "Build a weekly sonologist roster from booking and walk-in data, with cover rules, study-type limits and leave handling.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/obstetric-ultrasound-paperwork-check",
+   "url": "https://www.govistudio.com/blog/obstetric-ultrasound-paperwork-check",
+   "title": "Checking ultrasound paperwork before the scan starts",
+   "summary": "An operational gate for obstetric ultrasound records at an imaging centre: complete forms first, daily reconciliation, clear owners.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/portable-xray-home-visit-booking",
+   "url": "https://www.govistudio.com/blog/portable-xray-home-visit-booking",
+   "title": "Booking portable X-ray home visits",
+   "summary": "What to ask when booking a home X-ray, how to plan radiographer routes, check the room and return images for reporting.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/imaging-no-show-and-late-arrival-handling",
+   "url": "https://www.govistudio.com/blog/imaging-no-show-and-late-arrival-handling",
+   "title": "Handling late and missing scan patients",
+   "summary": "Rules for late arrivals, confirmations and waiting lists so an imaging diary recovers quickly when a patient does not turn up.",
+   "tags": [
+    "Labs, imaging, traditional medicine and vets"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-software-shortlist-from-one-working-day",
+   "url": "https://www.govistudio.com/blog/clinic-software-shortlist-from-one-working-day",
+   "title": "Shortlist clinic software using one working day",
+   "summary": "Turn one ordinary day at your clinic into a short list of must-haves, so software demos answer your problems instead of showing features.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/demo-questions-for-clinic-management-software",
+   "url": "https://www.govistudio.com/blog/demo-questions-for-clinic-management-software",
+   "title": "Questions to ask at a clinic software demo",
+   "summary": "Demo questions about data ownership, daily tasks, edge cases and support that show how clinic software behaves after the sales call ends.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/what-to-check-before-migrating-clinic-software",
+   "url": "https://www.govistudio.com/blog/what-to-check-before-migrating-clinic-software",
+   "title": "What to check before migrating clinic software",
+   "summary": "A pre-migration checklist for clinics: record counts, attachments, open dues, future appointments, ownership of the export and a way back.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-software-switch-week-plan",
+   "url": "https://www.govistudio.com/blog/clinic-software-switch-week-plan",
+   "title": "A week-by-week plan for switching clinic software",
+   "summary": "A four-week switching plan covering trial import, staff practice, cut-over day, the first days live and the checks before you let go.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/running-old-and-new-clinic-software-in-parallel",
+   "url": "https://www.govistudio.com/blog/running-old-and-new-clinic-software-in-parallel",
+   "title": "Should you run old and new software in parallel?",
+   "summary": "Parallel running sounds safe but doubles data entry. A decision guide on when it helps, when it harms and what to do in its place.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/opening-balances-when-changing-clinic-software",
+   "url": "https://www.govistudio.com/blog/opening-balances-when-changing-clinic-software",
+   "title": "Opening balances when you change clinic software",
+   "summary": "How to carry patient dues, advances, package sessions and stock into new clinic software without double counting or losing money owed.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/duplicate-patient-records-cleanup-routine",
+   "url": "https://www.govistudio.com/blog/duplicate-patient-records-cleanup-routine",
+   "title": "Cleaning duplicate patient records before they spread",
+   "summary": "How duplicates arise at a clinic desk, how to find them, which pairs are safe to merge and the habits that stop new ones appearing.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-software-contract-exit-clauses",
+   "url": "https://www.govistudio.com/blog/clinic-software-contract-exit-clauses",
+   "title": "Contract clauses that decide how you can leave",
+   "summary": "Read the renewal, notice, export, deletion and price terms in a clinic software agreement before signing, while you can still negotiate.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/training-clinic-staff-on-new-software",
+   "url": "https://www.govistudio.com/blog/training-clinic-staff-on-new-software",
+   "title": "Training clinic staff on new software by role",
+   "summary": "Short, task-based training for reception, clinicians, accounts and owners, with practice patients, a desk sheet and a plan for joiners.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-software-trial-scorecard",
+   "url": "https://www.govistudio.com/blog/clinic-software-trial-scorecard",
+   "title": "A trial-week scorecard for clinic software",
+   "summary": "Score a clinic software trial on real tasks, error recovery, speed at the desk and data export, and decide with evidence rather than memory.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/practo-ray-alternatives-how-to-compare",
+   "url": "https://www.govistudio.com/blog/practo-ray-alternatives-how-to-compare",
+   "title": "Practo Ray alternatives: how to compare them",
+   "summary": "A fair method for comparing Practo Ray alternatives: name your reason for looking, test the same tasks, check data export and get quotes.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/kivihealth-alternatives-what-to-test",
+   "url": "https://www.govistudio.com/blog/kivihealth-alternatives-what-to-test",
+   "title": "KiviHealth alternatives: what to test first",
+   "summary": "If you are reviewing KiviHealth alternatives, test prescriptions, inventory, telemedicine follow-up and export before comparing quotes.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/export-data-from-practo-ray",
+   "url": "https://www.govistudio.com/blog/export-data-from-practo-ray",
+   "title": "How to export your clinic data from Practo Ray",
+   "summary": "Prepare, request and safeguard a Practo Ray data export: what to ask for, who should handle the ZIP file and what to verify straight away.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/checking-a-practo-ray-export-before-import",
+   "url": "https://www.govistudio.com/blog/checking-a-practo-ray-export-before-import",
+   "title": "Checking a Practo Ray export before you import it",
+   "summary": "File-by-file checks for a Practo Ray export ZIP: identifiers, dates, money totals, orphan rows and appointments, before anything is imported.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/leaving-practo-ray-and-your-online-listing",
+   "url": "https://www.govistudio.com/blog/leaving-practo-ray-and-your-online-listing",
+   "title": "Leaving Practo Ray: what about your online listing?",
+   "summary": "Practice software and patient discovery are separate decisions. How to check your listing, bookings and phone numbers before you cancel.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/practo-ray-stay-or-switch-diagnosis",
+   "url": "https://www.govistudio.com/blog/practo-ray-stay-or-switch-diagnosis",
+   "title": "Stay on Practo Ray or switch? Diagnose first",
+   "summary": "Sort your clinic's complaints into setup, training, habit or product limits before deciding whether leaving Practo Ray will fix anything.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/getting-your-data-out-of-kivihealth",
+   "url": "https://www.govistudio.com/blog/getting-your-data-out-of-kivihealth",
+   "title": "Getting your data out of KiviHealth: what to ask",
+   "summary": "The written questions to send KiviHealth before leaving: formats, attachments, prescriptions, stock, access dates and deletion of records.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/practo-ray-vs-kivihealth-questions-for-both",
+   "url": "https://www.govistudio.com/blog/practo-ray-vs-kivihealth-questions-for-both",
+   "title": "Practo Ray vs KiviHealth: ask both these",
+   "summary": "Choosing between Practo Ray and KiviHealth? Put the same scenarios and written questions to both vendors and compare the answers yourself.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/paper-registers-to-clinic-software",
+   "url": "https://www.govistudio.com/blog/paper-registers-to-clinic-software",
+   "title": "Moving from paper registers to clinic software",
+   "summary": "Go digital without typing years of registers first: what to enter now, what to enter at the next visit and how to handle old files.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/excel-patient-list-import-preparation",
+   "url": "https://www.govistudio.com/blog/excel-patient-list-import-preparation",
+   "title": "Preparing an Excel patient list for import",
+   "summary": "Clean columns, phone numbers, dates and duplicates in a patient spreadsheet so it imports correctly into clinic software the first time.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-system-down-fallback-plan",
+   "url": "https://www.govistudio.com/blog/clinic-system-down-fallback-plan",
+   "title": "What the front desk does when the system is down",
+   "summary": "A paper fallback for power, internet or software outages at a clinic: what to print, how to number slips and how to re-enter afterwards.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/front-desk-opening-checklist-clinic",
+   "url": "https://www.govistudio.com/blog/front-desk-opening-checklist-clinic",
+   "title": "A front desk opening checklist for clinics",
+   "summary": "What to check in the half hour before patients arrive: list, confirmations, rooms, messages, payments, forms and who is absent today.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/end-of-day-closing-routine-for-clinics",
+   "url": "https://www.govistudio.com/blog/end-of-day-closing-routine-for-clinics",
+   "title": "The end-of-day close: cash, UPI and open visits",
+   "summary": "Close the clinic day in order: unbilled visits, payment totals by mode, cancelled bills, cash handover and tomorrow's loose ends.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/front-desk-shift-handover-note",
+   "url": "https://www.govistudio.com/blog/front-desk-shift-handover-note",
+   "title": "A front desk shift handover note that works",
+   "summary": "A short handover template for clinic reception covering waiting patients, promises made, money pending and the things that cannot wait.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/walk-ins-and-appointments-one-queue",
+   "url": "https://www.govistudio.com/blog/walk-ins-and-appointments-one-queue",
+   "title": "Walk-ins and appointments in one queue",
+   "summary": "Set a visible queue rule for booked and walk-in patients: grace time, priority, honest waiting estimates and who can override it.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/when-the-doctor-runs-late-script",
+   "url": "https://www.govistudio.com/blog/when-the-doctor-runs-late-script",
+   "title": "When the doctor runs late: who tells whom",
+   "summary": "A simple chain for delays: when the desk is informed, what to message booked patients, options to offer and scripts for the counter.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/patient-registration-fields-worth-asking",
+   "url": "https://www.govistudio.com/blog/patient-registration-fields-worth-asking",
+   "title": "Which registration fields are worth asking for",
+   "summary": "Trim your clinic registration form to what care, contact and billing need, decide what waits for later and say why you ask each item.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/missed-call-recovery-for-clinics",
+   "url": "https://www.govistudio.com/blog/missed-call-recovery-for-clinics",
+   "title": "Recovering missed calls at a busy clinic desk",
+   "summary": "A callback routine for missed clinic calls: capture, sort, assign, set a time limit and learn which hours need another pair of hands.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/phone-call-triage-rules-front-desk",
+   "url": "https://www.govistudio.com/blog/phone-call-triage-rules-front-desk",
+   "title": "What the front desk may answer and must pass on",
+   "summary": "A written boundary for clinic reception: which questions staff answer, which go to a clinician, which to the manager, with scripts.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/no-show-handling-without-arguments",
+   "url": "https://www.govistudio.com/blog/no-show-handling-without-arguments",
+   "title": "Handling no-shows without arguing at the desk",
+   "summary": "Reduce missed appointments with confirmations, a kind follow-up, a clear policy and, where you use deposits, written terms people accept.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/waitlist-to-fill-cancelled-slots",
+   "url": "https://www.govistudio.com/blog/waitlist-to-fill-cancelled-slots",
+   "title": "Filling cancelled slots from a waitlist",
+   "summary": "Keep a short waitlist with availability, match it to freed slots by length and clinician, offer fairly and stop when the slot is taken.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-whatsapp-shared-number-rules",
+   "url": "https://www.govistudio.com/blog/clinic-whatsapp-shared-number-rules",
+   "title": "Rules for a shared clinic WhatsApp number",
+   "summary": "One clinic WhatsApp number with several staff works when each chat has an owner, a status, a reply time and limits on what gets discussed.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/appointment-reminder-message-templates-clinic",
+   "url": "https://www.govistudio.com/blog/appointment-reminder-message-templates-clinic",
+   "title": "Appointment reminder messages you can copy",
+   "summary": "Reminder, confirmation and reschedule message templates for clinics, with what to leave out so a shared phone does not reveal health details.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/whatsapp-consent-and-opt-out-at-clinics",
+   "url": "https://www.govistudio.com/blog/whatsapp-consent-and-opt-out-at-clinics",
+   "title": "Asking permission to message patients on WhatsApp",
+   "summary": "How a clinic can ask for messaging consent by purpose, record the answer, honour opt-outs and keep promotional messages separate.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sending-reports-on-whatsapp-safely",
+   "url": "https://www.govistudio.com/blog/sending-reports-on-whatsapp-safely",
+   "title": "Sending reports on WhatsApp without mix-ups",
+   "summary": "A check-before-send routine for clinic staff sharing reports, prescriptions and images by message, plus what to do when one goes astray.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/after-hours-whatsapp-replies-clinic",
+   "url": "https://www.govistudio.com/blog/after-hours-whatsapp-replies-clinic",
+   "title": "What your clinic should reply after hours",
+   "summary": "Write an after-hours auto reply that sets expectations, gives an emergency instruction, captures the request and gets followed up.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/payment-reminder-messages-clinic",
+   "url": "https://www.govistudio.com/blog/payment-reminder-messages-clinic",
+   "title": "Payment reminder messages that stay polite",
+   "summary": "A graded set of clinic payment reminders, when to send each, who approves escalation and what never to say to a patient who owes money.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/whatsapp-complaints-from-patients",
+   "url": "https://www.govistudio.com/blog/whatsapp-complaints-from-patients",
+   "title": "When a patient complains on WhatsApp",
+   "summary": "A routine for complaints arriving by message: acknowledge, move to a call, record facts, keep clinical talk off chat and close the loop.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/moving-patient-chats-off-personal-phones",
+   "url": "https://www.govistudio.com/blog/moving-patient-chats-off-personal-phones",
+   "title": "Moving patient chats off staff personal phones",
+   "summary": "How to move patient conversations from staff and doctor phones to a clinic number without losing history or upsetting regular patients.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-closed-day-broadcast-message",
+   "url": "https://www.govistudio.com/blog/clinic-closed-day-broadcast-message",
+   "title": "Telling booked patients the clinic is closed",
+   "summary": "How to notify booked patients of an unplanned closure: build the right list, send, call the unreached, rebook and update public listings.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-gst-invoice-workflow",
+   "url": "https://www.govistudio.com/blog/clinic-gst-invoice-workflow",
+   "title": "A clinic invoicing workflow from visit to receipt",
+   "summary": "The handoffs that produce a correct clinic bill: record what was done, price from one list, check tax treatment, collect and issue a receipt.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/gst-questions-to-ask-your-accountant-clinic",
+   "url": "https://www.govistudio.com/blog/gst-questions-to-ask-your-accountant-clinic",
+   "title": "GST questions a clinic should take to its accountant",
+   "summary": "A meeting agenda on services, products, documents, numbering, refunds and records, so your billing setup rests on advice and not guesswork.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/credit-notes-and-cancelled-clinic-bills",
+   "url": "https://www.govistudio.com/blog/credit-notes-and-cancelled-clinic-bills",
+   "title": "Cancelled bills, credit notes and refunds",
+   "summary": "Separate a billing mistake from a refund and a service not delivered, set approval rules and keep a trail your accountant can follow.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clinic-item-master-and-price-list",
+   "url": "https://www.govistudio.com/blog/clinic-item-master-and-price-list",
+   "title": "Building a clean service and price list",
+   "summary": "How to clean a clinic's service and product list: naming rules, one code per item, ownership, price change dates and retiring old entries.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/advance-payments-and-receipts-in-clinics",
+   "url": "https://www.govistudio.com/blog/advance-payments-and-receipts-in-clinics",
+   "title": "Handling advances: receipt now, invoice later",
+   "summary": "Record clinic advances so they are never counted twice or lost: a receipt at payment, a clear balance, adjustment on billing and refunds.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/monthly-accountant-handover-pack-clinic",
+   "url": "https://www.govistudio.com/blog/monthly-accountant-handover-pack-clinic",
+   "title": "The monthly pack to send your accountant",
+   "summary": "What a clinic should hand its accountant each month, how to check it first and how to handle their questions without a scramble.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/corporate-and-company-billing-for-clinics",
+   "url": "https://www.govistudio.com/blog/corporate-and-company-billing-for-clinics",
+   "title": "Billing a company for its employees' visits",
+   "summary": "Set up clinic billing for employer accounts: written terms, authorisation, consent, monthly statements, payment follow-up and disputes.",
+   "tags": [
+    "Clinic management"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/rmc-order-booking-details-before-first-load",
+   "url": "https://www.govistudio.com/blog/rmc-order-booking-details-before-first-load",
+   "title": "What to confirm before booking a concrete pour",
+   "summary": "The details a ready-mix order desk should take down before promising a slot, from grade and slump to access, pump and who signs the challan.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/reconcile-challans-against-concrete-contract-quantity",
+   "url": "https://www.govistudio.com/blog/reconcile-challans-against-concrete-contract-quantity",
+   "title": "Reconciling delivery challans with contract quantity",
+   "summary": "A weekly method for matching concrete delivery challans to contract quantity, signed loads and invoices, with the gaps that usually hide money.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/rejected-concrete-load-record-and-follow-up",
+   "url": "https://www.govistudio.com/blog/rejected-concrete-load-record-and-follow-up",
+   "title": "When a concrete load is rejected at site",
+   "summary": "What to record when a mixer is turned back, who decides what happens to the concrete, and how to stop the same reason returning.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/transit-mixer-turnaround-time-breakdown",
+   "url": "https://www.govistudio.com/blog/transit-mixer-turnaround-time-breakdown",
+   "title": "Where transit mixer turnaround time goes",
+   "summary": "Break a concrete mixer trip into seven timed stages, find which one is slow, and choose a fix without buying another truck first.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/batch-slip-challan-invoice-mismatch-checks",
+   "url": "https://www.govistudio.com/blog/batch-slip-challan-invoice-mismatch-checks",
+   "title": "Batch slip, challan and invoice mismatches",
+   "summary": "Three documents describe one load of concrete. Here are the mismatches to check, why each happens and who should correct it.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/rmc-raw-material-stock-reconciliation",
+   "url": "https://www.govistudio.com/blog/rmc-raw-material-stock-reconciliation",
+   "title": "Reconciling cement, aggregate and admixture stock",
+   "summary": "How a concrete plant can compare inward receipts, batched consumption and physical stock, and what an unexplained gap might mean.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/concrete-cube-test-register-traceability",
+   "url": "https://www.govistudio.com/blog/concrete-cube-test-register-traceability",
+   "title": "A cube test register you can trace back",
+   "summary": "How to link every concrete cube to its load, pour location and test result, so a low reading does not turn into a week of guessing.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/concrete-dispatch-sequencing-on-pour-day",
+   "url": "https://www.govistudio.com/blog/concrete-dispatch-sequencing-on-pour-day",
+   "title": "Sequencing concrete trucks on a heavy pour day",
+   "summary": "How a dispatcher can space loads across several sites, react to delays and protect continuous pours without keeping it all in their head.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/rmc-plant-end-of-day-closing-checklist",
+   "url": "https://www.govistudio.com/blog/rmc-plant-end-of-day-closing-checklist",
+   "title": "End of day closing checklist for an RMC plant",
+   "summary": "A closing routine for dispatch, accounts and plant staff so that unsigned challans, fuel slips and open orders do not roll into tomorrow.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/weighbridge-slip-matching-for-inward-material",
+   "url": "https://www.govistudio.com/blog/weighbridge-slip-matching-for-inward-material",
+   "title": "Matching weighbridge slips to supplier bills",
+   "summary": "How to check inward cement, sand and aggregate against weighbridge readings and supplier invoices before anyone approves payment.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/concrete-pump-booking-and-pipeline-planning",
+   "url": "https://www.govistudio.com/blog/concrete-pump-booking-and-pipeline-planning",
+   "title": "Booking concrete pumps without clashes",
+   "summary": "How to book boom and line pumps around travel, setup and cleaning time, so two sites are not promised the same machine on the same morning.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/builder-short-quantity-complaint-investigation",
+   "url": "https://www.govistudio.com/blog/builder-short-quantity-complaint-investigation",
+   "title": "Handling a short quantity complaint on concrete",
+   "summary": "A calm sequence for checking a builder's claim that concrete was short, using batch data, challans, site measurements and drawings.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/collections-follow-up-for-concrete-suppliers",
+   "url": "https://www.govistudio.com/blog/collections-follow-up-for-concrete-suppliers",
+   "title": "Collections follow-up for concrete supply accounts",
+   "summary": "A follow-up routine for builder accounts that separates billing problems from payment delay, with scripts and a rule for holding supply.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/transit-mixer-diesel-consumption-checks",
+   "url": "https://www.govistudio.com/blog/transit-mixer-diesel-consumption-checks",
+   "title": "Checking diesel use across transit mixers",
+   "summary": "How to compare mixer diesel issue with distance, engine hours and waiting, and tell a fuel problem from a route or idling problem.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/plant-breakdown-mid-pour-response-plan",
+   "url": "https://www.govistudio.com/blog/plant-breakdown-mid-pour-response-plan",
+   "title": "Plant breakdown in the middle of a pour",
+   "summary": "A response plan for a batching plant failure during a live pour: who calls the site, what to check first and how to decide on backup.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ready-mix-concrete-quotation-terms-checklist",
+   "url": "https://www.govistudio.com/blog/ready-mix-concrete-quotation-terms-checklist",
+   "title": "What a ready-mix concrete quotation should state",
+   "summary": "The clauses and line items a concrete quotation needs so that pump charges, waiting time, rate changes and short loads do not surface later.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/daily-site-progress-report-format",
+   "url": "https://www.govistudio.com/blog/daily-site-progress-report-format",
+   "title": "A daily site report that people actually read",
+   "summary": "A short daily report format for site engineers that records progress, labour, material and blockers, with an example and review habits.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/site-material-indent-to-purchase-order",
+   "url": "https://www.govistudio.com/blog/site-material-indent-to-purchase-order",
+   "title": "From site material indent to purchase order",
+   "summary": "A clear path from a site engineer's request to an approved purchase order and a receipt, with the checks that stop duplicate or wrong buys.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/measurement-records-to-running-account-bill",
+   "url": "https://www.govistudio.com/blog/measurement-records-to-running-account-bill",
+   "title": "From site measurements to the running bill",
+   "summary": "A practical way to move from measurement sheets to a running account bill without losing quantities, double counting or waiting weeks.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/extra-work-variation-records-for-contractors",
+   "url": "https://www.govistudio.com/blog/extra-work-variation-records-for-contractors",
+   "title": "Recording extra work before it is forgotten",
+   "summary": "How a building contractor can capture verbal change requests, price them and get approval in writing before the work is buried or forgotten.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/subcontractor-measurement-and-payment-checks",
+   "url": "https://www.govistudio.com/blog/subcontractor-measurement-and-payment-checks",
+   "title": "Checking subcontractor bills before payment",
+   "summary": "How a main contractor can verify subcontractor quantities, deductions and material issued before approving a running payment.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/construction-labour-attendance-and-gang-records",
+   "url": "https://www.govistudio.com/blog/construction-labour-attendance-and-gang-records",
+   "title": "Labour attendance records across gangs",
+   "summary": "How to record site labour by gang and activity, handle mid-day movement and reconcile attendance with contractor bills.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/snag-list-workflow-before-handover",
+   "url": "https://www.govistudio.com/blog/snag-list-workflow-before-handover",
+   "title": "Running a snag list to closure before handover",
+   "summary": "A method to collect, assign, verify and close handover defects so the same snags do not reappear in the client's next walk-through.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/retention-money-tracking-for-contractors",
+   "url": "https://www.govistudio.com/blog/retention-money-tracking-for-contractors",
+   "title": "Tracking retention money so it is not forgotten",
+   "summary": "Keep a register of amounts withheld, the events that release them and the follow-ups, so finished projects do not leave money behind.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/building-estimate-mistakes-before-quoting",
+   "url": "https://www.govistudio.com/blog/building-estimate-mistakes-before-quoting",
+   "title": "Estimate mistakes to catch before quoting a job",
+   "summary": "Frequent gaps in building quotations, from scope exclusions and wastage to access and site overheads, and a review pass that catches them.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/reinforcement-steel-reconciliation-on-site",
+   "url": "https://www.govistudio.com/blog/reinforcement-steel-reconciliation-on-site",
+   "title": "Reconciling reinforcement steel on site",
+   "summary": "Compare steel received, cut, placed and left over against the bar bending schedule, and find the honest causes of a gap.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/cement-consumption-check-against-work-done",
+   "url": "https://www.govistudio.com/blog/cement-consumption-check-against-work-done",
+   "title": "Checking cement use against work done",
+   "summary": "A weekly check of bags issued against concrete, masonry and plaster quantities, so wastage or diversion shows while it can still be traced.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/construction-drawing-revision-control-on-site",
+   "url": "https://www.govistudio.com/blog/construction-drawing-revision-control-on-site",
+   "title": "Keeping old drawings off the site",
+   "summary": "A simple drawing register and distribution routine so masons, electricians and plumbers work from the latest revision.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/site-photo-records-that-support-bills",
+   "url": "https://www.govistudio.com/blog/site-photo-records-that-support-bills",
+   "title": "Site photos that support your bills",
+   "summary": "What to photograph, when, and how to name and store pictures so they help with billing, variations and later complaints.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hindrance-register-for-construction-delays",
+   "url": "https://www.govistudio.com/blog/hindrance-register-for-construction-delays",
+   "title": "A hindrance register for delays on site",
+   "summary": "Record what stopped work, who was asked to fix it and when it cleared, so a delay discussion rests on dated facts.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shuttering-and-scaffolding-hire-tracking",
+   "url": "https://www.govistudio.com/blog/shuttering-and-scaffolding-hire-tracking",
+   "title": "Tracking hired shuttering and scaffolding",
+   "summary": "A count-based register for hired plates, props and pipes so rent stops on time and missing pieces are not a surprise at return.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/site-petty-cash-records-and-approvals",
+   "url": "https://www.govistudio.com/blog/site-petty-cash-records-and-approvals",
+   "title": "Site petty cash without month end guesswork",
+   "summary": "A petty cash routine for building sites with limits, voucher rules and weekly checks, so small spends are traceable and settled fast.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/post-handover-defect-complaint-tracking",
+   "url": "https://www.govistudio.com/blog/post-handover-defect-complaint-tracking",
+   "title": "Tracking defect complaints after handover",
+   "summary": "How a builder can log, triage, visit and close complaints after handover, with responsibility decided on facts and not on who shouts.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/three-week-lookahead-planning-for-sites",
+   "url": "https://www.govistudio.com/blog/three-week-lookahead-planning-for-sites",
+   "title": "A three week lookahead for a building site",
+   "summary": "Plan the next three weeks of site work with constraints listed for each activity, so material, drawings and labour are cleared early.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/comparing-building-material-supplier-quotes",
+   "url": "https://www.govistudio.com/blog/comparing-building-material-supplier-quotes",
+   "title": "Comparing supplier quotes on the same basis",
+   "summary": "How to put tiles, steel, sanitaryware or electrical quotes side by side with freight, tax basis, delivery and returns, before picking one.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hardware-dealer-whatsapp-order-to-invoice",
+   "url": "https://www.govistudio.com/blog/hardware-dealer-whatsapp-order-to-invoice",
+   "title": "Turning WhatsApp orders into correct invoices",
+   "summary": "How a hardware or building-material dealer can handle messy chat orders with item matching, confirmation and a clean handoff to billing.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/contractor-credit-limits-for-material-dealers",
+   "url": "https://www.govistudio.com/blog/contractor-credit-limits-for-material-dealers",
+   "title": "Credit limits for contractor accounts",
+   "summary": "A practical way for building-material dealers to set, check and review credit limits, with rules for exceptions and overdue accounts.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ageing-report-to-collection-calls-for-dealers",
+   "url": "https://www.govistudio.com/blog/ageing-report-to-collection-calls-for-dealers",
+   "title": "Turning an ageing report into collection calls",
+   "summary": "How to convert a list of overdue bills into a short daily call sheet with the right person, proof and next action for each dealer account.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/tile-shade-and-batch-lot-tracking",
+   "url": "https://www.govistudio.com/blog/tile-shade-and-batch-lot-tracking",
+   "title": "Tracking tile shade and batch lots",
+   "summary": "Stop mixed-shade complaints by recording shade and batch at receipt, storing lots separately and reserving enough for one floor.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/transit-damage-claims-with-suppliers",
+   "url": "https://www.govistudio.com/blog/transit-damage-claims-with-suppliers",
+   "title": "Claiming transit damage from a supplier",
+   "summary": "What to check, photograph and write down when tiles, sanitaryware or fittings arrive broken, so the supplier cannot dismiss the claim.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/quoting-a-house-material-list",
+   "url": "https://www.govistudio.com/blog/quoting-a-house-material-list",
+   "title": "Quoting a handwritten house material list",
+   "summary": "A step-by-step way for a dealer to price a long mixed list with substitutes, missing details and delivery stages, without losing the customer.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/part-delivery-balance-tracking-for-dealers",
+   "url": "https://www.govistudio.com/blog/part-delivery-balance-tracking-for-dealers",
+   "title": "Tracking part deliveries and pending balances",
+   "summary": "A simple way to know what each customer is still owed, what is promised for which day and what has already been billed.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hardware-store-dead-stock-review",
+   "url": "https://www.govistudio.com/blog/hardware-store-dead-stock-review",
+   "title": "Reviewing dead stock in a hardware store",
+   "summary": "Find hardware items that have not moved, understand why, and choose between returning, discounting, bundling or keeping them.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hardware-item-master-naming-cleanup",
+   "url": "https://www.govistudio.com/blog/hardware-item-master-naming-cleanup",
+   "title": "Cleaning up item names in a hardware shop",
+   "summary": "A naming pattern and merge routine for hardware stock so counter staff find items fast and reports stop splitting one product into five.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/quotation-validity-when-material-rates-move",
+   "url": "https://www.govistudio.com/blog/quotation-validity-when-material-rates-move",
+   "title": "Quotation validity when material rates move",
+   "summary": "How dealers and contractors can word validity, price revision and advance terms for steel, cement and copper without losing trust.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/site-delivery-proof-for-building-materials",
+   "url": "https://www.govistudio.com/blog/site-delivery-proof-for-building-materials",
+   "title": "Proof of delivery at a building site",
+   "summary": "What a delivery driver should capture at a site so quantity, condition and receiver are not argued about when the bill is raised.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/unused-material-return-policy-for-dealers",
+   "url": "https://www.govistudio.com/blog/unused-material-return-policy-for-dealers",
+   "title": "Taking back unused building material",
+   "summary": "A return rule for building-material dealers that covers condition, time limit, restocking and credit, so returns stop being a negotiation.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/supplier-scheme-and-discount-claim-tracking",
+   "url": "https://www.govistudio.com/blog/supplier-scheme-and-discount-claim-tracking",
+   "title": "Tracking supplier scheme claims",
+   "summary": "Record targets, slabs, proof and claim dates for manufacturer schemes so earned discounts and free goods are not left unclaimed.",
+   "tags": [
+    "Construction, manufacturing and trades"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/cod-order-confirmation-before-dispatch",
+   "url": "https://www.govistudio.com/blog/cod-order-confirmation-before-dispatch",
+   "title": "Confirming cash on delivery orders before you ship",
+   "summary": "A confirmation step for cash on delivery orders: who to check, what to ask, when to hold a parcel and where an automated message helps.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/return-to-origin-parcels-what-to-do",
+   "url": "https://www.govistudio.com/blog/return-to-origin-parcels-what-to-do",
+   "title": "Parcels coming back undelivered: what to do",
+   "summary": "How to act on undelivered parcel updates while there is still time, record real reasons and handle stock when a parcel does come back.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ecommerce-return-inspection-grading",
+   "url": "https://www.govistudio.com/blog/ecommerce-return-inspection-grading",
+   "title": "Grading returned goods at the returns bench",
+   "summary": "A simple grading scheme for returned items, the checks to make on each, photo evidence and the limits of image-based inspection.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/size-exchange-requests-apparel-store",
+   "url": "https://www.govistudio.com/blog/size-exchange-requests-apparel-store",
+   "title": "Size exchanges for an online clothing store",
+   "summary": "How to run clothing size exchanges without double shipping chaos: stock holds, pickup rules, chat scripts and size chart fixes.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shelf-gap-checks-with-phone-photos",
+   "url": "https://www.govistudio.com/blog/shelf-gap-checks-with-phone-photos",
+   "title": "Finding empty shelves with phone photos",
+   "summary": "Using timed phone photos and image recognition to spot shelf gaps in a small store, with the refill workflow that makes it useful.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shop-stock-count-mismatch-causes",
+   "url": "https://www.govistudio.com/blog/shop-stock-count-mismatch-causes",
+   "title": "Why shop stock never matches the system",
+   "summary": "The usual causes of retail stock differences, how to run small daily counts and how to trace each mismatch to a process.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/expiry-date-tracking-grocery-store",
+   "url": "https://www.govistudio.com/blog/expiry-date-tracking-grocery-store",
+   "title": "Tracking expiry dates in a grocery shop",
+   "summary": "A batch-level routine for expiry dates: capture at receiving, weekly action list, shelf rotation and supplier return windows.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/festive-season-stock-order-planning",
+   "url": "https://www.govistudio.com/blog/festive-season-stock-order-planning",
+   "title": "Planning festive season stock orders",
+   "summary": "How a retailer can build a festive buying plan from last year's sales, correct for stock-outs and split orders to limit leftovers.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/dead-stock-clearance-decision",
+   "url": "https://www.govistudio.com/blog/dead-stock-clearance-decision",
+   "title": "Deciding what to do with stock that will not sell",
+   "summary": "A decision guide for non-moving retail stock: diagnose why it stalled, compare the options and set review dates that are kept.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/product-listing-data-from-supplier-sheets",
+   "url": "https://www.govistudio.com/blog/product-listing-data-from-supplier-sheets",
+   "title": "Turning supplier sheets into product listings",
+   "summary": "A workflow for converting messy supplier price lists and photos into accurate online listings, with the checks AI output needs.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/marketplace-overselling-across-channels",
+   "url": "https://www.govistudio.com/blog/marketplace-overselling-across-channels",
+   "title": "Stopping overselling across marketplaces",
+   "summary": "Why the same unit gets sold twice across a shop and marketplaces, and how one stock figure, buffers and fast updates prevent it.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/marketplace-settlement-reconciliation",
+   "url": "https://www.govistudio.com/blog/marketplace-settlement-reconciliation",
+   "title": "Checking marketplace settlements line by line",
+   "summary": "How to match orders, returns, fees and payouts from marketplaces so missing money and wrong deductions are found while claimable.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/whatsapp-orders-at-a-neighbourhood-shop",
+   "url": "https://www.govistudio.com/blog/whatsapp-orders-at-a-neighbourhood-shop",
+   "title": "Taking WhatsApp orders at a neighbourhood shop",
+   "summary": "A practical routine for grocery and general store orders over chat: a single queue, confirmations, substitutions and delivery runs.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shop-credit-khata-follow-up",
+   "url": "https://www.govistudio.com/blog/shop-credit-khata-follow-up",
+   "title": "Following up shop credit without losing customers",
+   "summary": "Running a shop credit book with limits, clear statements and polite reminders, and where automated messages should stop.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/billing-counter-price-override-checks",
+   "url": "https://www.govistudio.com/blog/billing-counter-price-override-checks",
+   "title": "Watching price overrides at the billing counter",
+   "summary": "How to control manual price changes, bill cancellations and discounts at the till, and use exception reports without accusing staff.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/packing-proof-for-delivery-damage-claims",
+   "url": "https://www.govistudio.com/blog/packing-proof-for-delivery-damage-claims",
+   "title": "Packing proof for wrong or damaged item claims",
+   "summary": "What to capture at the packing table so wrong item and damage claims can be settled fairly with buyers, couriers and marketplaces.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/product-page-questions-before-purchase",
+   "url": "https://www.govistudio.com/blog/product-page-questions-before-purchase",
+   "title": "Answering product questions before the sale",
+   "summary": "How an online store can answer pre-purchase questions from verified product data, hand over hard ones and fix listings from them.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/restaurant-prep-list-from-bookings",
+   "url": "https://www.govistudio.com/blog/restaurant-prep-list-from-bookings",
+   "title": "Building the daily prep list from bookings",
+   "summary": "How a restaurant kitchen can turn reservations, events and past sales into a station-wise prep list the chef actually trusts.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/food-waste-log-that-gets-used",
+   "url": "https://www.govistudio.com/blog/food-waste-log-that-gets-used",
+   "title": "A kitchen waste log that changes the buying",
+   "summary": "A short kitchen waste record with a few categories, weights and causes, reviewed weekly so purchasing and prep actually change.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/recipe-costing-when-ingredient-prices-move",
+   "url": "https://www.govistudio.com/blog/recipe-costing-when-ingredient-prices-move",
+   "title": "Recipe costing when ingredient prices move",
+   "summary": "Keeping dish costs current with yield-adjusted recipes, purchase bill capture and alerts that say which menu prices need a look.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/table-reservation-no-shows-restaurant",
+   "url": "https://www.govistudio.com/blog/table-reservation-no-shows-restaurant",
+   "title": "Handling restaurant reservation no-shows",
+   "summary": "Reducing empty booked tables with reconfirmation, a clear hold time, waitlists and careful use of deposits for large parties.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/phone-orders-during-dinner-rush",
+   "url": "https://www.govistudio.com/blog/phone-orders-during-dinner-rush",
+   "title": "Phone orders during the dinner rush",
+   "summary": "How to stop losing takeaway calls at peak time: call scripts, read-back rules, honest timings and where a voice assistant fits.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/delivery-app-order-missing-items",
+   "url": "https://www.govistudio.com/blog/delivery-app-order-missing-items",
+   "title": "Missing item complaints on delivery orders",
+   "summary": "A packing check, sealed bag routine and complaint record that reduce missing items in restaurant delivery orders.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/kitchen-receiving-check-deliveries",
+   "url": "https://www.govistudio.com/blog/kitchen-receiving-check-deliveries",
+   "title": "Checking supplier deliveries at the kitchen door",
+   "summary": "What to check when restaurant supplies arrive, how to record shortages and rate changes, and matching deliveries to bills.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/allergen-questions-front-of-house",
+   "url": "https://www.govistudio.com/blog/allergen-questions-front-of-house",
+   "title": "Allergen questions at the table",
+   "summary": "How restaurant staff should handle allergy questions: a maintained ingredient sheet, a fixed script and clear limits for any chatbot.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/cafe-staff-roster-peak-hours",
+   "url": "https://www.govistudio.com/blog/cafe-staff-roster-peak-hours",
+   "title": "Rostering cafe staff around real peak hours",
+   "summary": "Using hourly sales, station skills and staff availability to build a cafe roster that covers peaks without idle afternoons.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/restaurant-review-replies-kitchen-feedback",
+   "url": "https://www.govistudio.com/blog/restaurant-review-replies-kitchen-feedback",
+   "title": "Turning restaurant reviews into kitchen fixes",
+   "summary": "A weekly routine for sorting reviews by cause, replying honestly with AI drafts and sending the patterns to the kitchen and floor.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/catering-enquiry-to-confirmed-order",
+   "url": "https://www.govistudio.com/blog/catering-enquiry-to-confirmed-order",
+   "title": "Taking a catering enquiry to a confirmed order",
+   "summary": "The questions, quote contents, change deadlines and handover sheet that keep restaurant catering orders from going wrong.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/cloud-kitchen-menu-item-performance",
+   "url": "https://www.govistudio.com/blog/cloud-kitchen-menu-item-performance",
+   "title": "Which menu items to keep, fix or drop",
+   "summary": "A menu review for delivery kitchens using margin, volume, prep burden and complaints, with a worked example and clear limits.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/kitchen-temperature-logs-that-are-real",
+   "url": "https://www.govistudio.com/blog/kitchen-temperature-logs-that-are-real",
+   "title": "Fridge temperature logs you can trust",
+   "summary": "Replacing copied-in fridge readings with sensor or checked logs, sensible alerts and a clear action when a unit warms up.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-deposit-policy-long-colour-services",
+   "url": "https://www.govistudio.com/blog/salon-deposit-policy-long-colour-services",
+   "title": "Deposits for long salon services",
+   "summary": "Setting deposits for colour, keratin and other long appointments: which services, what wording, and how to handle late cancellations.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-service-timing-and-column-booking",
+   "url": "https://www.govistudio.com/blog/salon-service-timing-and-column-booking",
+   "title": "Booking salon services by real timings",
+   "summary": "Splitting salon services into hands-on and processing time so stylists can overlap clients safely and the day stops running late.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-colour-formula-records",
+   "url": "https://www.govistudio.com/blog/salon-colour-formula-records",
+   "title": "Keeping colour formulas the next stylist can use",
+   "summary": "What to write in a salon colour record so any trained stylist can repeat or correct a result, and where software should not guess.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-rebooking-before-client-leaves",
+   "url": "https://www.govistudio.com/blog/salon-rebooking-before-client-leaves",
+   "title": "Rebooking salon clients before they leave",
+   "summary": "A checkout routine and follow-up schedule that gets clients their next appointment based on the service, without pushy messages.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-backbar-product-usage-stock",
+   "url": "https://www.govistudio.com/blog/salon-backbar-product-usage-stock",
+   "title": "Tracking backbar product use in a salon",
+   "summary": "How to measure colour, wash and treatment product use per service, set reorder points and investigate gaps fairly.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-stylist-leaving-client-handover",
+   "url": "https://www.govistudio.com/blog/salon-stylist-leaving-client-handover",
+   "title": "When a stylist leaves: looking after clients",
+   "summary": "A fair handover plan for a departing stylist: records, future bookings, client messages, account access and what not to do.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-package-balance-disputes",
+   "url": "https://www.govistudio.com/blog/salon-package-balance-disputes",
+   "title": "Ending arguments over prepaid salon packages",
+   "summary": "Terms, session logs and balance messages that stop disputes over prepaid salon and spa packages, plus how to handle old ones.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/salon-walk-in-wait-estimates",
+   "url": "https://www.govistudio.com/blog/salon-walk-in-wait-estimates",
+   "title": "Giving walk-ins an honest waiting time",
+   "summary": "How a busy salon or barbershop can manage a walk-in queue beside appointments and quote waits that customers can rely on.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/bridal-booking-schedule-salon",
+   "url": "https://www.govistudio.com/blog/bridal-booking-schedule-salon",
+   "title": "Scheduling a bridal booking from trial to day",
+   "summary": "A timeline, information sheet and day-of running order for salon bridal bookings, including family members and venue work.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-housekeeping-room-status-handoff",
+   "url": "https://www.govistudio.com/blog/hotel-housekeeping-room-status-handoff",
+   "title": "Room status between housekeeping and front desk",
+   "summary": "Clear room states, a turnover priority list and live updates so hotel reception stops guessing whether a room is ready.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-ota-booking-messages",
+   "url": "https://www.govistudio.com/blog/hotel-ota-booking-messages",
+   "title": "Handling guest messages from booking sites",
+   "summary": "Triage hotel guest messages from booking platforms: what to answer automatically, what to escalate and how to avoid wrong promises.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-overbooking-walk-procedure",
+   "url": "https://www.govistudio.com/blog/hotel-overbooking-walk-procedure",
+   "title": "What to do when the hotel is oversold",
+   "summary": "A procedure for oversold nights: spot the risk early, choose who moves, arrange the other hotel and record what happened.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-pre-arrival-message-sequence",
+   "url": "https://www.govistudio.com/blog/hotel-pre-arrival-message-sequence",
+   "title": "Pre-arrival messages that prevent desk queues",
+   "summary": "A three-message pre-arrival sequence for hotels that collects arrival time and details early without flooding the guest.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-night-audit-exceptions",
+   "url": "https://www.govistudio.com/blog/hotel-night-audit-exceptions",
+   "title": "What to check in the night audit",
+   "summary": "An exception-based night audit for small hotels: unposted charges, rate mismatches, payments and no-shows before the day closes.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-maintenance-requests-from-rooms",
+   "url": "https://www.govistudio.com/blog/hotel-maintenance-requests-from-rooms",
+   "title": "Getting room faults fixed and closed",
+   "summary": "A simple ticket process for hotel room faults with priorities, room blocking, guest follow-up and repeat fault tracking.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-group-booking-rooming-list",
+   "url": "https://www.govistudio.com/blog/hotel-group-booking-rooming-list",
+   "title": "Managing group bookings and rooming lists",
+   "summary": "Deadlines, rooming list formats, block releases and billing instructions that keep hotel group arrivals under control.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-lost-property-register",
+   "url": "https://www.govistudio.com/blog/hotel-lost-property-register",
+   "title": "A lost property process guests can trust",
+   "summary": "Logging items found in hotel rooms, storing valuables, verifying claims and returning or disposing of them properly.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/banquet-function-sheet-changes",
+   "url": "https://www.govistudio.com/blog/banquet-function-sheet-changes",
+   "title": "Controlling late changes to banquet function sheets",
+   "summary": "Versioned function sheets, change cut-offs and department acknowledgements that stop banquet events running on old details.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hotel-checkin-document-queue",
+   "url": "https://www.govistudio.com/blog/hotel-checkin-document-queue",
+   "title": "Cutting the check-in queue at a small hotel",
+   "summary": "Where check-in time goes at a small property and how prefilled registration, ID scanning and room readiness can shorten it.",
+   "tags": [
+    "Retail, food, logistics and services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/choose-first-ai-project-scorecard",
+   "url": "https://www.govistudio.com/blog/choose-first-ai-project-scorecard",
+   "title": "Picking your first AI project with a scorecard",
+   "summary": "A six-question scorecard for comparing candidate AI projects, with a worked example, so the first one is small, useful and safe to get wrong.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/one-page-ai-project-brief",
+   "url": "https://www.govistudio.com/blog/one-page-ai-project-brief",
+   "title": "The one-page brief to write before any AI project",
+   "summary": "A fill-in template for a one-page AI project brief: the job, the inputs, the limits, the test and the owner, with notes on filling each line.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/measure-baseline-before-ai",
+   "url": "https://www.govistudio.com/blog/measure-baseline-before-ai",
+   "title": "Measure the job before you hand any of it to AI",
+   "summary": "How to record volume, time, errors and waiting for one task over two weeks, so you can later tell whether AI improved anything.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/when-plain-rules-beat-ai",
+   "url": "https://www.govistudio.com/blog/when-plain-rules-beat-ai",
+   "title": "When a plain rule beats an AI model",
+   "summary": "A decision guide for spotting jobs that need a formula, a filter or a form instead of a language model, and where the two work together.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/narrow-first-version-ai-project",
+   "url": "https://www.govistudio.com/blog/narrow-first-version-ai-project",
+   "title": "Cutting an AI idea down to a first version",
+   "summary": "How to slice a large AI idea by input type, action and audience until you have a first version that can be tested within a few weeks.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/pilot-exit-criteria-ai",
+   "url": "https://www.govistudio.com/blog/pilot-exit-criteria-ai",
+   "title": "Decide how an AI pilot ends before it starts",
+   "summary": "Set the date, the measures and the three possible verdicts for an AI pilot in advance, so it cannot drift on unjudged for months.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/naming-owner-for-ai-system",
+   "url": "https://www.govistudio.com/blog/naming-owner-for-ai-system",
+   "title": "Every AI system needs a named owner",
+   "summary": "What the owner of an AI system actually does each week and month, what they can decide alone, and how to hand the role over.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/map-workflow-before-automating",
+   "url": "https://www.govistudio.com/blog/map-workflow-before-automating",
+   "title": "Map the workflow before you automate it",
+   "summary": "A step-by-step way to draw how a task really flows, including waits and exceptions, and to mark which steps suit AI and which do not.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-payback-worked-arithmetic",
+   "url": "https://www.govistudio.com/blog/ai-payback-worked-arithmetic",
+   "title": "Will this AI project pay for itself?",
+   "summary": "A worked, clearly made-up calculation for AI payback that includes review time, running cost, upkeep and a pessimistic case.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shadow-mode-pilot-guide",
+   "url": "https://www.govistudio.com/blog/shadow-mode-pilot-guide",
+   "title": "Running an AI system in shadow mode first",
+   "summary": "Let the AI process real work without acting on it, compare its answers with what staff did, and use the gaps to decide what comes next.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-autonomy-levels-per-action",
+   "url": "https://www.govistudio.com/blog/ai-autonomy-levels-per-action",
+   "title": "Suggest, draft or act: how far AI should go",
+   "summary": "Five levels of AI autonomy, assigned action by action, with a test for moving up a level and reasons for moving back down.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ask-staff-before-automating-task",
+   "url": "https://www.govistudio.com/blog/ask-staff-before-automating-task",
+   "title": "Questions for the person whose task you automate",
+   "summary": "A conversation guide for drawing out the exceptions, checks and unwritten rules held by the person who currently does the job.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/build-buy-configure-by-layer",
+   "url": "https://www.govistudio.com/blog/build-buy-configure-by-layer",
+   "title": "Build or buy AI: decide layer by layer",
+   "summary": "Split an AI system into model, connection, knowledge, rules, screen and upkeep, then decide for each whether to buy, set up or build.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/check-existing-software-ai-features",
+   "url": "https://www.govistudio.com/blog/check-existing-software-ai-features",
+   "title": "Check your current software before buying AI",
+   "summary": "How to audit the tools you already pay for, find the AI features hidden in them, and judge whether they are good enough for the job.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/test-ai-demo-with-own-files",
+   "url": "https://www.govistudio.com/blog/test-ai-demo-with-own-files",
+   "title": "Make the AI demo run on your own files",
+   "summary": "How to prepare a small pack of real, difficult and trick inputs for a vendor demonstration, and what to watch while it runs.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-vendor-data-handling-questions",
+   "url": "https://www.govistudio.com/blog/ai-vendor-data-handling-questions",
+   "title": "What to ask an AI vendor about your data",
+   "summary": "Questions on training, retention, location, access and deletion to put to an AI supplier in writing, and how to read the answers.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-contract-ownership-clauses",
+   "url": "https://www.govistudio.com/blog/ai-contract-ownership-clauses",
+   "title": "Who owns the work in an AI contract",
+   "summary": "The assets an AI project creates, from code and prompts to test sets and corrections, and the ownership questions to settle for each.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-contract-exit-portability",
+   "url": "https://www.govistudio.com/blog/ai-contract-exit-portability",
+   "title": "Exit terms to agree before signing for AI",
+   "summary": "Notice, export formats, transition help and deletion: the exit terms for an AI service, plus a rehearsal that proves they work.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-statement-of-work-acceptance",
+   "url": "https://www.govistudio.com/blog/ai-statement-of-work-acceptance",
+   "title": "Writing acceptance terms into an AI contract",
+   "summary": "How to turn \"it should work well\" into testable acceptance terms: sample, thresholds, hard failures, retests and payment links.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-model-change-notice-clause",
+   "url": "https://www.govistudio.com/blog/ai-model-change-notice-clause",
+   "title": "When your AI vendor changes the model underneath",
+   "summary": "Why a model update can change your results without any change on your side, and what notice, testing and rollback rights to ask for.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-pricing-models-compared",
+   "url": "https://www.govistudio.com/blog/ai-pricing-models-compared",
+   "title": "Per seat, per use or fixed: AI pricing shapes",
+   "summary": "How common AI pricing shapes behave as your volume grows or shrinks, with a made-up worked comparison and questions for each.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-service-levels-what-to-ask",
+   "url": "https://www.govistudio.com/blog/ai-service-levels-what-to-ask",
+   "title": "Service levels for an AI system you depend on",
+   "summary": "What uptime, response time, support and quality commitments mean for AI services, and why availability alone is not enough.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-vendor-subprocessor-chain",
+   "url": "https://www.govistudio.com/blog/ai-vendor-subprocessor-chain",
+   "title": "Who else handles your data behind an AI vendor",
+   "summary": "Draw the chain of companies behind an AI product, ask what each one receives and keeps, and watch for changes over time.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-vendor-reference-call-questions",
+   "url": "https://www.govistudio.com/blog/ai-vendor-reference-call-questions",
+   "title": "Questions for an AI vendor's reference customer",
+   "summary": "A short call script for reference customers that gets past politeness: setup effort, errors, support and what they would change.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/paid-proof-of-concept-structure",
+   "url": "https://www.govistudio.com/blog/paid-proof-of-concept-structure",
+   "title": "How to structure a paid AI proof of concept",
+   "summary": "Question, data, time box, deliverables and exit terms for a paid AI proof of concept that answers something before you commit.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-proposal-warning-signs",
+   "url": "https://www.govistudio.com/blog/ai-proposal-warning-signs",
+   "title": "Warning signs in an AI project proposal",
+   "summary": "Phrases and omissions in AI proposals that predict trouble, what each one hides, and the sentence you should ask for instead.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-maintenance-agreement-scope",
+   "url": "https://www.govistudio.com/blog/ai-maintenance-agreement-scope",
+   "title": "What AI maintenance should cover after launch",
+   "summary": "The routine work that keeps an AI system accurate, split between you and your supplier, with what to expect in a support agreement.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/hosted-versus-open-weight-models",
+   "url": "https://www.govistudio.com/blog/hosted-versus-open-weight-models",
+   "title": "Hosted or open-weight model: what changes for you",
+   "summary": "A plain comparison of using a provider's hosted model and running an open-weight model yourself: control, effort, cost and data.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/who-should-build-your-ai",
+   "url": "https://www.govistudio.com/blog/who-should-build-your-ai",
+   "title": "Freelancer, agency or in-house for AI work",
+   "summary": "Compare the three ways of getting AI work done by cover, continuity, control and cost, with the arrangements that reduce each risk.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/short-ai-request-for-proposal",
+   "url": "https://www.govistudio.com/blog/short-ai-request-for-proposal",
+   "title": "A short AI request for proposal you can copy",
+   "summary": "A compact RFP template for an AI project, with response format, scoring weights and the instructions that make bids comparable.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/clean-documents-for-ai-assistant",
+   "url": "https://www.govistudio.com/blog/clean-documents-for-ai-assistant",
+   "title": "Cleaning documents before an AI reads them",
+   "summary": "A practical order of work for preparing policies, manuals and price lists so an AI assistant can find and quote them correctly.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/single-source-of-truth-for-ai",
+   "url": "https://www.govistudio.com/blog/single-source-of-truth-for-ai",
+   "title": "Retiring old documents so AI quotes the right one",
+   "summary": "A document register, version rules and an archive step that stop an AI assistant from answering out of last year's policy.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/duplicate-records-before-ai",
+   "url": "https://www.govistudio.com/blog/duplicate-records-before-ai",
+   "title": "Fix duplicate records before adding AI",
+   "summary": "Why duplicate customer or product records mislead AI, how to find and merge them safely, and how to stop new ones appearing.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/ai-data-inventory-sheet",
+   "url": "https://www.govistudio.com/blog/ai-data-inventory-sheet",
+   "title": "List every piece of data your AI will touch",
+   "summary": "Build a simple data inventory for an AI system: sources, fields, sensitivity, destination, retention and who may see each.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/labelling-guide-for-ai-examples",
+   "url": "https://www.govistudio.com/blog/labelling-guide-for-ai-examples",
+   "title": "Writing a labelling guide two people agree on",
+   "summary": "How to write definitions, borderline examples and tie-break rules so staff label AI training and test examples consistently.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/scanned-documents-ai-readiness",
+   "url": "https://www.govistudio.com/blog/scanned-documents-ai-readiness",
+   "title": "Are your scans good enough for AI to read?",
+   "summary": "A hands-on check for scanned and photographed documents: what defeats text recognition, how to test a batch, and what to fix.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/spreadsheet-readiness-for-ai",
+   "url": "https://www.govistudio.com/blog/spreadsheet-readiness-for-ai",
+   "title": "Preparing a working spreadsheet for AI",
+   "summary": "Turn a colour-coded office spreadsheet into clean tabular data an AI or script can use, without disrupting the people who rely on it.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/send-less-personal-data-to-ai",
+   "url": "https://www.govistudio.com/blog/send-less-personal-data-to-ai",
+   "title": "Send the model less personal data",
+   "summary": "Practical ways to trim, mask and replace personal details before text reaches an AI model, and what masking cannot protect.",
+   "tags": [
+    "AI decisions for owners"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lead-response-rota-for-small-teams",
+   "url": "https://www.govistudio.com/blog/lead-response-rota-for-small-teams",
+   "title": "Who answers new leads: a response rota for small teams",
+   "summary": "A simple rota that names one person for new leads in each slot, with a backup, a handover note and a rule for leads that arrive late.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/web-enquiry-form-fields-sales-needs",
+   "url": "https://www.govistudio.com/blog/web-enquiry-form-fields-sales-needs",
+   "title": "Enquiry form fields your sales team will actually use",
+   "summary": "Decide which fields belong on a website enquiry form by asking what each one changes about the first call, with a sample form and follow-ups.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/follow-up-sequence-for-quiet-leads",
+   "url": "https://www.govistudio.com/blog/follow-up-sequence-for-quiet-leads",
+   "title": "A follow-up sequence for leads that go quiet",
+   "summary": "Five spaced contacts with a different purpose each, ready-to-edit wording, and clear rules for when to stop and close the lead.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/five-minute-lead-qualification-call",
+   "url": "https://www.govistudio.com/blog/five-minute-lead-qualification-call",
+   "title": "The five-minute call that qualifies a new lead",
+   "summary": "A short call structure with plain questions about need, timing, decision and fit, plus how to say no kindly when the work is not for you.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/lost-lead-reason-codes",
+   "url": "https://www.govistudio.com/blog/lost-lead-reason-codes",
+   "title": "Lost lead reason codes that tell you what to fix",
+   "summary": "A short list of loss codes with definitions, who fills them in and a monthly review that turns the answers into specific changes.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/sales-pipeline-stages-with-exit-rules",
+   "url": "https://www.govistudio.com/blog/sales-pipeline-stages-with-exit-rules",
+   "title": "Sales pipeline stages with exit rules, not hopes",
+   "summary": "Define each pipeline stage by something the buyer has done, so forecasts stop depending on a seller's optimism. Includes a stage table.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/duplicate-lead-records-merge-rules",
+   "url": "https://www.govistudio.com/blog/duplicate-lead-records-merge-rules",
+   "title": "Duplicate leads: how to stop them and how to merge",
+   "summary": "Matching rules, which record survives a merge and a weekly tidy-up, so one customer is not called twice by two different people.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/marketing-to-sales-lead-handoff-agreement",
+   "url": "https://www.govistudio.com/blog/marketing-to-sales-lead-handoff-agreement",
+   "title": "The marketing to sales handoff, written on one page",
+   "summary": "What counts as a ready lead, what travels with it, how sales accepts or returns it, and a fortnightly check that keeps both sides honest.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/reactivating-lapsed-customers-from-your-list",
+   "url": "https://www.govistudio.com/blog/reactivating-lapsed-customers-from-your-list",
+   "title": "How to reactivate lapsed customers without spamming",
+   "summary": "Sort past customers by why they left, contact small groups with a reason that fits each, and respect consent and earlier complaints.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/asking-for-referrals-after-a-job",
+   "url": "https://www.govistudio.com/blog/asking-for-referrals-after-a-job",
+   "title": "Asking for referrals: timing, wording and follow-through",
+   "summary": "When to ask a customer for an introduction, words that make it easy to say yes or no, and how to look after the person they send you.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/quote-template-scope-and-exclusions",
+   "url": "https://www.govistudio.com/blog/quote-template-scope-and-exclusions",
+   "title": "A quote template that prevents scope arguments",
+   "summary": "The sections a quote needs, with inclusions, exclusions, assumptions and customer duties written so both sides read them the same way.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/where-quotes-wait-turnaround-map",
+   "url": "https://www.govistudio.com/blog/where-quotes-wait-turnaround-map",
+   "title": "Why quotes go out late: map where they wait",
+   "summary": "Track a handful of recent quotes step by step to find the queue that delays them, then fix that step before changing tools or templates.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/discount-approval-ladder-for-sales",
+   "url": "https://www.govistudio.com/blog/discount-approval-ladder-for-sales",
+   "title": "A discount approval ladder your sales team can follow",
+   "summary": "Set who can approve which discount, what must be written down, and what a seller can trade instead of price, with a simple margin example.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/quote-follow-up-call-script",
+   "url": "https://www.govistudio.com/blog/quote-follow-up-call-script",
+   "title": "What to say when you call about a quote",
+   "summary": "A short call script for chasing a sent quote, with replies to the common answers and a note on when to leave the customer alone.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/price-list-version-control",
+   "url": "https://www.govistudio.com/blog/price-list-version-control",
+   "title": "Price list version control for small sales teams",
+   "summary": "One source for prices, an effective date on every change and rules for old quotes, so nobody sells from a copy saved months ago.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/quote-to-delivery-handover-checklist",
+   "url": "https://www.govistudio.com/blog/quote-to-delivery-handover-checklist",
+   "title": "Sales to delivery handover: a checklist for won jobs",
+   "summary": "What operations needs from sales before starting a won job, including promises made in conversation, and a short meeting that confirms it.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/written-change-orders-for-extra-work",
+   "url": "https://www.govistudio.com/blog/written-change-orders-for-extra-work",
+   "title": "Change orders: getting extra work approved in writing",
+   "summary": "A simple change order form, who may approve on each side and how to keep a job moving while extra work waits for a yes.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/proposal-section-library",
+   "url": "https://www.govistudio.com/blog/proposal-section-library",
+   "title": "Build a proposal library so quotes stop starting blank",
+   "summary": "Break past proposals into approved blocks with owners and review dates, then assemble new ones without copying another client's details.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/shared-inbox-ownership-rules",
+   "url": "https://www.govistudio.com/blog/shared-inbox-ownership-rules",
+   "title": "Shared inbox rules so two people never reply or none",
+   "summary": "Assignment, status and handover rules for a shared email inbox, with a morning sweep that catches messages nobody has claimed.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/inbox-tagging-scheme-under-ten-tags",
+   "url": "https://www.govistudio.com/blog/inbox-tagging-scheme-under-ten-tags",
+   "title": "An inbox tagging scheme with fewer than ten tags",
+   "summary": "Design support tags around the decisions you will make with them, avoid overlapping labels and review the list every quarter.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/blog/first-reply-templates-that-move-things-forward",
+   "url": "https://www.govistudio.com/blog/first-reply-templates-that-move-things-forward",
+   "title": "First reply templates that move a request forward",
+   "summary": "Replace \"we have received your email\" with replies that say what happens next, ask for missing details and give an honest time.",
+   "tags": [
+    "Sales, service, finance and people"
+   ]
+  }
+ ]
 }

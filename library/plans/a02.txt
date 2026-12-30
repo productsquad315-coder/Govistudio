@@ -1,0 +1,99 @@
+dermatology-follow-up-visit-slot-design | Booking follow-ups and new patients in a skin clinic
+skin-clinic-clinical-photo-consent-form | A consent form for clinical photos that staff can use
+skin-photo-storage-naming-and-access | Where clinical photos should live and who opens them
+standardised-before-after-photography-station | Setting up a photo corner that gives comparable shots
+phototherapy-unit-session-register | Running the phototherapy session register
+phototherapy-attendance-gap-handling | When phototherapy patients miss sittings
+skin-biopsy-sample-tracking-log | Tracking skin biopsy samples from room to report
+dermatology-minor-procedure-room-turnaround | Turnaround checklist for the minor procedure room
+acne-programme-package-front-desk-rules | Selling and running multi-visit acne care packages
+dermatologist-queue-consult-and-procedure-mix | Keeping consults moving when the doctor also does procedures
+skin-clinic-pharmacy-counter-handoff | The handoff from dermatologist to the skin clinic counter
+skincare-retail-stock-expiry-rotation | Stocking creams and sunscreens without expired boxes
+patch-testing-visit-series-scheduling | Booking patch testing as a visit series
+tele-follow-up-photo-intake-dermatology | Taking patient photos for online skin follow-ups
+skin-allergy-and-history-intake-form | Intake form fields that save time in a skin clinic
+dermatology-long-course-review-recall | Recall lists for patients on long skin courses
+pigmentation-patient-monsoon-summer-calendar | Planning the skin clinic year around seasons
+dermatology-camp-lead-capture-and-follow-up | Running a skin check camp without losing the leads
+cryotherapy-cautery-consumables-tray-setup | Procedure trays and consumables for quick skin procedures
+skin-clinic-adverse-reaction-call-escalation | When a patient calls about their skin after a procedure
+med-spa-package-session-ledger | A session ledger for aesthetic packages
+package-expiry-freeze-and-transfer-policy | Writing expiry, pause and transfer rules for packages
+unused-session-refund-worked-example | Working out a refund on a half used package
+laser-room-daily-schedule-design | Building the daily schedule for a laser room
+laser-device-shared-across-branches | Moving a shared device between two clinic branches
+laser-room-entry-and-eyewear-checklist | Opening and closing checklist for the laser room
+aesthetic-device-service-and-consumable-log | Device service log: counters, handpieces and downtime
+device-breakdown-patient-rescheduling-plan | When the laser breaks down on a full day
+therapist-skill-matrix-booking | A skill matrix so bookings match trained staff
+treatment-room-and-therapist-double-booking | Booking the room, device and person together
+patch-test-and-waiting-window-booking | Booking test spots and waiting windows before sessions
+pre-session-phone-screening-questions | What to check by phone before an aesthetic session
+aesthetic-consultation-quote-template | A written treatment quote patients can understand
+consultation-to-package-handover | Handover from consultation to counsellor to desk
+marketing-use-of-before-after-photos | Separate consent for using photos in marketing
+photo-consent-withdrawal-process | What to do when a patient withdraws photo consent
+injectable-batch-traceability-register | Recording batch numbers for injectables and fillers
+opened-vial-and-consumable-inventory-control | Counting consumables that are used by the unit
+bridal-season-booking-plan | Planning for wedding season in an aesthetic clinic
+gift-voucher-and-prepaid-credit-tracking | Tracking gift vouchers and prepaid credit
+hair-transplant-enquiry-photo-triage-intake | Collecting scalp photos from hair transplant enquiries
+graft-estimate-communication-sheet | Recording graft estimates so nobody hears a promise
+graft-session-day-planning-timeline | Planning a long graft session day hour by hour
+graft-count-tally-sheet | The graft tally sheet and who fills it
+two-day-transplant-session-split | Booking two-day transplant sessions
+transplant-team-roster-and-breaks | Rostering technicians for long transplant cases
+pre-procedure-readiness-checklist-hair | The week-before file check for a transplant patient
+booking-deposit-and-reschedule-rules-transplant | Deposit and date-change rules for surgery days
+outstation-hair-transplant-patient-coordination | Coordinating patients who travel in for a transplant
+transplant-day-patient-comfort-and-attendant | Meals, breaks and attendants on transplant day
+post-transplant-follow-up-photo-schedule | A year of follow-up photos after a transplant
+hair-follow-up-view-angles-protocol | Fixed scalp views so follow-up photos compare
+first-wash-visit-booking | Booking the first wash visit after a transplant
+hair-clinic-therapy-sitting-schedule | Running repeat scalp therapy sittings
+transplant-ot-instrument-and-kit-checklist | Kit and instrument check before a transplant case
+punch-blade-consumable-reorder-planning | Reordering punches and blades from the case calendar
+hair-counsellor-call-script-long-decision | Following up people who take months to decide
+second-session-enquiry-records | Keeping records ready for a second transplant session
+visiting-surgeon-calendar-coordination | Booking around a visiting transplant surgeon
+transplant-results-complaint-file | Handling a complaint about transplant results
+eye-clinic-refraction-to-doctor-flow | From refraction room to doctor without lost patients
+dilation-waiting-area-tracking | Keeping track of dilated patients in the waiting area
+eye-clinic-pretest-station-order | Arranging pre-test stations in an eye clinic
+optometrist-handover-slip-fields | What an optometrist handover slip should carry
+optical-counter-order-job-card | An optical job card that prevents remakes
+spectacle-order-status-and-pickup | Tracking spectacle orders until pickup
+spectacle-remake-and-complaint-log | Reading your spectacle remake log
+contact-lens-reorder-and-trial-register | Running the contact lens trial and reorder register
+cataract-surgery-day-batch-arrivals | Staggering arrivals on cataract surgery day
+cataract-preop-file-checklist | The cataract file check before surgery day
+iol-selection-record-and-stock-check | Matching the planned lens to the box on the shelf
+cataract-discharge-and-first-review-booking | Discharge desk on cataract day
+second-eye-follow-through-list | Keeping the second eye from falling off the list
+cataract-insurance-preauth-timeline | Pre-authorisation timing for cataract patients
+eye-screening-camp-referral-tracking | From eye camp to clinic visit: tracking referrals
+school-vision-screening-day-plan | Planning a school vision screening day
+eye-diagnostic-machine-report-attachment | Getting scan printouts into the right patient record
+elderly-patient-attendant-communication-eye | Communicating with older eye patients and their families
+chronic-eye-review-recall-register | A recall register for long-term eye reviews
+paediatric-eye-visit-scheduling | Scheduling children's eye visits
+ent-audiometry-room-booking | Booking the audiometry room without bottlenecks
+audiometry-room-noise-and-readiness-checks | Daily readiness checks for the audiometry room
+audiologist-report-handoff-to-ent | Getting the hearing report to the ENT surgeon
+hearing-aid-trial-loan-register | A register for hearing aid trials and loaners
+hearing-aid-order-fitting-timeline | From hearing aid order to fitting appointment
+hearing-aid-follow-up-schedule | A follow-up schedule after hearing aid fitting
+hearing-aid-repair-ticket-tracking | Tracking hearing aids sent for repair
+hearing-aid-battery-and-accessory-counter | Batteries, domes and filters at the counter
+ent-endoscope-turnaround-log | Scope turnaround and availability in an ENT clinic
+ent-endoscopy-image-and-video-filing | Filing endoscopy images and video clips
+speech-and-hearing-referral-loop-ent | Closing the referral loop with speech and hearing therapists
+ent-walk-in-urgent-triage-desk-rules | Front desk rules for urgent ENT walk-ins
+paediatric-hearing-test-appointment-prep | Preparing families for a child's hearing test
+ent-allergy-season-capacity-plan | Adding ENT capacity in allergy season
+ent-day-surgery-list-coordination | Coordinating an ENT day surgery list
+vertigo-clinic-long-appointment-slots | Booking long dizziness assessments
+sleep-study-equipment-loan-scheduling | Scheduling home sleep study kits
+corporate-hearing-screening-day | Running hearing screening for a company's workforce
+ent-microsuction-procedure-room-flow | Flow for quick ENT procedures between consults
