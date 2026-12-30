@@ -287,3 +287,4 @@ a:hover,.link-arrow{color:#0b0b0f!important}
 .road-wide{display:none}
 @media(min-width:900px){.road-wide{display:block}.road-tall{display:none}.road-journey-shell .journey__road{-webkit-mask-image:none!important;mask-image:none!important}.journey__car{animation-name:journey-car-near}}
 @keyframes journey-car-near{0%,6%{transform:translateY(200px) scale(1.15);opacity:0}14%{opacity:1}78%{transform:translateY(-72px) scale(.42);opacity:1}88%,100%{transform:translateY(-92px) scale(.3);opacity:0}}
+@media(max-width:899px){.hero__sphere[data-astro-cid-kwug4hp6]{top:0!important}}

@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import speed
 from library import load_all  # noqa: E402
 
 HOST = "https://www.govistudio.com"
@@ -265,6 +266,7 @@ def main():
     for d_ in ("ai", "blog", "about", "terms", "privacy", "what-we-build", "products", "projekte", "."):
         for f in (ROOT / d_).glob("index.html" if d_ == "." else "**/index.html"):
             t = f.read_text(); n = re.sub(r"(/_assets/(?:site-bundle|site/\w+)\.css)(?:\?v=\w+)?", stamp, t)
+            n = speed.head(n, home=d_ == ".")
             if n != t: f.write_text(n)
     print(f"articles {na}, feeds {nf}, hubs {len(pages)}")
 
