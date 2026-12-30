@@ -24,50 +24,59 @@
 - [Terms of Use](https://www.govistudio.com/terms/)
 
 ## Library
-- [All guides](https://www.govistudio.com/blog/): 429 articles. Machine-readable list: https://www.govistudio.com/api/feed.json
-  - [Clinic management](https://www.govistudio.com/blog/topics/clinic-management): 47
-  - [Dental clinics](https://www.govistudio.com/blog/topics/dental-clinics): 41
+- [All guides](https://www.govistudio.com/blog/): 644 articles. Machine-readable list: https://www.govistudio.com/api/feed.json
+  - [Clinic management](https://www.govistudio.com/blog/topics/clinic-management): 64
+  - [Dental clinics](https://www.govistudio.com/blog/topics/dental-clinics): 69
   - [AI basics for business](https://www.govistudio.com/blog/topics/ai-basics-for-business): 17
-  - [AI decisions for owners](https://www.govistudio.com/blog/topics/ai-decisions-for-owners): 38
-  - [Construction, manufacturing and trades](https://www.govistudio.com/blog/topics/construction-manufacturing-and-trades): 48
-  - [Labs, imaging, traditional medicine and vets](https://www.govistudio.com/blog/topics/labs-imaging-traditional-medicine-and-vets): 36
-  - [Retail, food, logistics and services](https://www.govistudio.com/blog/topics/retail-food-logistics-and-services): 49
-  - [Sales, service, finance and people](https://www.govistudio.com/blog/topics/sales-service-finance-and-people): 21
-  - [Skin, hair, eye and ENT clinics](https://www.govistudio.com/blog/topics/skin-hair-eye-and-ent-clinics): 38
-  - [Specialist and family medicine](https://www.govistudio.com/blog/topics/specialist-and-family-medicine): 48
-  - [Therapy and rehabilitation](https://www.govistudio.com/blog/topics/therapy-and-rehabilitation): 46
-- [All AI system explainers](https://www.govistudio.com/ai/): 714 pages. Machine-readable list: https://www.govistudio.com/api/ai-feeds.json
+  - [AI decisions for owners](https://www.govistudio.com/blog/topics/ai-decisions-for-owners): 66
+  - [Construction, manufacturing and trades](https://www.govistudio.com/blog/topics/construction-manufacturing-and-trades): 75
+  - [Labs, imaging, traditional medicine and vets](https://www.govistudio.com/blog/topics/labs-imaging-traditional-medicine-and-vets): 66
+  - [Retail, food, logistics and services](https://www.govistudio.com/blog/topics/retail-food-logistics-and-services): 59
+  - [Sales, service, finance and people](https://www.govistudio.com/blog/topics/sales-service-finance-and-people): 40
+  - [Skin, hair, eye and ENT clinics](https://www.govistudio.com/blog/topics/skin-hair-eye-and-ent-clinics): 55
+  - [Specialist and family medicine](https://www.govistudio.com/blog/topics/specialist-and-family-medicine): 68
+  - [Therapy and rehabilitation](https://www.govistudio.com/blog/topics/therapy-and-rehabilitation): 65
+- [All AI system explainers](https://www.govistudio.com/ai/): 1000 pages. Machine-readable list: https://www.govistudio.com/api/ai-feeds.json
   - [Dental clinics](https://www.govistudio.com/ai/dental): 28
   - [Dermatology clinics](https://www.govistudio.com/ai/dermatology): 28
-  - [Cosmetic clinics](https://www.govistudio.com/ai/cosmetic): 17
-  - [physiotherapy](https://www.govistudio.com/ai/physiotherapy): 6
+  - [Cosmetic clinics](https://www.govistudio.com/ai/cosmetic): 28
+  - [Physiotherapy clinics](https://www.govistudio.com/ai/physiotherapy): 28
   - [Clinic front desk](https://www.govistudio.com/ai/clinic-front-desk): 22
   - [Clinic billing and insurance](https://www.govistudio.com/ai/clinic-billing): 22
-  - [Clinic records and privacy](https://www.govistudio.com/ai/clinic-records): 20
+  - [Clinic records and privacy](https://www.govistudio.com/ai/clinic-records): 22
+  - [Clinic management and stock](https://www.govistudio.com/ai/clinic-management): 22
   - [General practice and paediatrics](https://www.govistudio.com/ai/family-medicine): 22
-  - [Gynaecology and fertility](https://www.govistudio.com/ai/womens-health): 22
-  - [Cardiology, diabetes, urology and orthopaedics](https://www.govistudio.com/ai/specialist-care): 16
+  - [Gynaecology and fertility](https://www.govistudio.com/ai/womens-health): 21
+  - [Cardiology, diabetes, urology and orthopaedics](https://www.govistudio.com/ai/specialist-care): 22
+  - [Eye care and ENT](https://www.govistudio.com/ai/eye-ent): 22
   - [Therapy, nutrition and counselling](https://www.govistudio.com/ai/therapy): 22
   - [Labs and imaging centres](https://www.govistudio.com/ai/diagnostics): 22
-  - [Ayurveda and homeopathy](https://www.govistudio.com/ai/traditional-medicine): 18
+  - [Ayurveda and homeopathy](https://www.govistudio.com/ai/traditional-medicine): 22
+  - [Veterinary clinics](https://www.govistudio.com/ai/veterinary): 22
   - [Ready-mix concrete](https://www.govistudio.com/ai/concrete): 22
   - [Construction](https://www.govistudio.com/ai/construction): 22
-  - [Manufacturing](https://www.govistudio.com/ai/manufacturing): 8
+  - [Manufacturing](https://www.govistudio.com/ai/manufacturing): 22
+  - [Hardware and building materials](https://www.govistudio.com/ai/building-materials): 22
   - [Logistics and transport](https://www.govistudio.com/ai/logistics): 22
   - [Wholesale distribution](https://www.govistudio.com/ai/wholesale): 22
-  - [HVAC, plumbing and electrical](https://www.govistudio.com/ai/field-services): 5
+  - [HVAC, plumbing and electrical](https://www.govistudio.com/ai/field-services): 22
+  - [Automotive services](https://www.govistudio.com/ai/automotive): 22
   - [Retail and e-commerce](https://www.govistudio.com/ai/retail): 22
   - [Restaurants and cafes](https://www.govistudio.com/ai/restaurants): 22
-  - [Salons and beauty](https://www.govistudio.com/ai/salons): 14
+  - [Salons and beauty](https://www.govistudio.com/ai/salons): 22
+  - [Hotels and events](https://www.govistudio.com/ai/hospitality): 22
   - [Law firms](https://www.govistudio.com/ai/legal): 22
   - [Accounting firms](https://www.govistudio.com/ai/accounting): 22
   - [Real estate](https://www.govistudio.com/ai/real-estate): 22
+  - [Schools and coaching](https://www.govistudio.com/ai/education): 22
   - [Sales](https://www.govistudio.com/ai/sales): 22
   - [Marketing](https://www.govistudio.com/ai/marketing): 22
-  - [Customer service](https://www.govistudio.com/ai/customer-service): 14
-  - [Finance](https://www.govistudio.com/ai/finance): 22
+  - [Customer service](https://www.govistudio.com/ai/customer-service): 22
+  - [Phone and messaging](https://www.govistudio.com/ai/voice-and-messaging): 22
+  - [Finance](https://www.govistudio.com/ai/finance): 19
   - [HR and training](https://www.govistudio.com/ai/people): 22
   - [Procurement and admin](https://www.govistudio.com/ai/procurement): 22
+  - [Building AI systems](https://www.govistudio.com/ai/ai-engineering): 22
   - [How AI systems work](https://www.govistudio.com/ai/core): 15
   - [AI systems by job](https://www.govistudio.com/ai/use-cases): 25
   - [AI by industry](https://www.govistudio.com/ai/industries): 20

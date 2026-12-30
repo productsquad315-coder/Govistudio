@@ -757,7 +757,7 @@
    "title": "AI Receptionist & Missed-Call Recovery for Physiotherapy Clinics",
    "summary": "An AI receptionist for a physiotherapy clinic answers or immediately follows up on calls the front desk can't take, and books directly against real…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -766,7 +766,7 @@
    "title": "AI Systems for Physiotherapy Clinics",
    "summary": "AI systems for physiotherapy clinics are custom-built software that automates patient communication, scheduling, and front-desk workflows around the…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -775,7 +775,7 @@
    "title": "Lead & Enquiry Follow-Up Automation for Physiotherapy Clinics",
    "summary": "Lead follow-up automation for a physiotherapy clinic is a system that follows up on new-patient enquiries and, critically, on patients mid-treatment-plan…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -784,7 +784,7 @@
    "title": "No-Show Prevention & Reminders for Physiotherapy Clinics",
    "summary": "No-show prevention for a physiotherapy clinic is an automated system that confirms appointments, sends a reminder sequence, and fills cancellations from a…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -793,7 +793,7 @@
    "title": "Practice Software Integration for Physiotherapy Clinics",
    "summary": "Practice software integration is the layer that connects an AI system — receptionist, follow-up, recall — directly to the practice management platform a…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -802,7 +802,7 @@
    "title": "Recall & Reactivation Campaigns for Physiotherapy Clinics",
    "summary": "A recall and reactivation system for a physiotherapy clinic automatically identifies patients who completed a plan of care and are due for a maintenance…",
    "tags": [
-    "physiotherapy"
+    "Physiotherapy clinics"
    ]
   },
   {
@@ -1616,6 +1616,303 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/cosmetic/unused-package-session-expiry-explainer",
+   "url": "https://www.govistudio.com/ai/cosmetic/unused-package-session-expiry-explainer",
+   "title": "Unused package session and expiry assistant",
+   "summary": "Shows patient and desk exactly which paid sessions remain, when they lapse under the signed terms, and raises disputes to a person.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/therapist-device-credential-roster-matcher",
+   "url": "https://www.govistudio.com/ai/cosmetic/therapist-device-credential-roster-matcher",
+   "title": "Therapist and device roster matcher",
+   "summary": "Builds the day's roster so each procedure has a person signed off for that device, a free room and the required doctor cover.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/hair-transplant-graft-tally-board",
+   "url": "https://www.govistudio.com/ai/cosmetic/hair-transplant-graft-tally-board",
+   "title": "Hair transplant graft tally board",
+   "summary": "Keeps a live count of grafts extracted, sorted, stored and implanted through a surgery day, and flags when the numbers disagree.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/injectable-two-week-review-scheduler",
+   "url": "https://www.govistudio.com/ai/cosmetic/injectable-two-week-review-scheduler",
+   "title": "Injectable review window scheduler",
+   "summary": "Books the post-injection review inside the doctor's window at the time of treatment, with a matched photo and a top-up decision recorded.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/clinic-advert-claim-pre-check",
+   "url": "https://www.govistudio.com/ai/cosmetic/clinic-advert-claim-pre-check",
+   "title": "Advert claim pre-check for aesthetic clinic posts",
+   "summary": "Reads draft posts, reels captions and offers for promises, cures and unapproved claims before the medical lead signs them off.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/gift-voucher-referral-credit-reconciler",
+   "url": "https://www.govistudio.com/ai/cosmetic/gift-voucher-referral-credit-reconciler",
+   "title": "Gift voucher and referral credit reconciler",
+   "summary": "Tracks vouchers, referral credits and promotional balances from issue to redemption so none is used twice or forgotten.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/numbing-cream-prep-room-timer-board",
+   "url": "https://www.govistudio.com/ai/cosmetic/numbing-cream-prep-room-timer-board",
+   "title": "Numbing time and prep room board",
+   "summary": "Shows who has numbing cream on, since when, and which room and clinician they are waiting for, so nobody is forgotten in prep.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/reaction-complaint-case-file-assembler",
+   "url": "https://www.govistudio.com/ai/cosmetic/reaction-complaint-case-file-assembler",
+   "title": "Skin reaction complaint file assembler",
+   "summary": "When a patient reports a burn or reaction, pulls settings, products, consent, photos and messages into one timed file.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/last-session-device-settings-sheet",
+   "url": "https://www.govistudio.com/ai/cosmetic/last-session-device-settings-sheet",
+   "title": "Last session device settings sheet builder",
+   "summary": "Shows the operator what was used last time on each area, how the skin responded and what the doctor changed, before the session starts.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/retail-skincare-replenishment-suggester",
+   "url": "https://www.govistudio.com/ai/cosmetic/retail-skincare-replenishment-suggester",
+   "title": "Retail skincare replenishment suggester",
+   "summary": "Estimates when a patient's doctor-advised sunscreen or serum will finish and asks, once, whether they want more.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/cosmetic/laser-device-downtime-rebooking-planner",
+   "url": "https://www.govistudio.com/ai/cosmetic/laser-device-downtime-rebooking-planner",
+   "title": "Laser breakdown rebooking planner",
+   "summary": "When an aesthetic device goes down, sorts affected patients by event dates and treatment windows and drafts their new options.",
+   "tags": [
+    "Cosmetic clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/home-exercise-programme-adherence-log",
+   "url": "https://www.govistudio.com/ai/physiotherapy/home-exercise-programme-adherence-log",
+   "title": "Home exercise sender and adherence log",
+   "summary": "Sends each patient the exercises their physiotherapist chose, records what was done and what hurt, and shows it at the next session.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/pre-session-pain-function-score-collector",
+   "url": "https://www.govistudio.com/ai/physiotherapy/pre-session-pain-function-score-collector",
+   "title": "Pain and function score collector before sessions",
+   "summary": "Gets pain, function and one personal goal score on the patient's phone before each physio session, and charts them across the course.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/referral-slip-precaution-reader",
+   "url": "https://www.govistudio.com/ai/physiotherapy/referral-slip-precaution-reader",
+   "title": "Referral slip reader for physio precautions",
+   "summary": "Reads a doctor's referral or discharge note, pulls out diagnosis, precautions and dates, and makes the physiotherapist confirm them.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/post-surgical-protocol-milestone-tracker",
+   "url": "https://www.govistudio.com/ai/physiotherapy/post-surgical-protocol-milestone-tracker",
+   "title": "Post-surgical rehab milestone tracker",
+   "summary": "Holds each operated patient against their protocol by week and criteria, and shows what is due, achieved or behind.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/approved-session-count-watcher",
+   "url": "https://www.govistudio.com/ai/physiotherapy/approved-session-count-watcher",
+   "title": "Approved session count watcher for physiotherapy",
+   "summary": "Counts sessions used against the number a doctor, insurer or employer approved, and asks for review before the last one.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/home-visit-route-planner",
+   "url": "https://www.govistudio.com/ai/physiotherapy/home-visit-route-planner",
+   "title": "Home visit route planner for physiotherapists",
+   "summary": "Orders a therapist's home visits around patient time windows, travel, equipment to carry and the gap needed for notes.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/modality-machine-bay-scheduler",
+   "url": "https://www.govistudio.com/ai/physiotherapy/modality-machine-bay-scheduler",
+   "title": "Treatment bay and machine scheduler for physio",
+   "summary": "Books therapist time, plinth and machine separately, so ultrasound, traction and gym space stop being double-used at peak hours.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/referring-surgeon-progress-report-drafter",
+   "url": "https://www.govistudio.com/ai/physiotherapy/referring-surgeon-progress-report-drafter",
+   "title": "Progress report drafter for referring surgeons",
+   "summary": "Writes a short, measured progress note from session records, ready for the therapist to edit and send before the surgical review.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/mid-course-dropout-detector",
+   "url": "https://www.govistudio.com/ai/physiotherapy/mid-course-dropout-detector",
+   "title": "Mid-course drop-off detector for rehab plans",
+   "summary": "Notices patients who stop attending partway through a physio course, separates likely reasons and prompts the right person to call.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/therapist-handover-summary-builder",
+   "url": "https://www.govistudio.com/ai/physiotherapy/therapist-handover-summary-builder",
+   "title": "Therapist handover summary builder",
+   "summary": "When a patient sees a different physiotherapist, condenses the course into one page of precautions, what works and what to avoid.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/session-soap-note-drafter",
+   "url": "https://www.govistudio.com/ai/physiotherapy/session-soap-note-drafter",
+   "title": "Spoken SOAP note drafter for physio sessions",
+   "summary": "The therapist talks for a minute after a session; the system sorts it into subjective, objective, assessment and plan for checking.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/return-to-sport-criteria-compiler",
+   "url": "https://www.govistudio.com/ai/physiotherapy/return-to-sport-criteria-compiler",
+   "title": "Return to sport checklist compiler",
+   "summary": "Gathers strength, hop, range and confidence results against the clinic's criteria, so a return decision is made on a complete sheet.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/group-class-suitability-waitlist",
+   "url": "https://www.govistudio.com/ai/physiotherapy/group-class-suitability-waitlist",
+   "title": "Group exercise class place and suitability manager",
+   "summary": "Admits only therapist-cleared patients to back, balance or antenatal classes, fills dropped places and rechecks health changes.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/sports-team-injury-availability-sheet",
+   "url": "https://www.govistudio.com/ai/physiotherapy/sports-team-injury-availability-sheet",
+   "title": "Squad injury availability sheet for team physios",
+   "summary": "Builds the morning list of who is fit, modified or out for a team or academy, with only the detail each reader is allowed.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/equipment-loan-return-tracker",
+   "url": "https://www.govistudio.com/ai/physiotherapy/equipment-loan-return-tracker",
+   "title": "Crutch and TENS unit loan tracker",
+   "summary": "Records which patient has which walker, brace or home unit, with deposit, condition and return date, and chases politely.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/hospital-ward-physio-list-builder",
+   "url": "https://www.govistudio.com/ai/physiotherapy/hospital-ward-physio-list-builder",
+   "title": "Daily ward physio list builder",
+   "summary": "Assembles the inpatient physiotherapy list each morning from orders, discharges and overnight changes, ordered for the round.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/therapist-continuity-preference-matcher",
+   "url": "https://www.govistudio.com/ai/physiotherapy/therapist-continuity-preference-matcher",
+   "title": "Therapist continuity and preference matcher",
+   "summary": "Offers slots that keep a patient with the same physiotherapist across a course, and respects language, gender and skill needs.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/exercise-video-library-tagger",
+   "url": "https://www.govistudio.com/ai/physiotherapy/exercise-video-library-tagger",
+   "title": "Exercise video library tagger for physio clinics",
+   "summary": "Labels the clinic's exercise clips by joint, position, level and equipment, and finds duplicates and clips nobody should still use.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/discharge-maintenance-plan-drafter",
+   "url": "https://www.govistudio.com/ai/physiotherapy/discharge-maintenance-plan-drafter",
+   "title": "Discharge summary and maintenance plan drafter",
+   "summary": "Drafts a plain-language discharge page showing start and finish measures, the few exercises to keep and when to come back.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/range-of-motion-trend-chart-builder",
+   "url": "https://www.govistudio.com/ai/physiotherapy/range-of-motion-trend-chart-builder",
+   "title": "Range of motion and strength trend builder",
+   "summary": "Collects joint angles and strength grades session by session with the method used, and charts only like against like.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/attendance-certificate-drafter",
+   "url": "https://www.govistudio.com/ai/physiotherapy/attendance-certificate-drafter",
+   "title": "Physio attendance certificate drafter",
+   "summary": "Produces certificates for employers and schools that state only the sessions actually attended, ready for the therapist to sign.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/physiotherapy/workplace-ergonomic-report-drafter",
+   "url": "https://www.govistudio.com/ai/physiotherapy/workplace-ergonomic-report-drafter",
+   "title": "Workplace ergonomic visit report drafter",
+   "summary": "Turns a physiotherapist's site photos, measurements and notes from an office or factory visit into a structured report to check.",
+   "tags": [
+    "Physiotherapy clinics"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/family-medicine/vaccination-due-list-builder",
    "url": "https://www.govistudio.com/ai/family-medicine/vaccination-due-list-builder",
    "title": "Vaccination due-list builder for paediatric clinics",
@@ -1976,15 +2273,6 @@
    ]
   },
   {
-   "id": "https://www.govistudio.com/ai/womens-health/obstetric-scan-register-checker",
-   "url": "https://www.govistudio.com/ai/womens-health/obstetric-scan-register-checker",
-   "title": "Obstetric scan register completeness checker",
-   "summary": "An AI system that matches every obstetric ultrasound to its required form, referral and register entry before the day is closed.",
-   "tags": [
-    "Gynaecology and fertility"
-   ]
-  },
-  {
    "id": "https://www.govistudio.com/ai/womens-health/postnatal-follow-up-handover-builder",
    "url": "https://www.govistudio.com/ai/womens-health/postnatal-follow-up-handover-builder",
    "title": "Postnatal follow-up handover builder",
@@ -2153,6 +2441,258 @@
    "summary": "An AI system that follows every biopsy, stone and culture sent out from urology until a doctor has read the report.",
    "tags": [
     "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/orthopaedic-loaner-implant-set-coordinator",
+   "url": "https://www.govistudio.com/ai/specialist-care/orthopaedic-loaner-implant-set-coordinator",
+   "title": "Loaner implant set coordinator for orthopaedics",
+   "summary": "An AI system that requests vendor implant and instrument sets for each surgery and tracks arrival, sterilisation and return.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/plaster-cast-review-date-tracker",
+   "url": "https://www.govistudio.com/ai/specialist-care/plaster-cast-review-date-tracker",
+   "title": "Plaster cast review date tracker",
+   "summary": "An AI system that records every cast and slab applied and makes sure its check and removal dates are kept.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/fracture-clinic-xray-first-router",
+   "url": "https://www.govistudio.com/ai/specialist-care/fracture-clinic-xray-first-router",
+   "title": "Fracture clinic X-ray-first router",
+   "summary": "An AI system that sends follow-up fracture patients to imaging before the surgeon when the previous visit asked for it.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/post-surgery-physio-handover-drafter",
+   "url": "https://www.govistudio.com/ai/specialist-care/post-surgery-physio-handover-drafter",
+   "title": "Post-surgery physiotherapy handover drafter",
+   "summary": "An AI system that drafts the surgeon-to-physiotherapist note from the operation record and the surgeon's stated restrictions.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/return-to-work-note-drafter",
+   "url": "https://www.govistudio.com/ai/specialist-care/return-to-work-note-drafter",
+   "title": "Return-to-work note drafter for orthopaedics",
+   "summary": "An AI system that turns a surgeon's stated limits into a work note matched to the patient's actual job tasks.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/specialist-care/surgical-fitness-clearance-chaser",
+   "url": "https://www.govistudio.com/ai/specialist-care/surgical-fitness-clearance-chaser",
+   "title": "Surgical fitness clearance chaser",
+   "summary": "An AI system that tracks every test and specialist opinion a planned operation is waiting on, and who must act next.",
+   "tags": [
+    "Cardiology, diabetes, urology and orthopaedics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/cataract-list-lens-availability-matcher",
+   "url": "https://www.govistudio.com/ai/eye-ent/cataract-list-lens-availability-matcher",
+   "title": "Cataract list lens availability matcher",
+   "summary": "An AI system that checks that the intraocular lens the surgeon chose for each eye is physically in stock before surgery day.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/surgical-eye-side-document-checker",
+   "url": "https://www.govistudio.com/ai/eye-ent/surgical-eye-side-document-checker",
+   "title": "Operative eye side document checker",
+   "summary": "An AI system that compares the eye named on booking, consent, biometry, estimate and list, and stops any disagreement.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/cataract-claim-paper-assembler",
+   "url": "https://www.govistudio.com/ai/eye-ent/cataract-claim-paper-assembler",
+   "title": "Cataract claim paper assembler",
+   "summary": "An AI system that collects the scheme or insurer's required cataract documents and images and checks them before submission.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/post-cataract-drop-chart-builder",
+   "url": "https://www.govistudio.com/ai/eye-ent/post-cataract-drop-chart-builder",
+   "title": "Post-cataract eye drop chart builder",
+   "summary": "An AI system that turns a surgeon's tapering prescription into a day-by-day drop chart an older patient can follow.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/intravitreal-injection-series-scheduler",
+   "url": "https://www.govistudio.com/ai/eye-ent/intravitreal-injection-series-scheduler",
+   "title": "Eye injection series scheduler",
+   "summary": "An AI system that keeps each patient's next eye injection date per eye and arranges drug, theatre slot and reminders.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/dilation-waiting-room-timer",
+   "url": "https://www.govistudio.com/ai/eye-ent/dilation-waiting-room-timer",
+   "title": "Dilation waiting room timer",
+   "summary": "An AI system that tracks when each patient's dilating drops went in and tells the doctor who is ready to be seen.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/refraction-lane-queue-balancer",
+   "url": "https://www.govistudio.com/ai/eye-ent/refraction-lane-queue-balancer",
+   "title": "Refraction lane queue balancer",
+   "summary": "An AI system that distributes eye clinic patients across vision testing lanes and keeps the handover to the doctor moving.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/visual-field-repeat-slot-planner",
+   "url": "https://www.govistudio.com/ai/eye-ent/visual-field-repeat-slot-planner",
+   "title": "Visual field repeat slot planner",
+   "summary": "An AI system that books periodic visual field tests at good times and arranges repeats when the doctor marks one unreliable.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/eye-scanner-export-patient-matcher",
+   "url": "https://www.govistudio.com/ai/eye-ent/eye-scanner-export-patient-matcher",
+   "title": "Eye scanner export to patient matcher",
+   "summary": "An AI system that files OCT, biometry and fundus exports into the right patient record and holds any doubtful match.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/spectacle-order-lab-tracker",
+   "url": "https://www.govistudio.com/ai/eye-ent/spectacle-order-lab-tracker",
+   "title": "Spectacle order and lab tracker",
+   "summary": "An AI system that follows each pair of glasses from prescription to lens lab, fitting check and collection by the patient.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/contact-lens-trial-reorder-tracker",
+   "url": "https://www.govistudio.com/ai/eye-ent/contact-lens-trial-reorder-tracker",
+   "title": "Contact lens trial and reorder tracker",
+   "summary": "An AI system that records trial lens fittings, follow-ups and supply dates so wearers reorder safely and on time.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/eye-camp-referral-follow-up-lister",
+   "url": "https://www.govistudio.com/ai/eye-ent/eye-camp-referral-follow-up-lister",
+   "title": "Eye camp referral follow-up lister",
+   "summary": "An AI system that turns eye camp registers into a village-wise follow-up list of people advised to come to the hospital.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/corneal-graft-waiting-list-register",
+   "url": "https://www.govistudio.com/ai/eye-ent/corneal-graft-waiting-list-register",
+   "title": "Corneal graft waiting list register",
+   "summary": "An AI system that keeps graft candidates, their readiness and contact order current for the day donor tissue is offered.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/hearing-aid-trial-loan-tracker",
+   "url": "https://www.govistudio.com/ai/eye-ent/hearing-aid-trial-loan-tracker",
+   "title": "Hearing aid trial loan tracker",
+   "summary": "An AI system that manages loaner hearing aids, collects daily-life feedback and brings each trial to a clear decision.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/hearing-aid-service-warranty-reminder",
+   "url": "https://www.govistudio.com/ai/eye-ent/hearing-aid-service-warranty-reminder",
+   "title": "Hearing aid service and warranty reminder",
+   "summary": "An AI system that tracks each sold hearing aid's servicing, warranty end, consumables and repair jobs.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/audiometry-booth-session-scheduler",
+   "url": "https://www.govistudio.com/ai/eye-ent/audiometry-booth-session-scheduler",
+   "title": "Audiometry booth session scheduler",
+   "summary": "An AI system that shares one sound-treated booth between hearing tests, child testing and fittings without clashes.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/newborn-hearing-rescreen-tracker",
+   "url": "https://www.govistudio.com/ai/eye-ent/newborn-hearing-rescreen-tracker",
+   "title": "Newborn hearing rescreen tracker",
+   "summary": "An AI system that follows every baby who was not screened or did not pass until a rescreen or diagnostic visit is done.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/implant-mapping-session-planner",
+   "url": "https://www.govistudio.com/ai/eye-ent/implant-mapping-session-planner",
+   "title": "Cochlear implant mapping session planner",
+   "summary": "An AI system that schedules an implant user's mapping and therapy visits together and tracks processor spares and reports.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/ent-endoscopy-clip-filer",
+   "url": "https://www.govistudio.com/ai/eye-ent/ent-endoscopy-clip-filer",
+   "title": "ENT endoscopy clip filer",
+   "summary": "An AI system that labels nasal and laryngeal scope recordings with patient, side and date and attaches them to the visit.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/nasendoscope-reprocessing-log-matcher",
+   "url": "https://www.govistudio.com/ai/eye-ent/nasendoscope-reprocessing-log-matcher",
+   "title": "Nasendoscope reprocessing log matcher",
+   "summary": "An AI system that links each ENT scope use to a completed cleaning cycle and flags any use without one.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/allergy-shot-visit-series-planner",
+   "url": "https://www.govistudio.com/ai/eye-ent/allergy-shot-visit-series-planner",
+   "title": "Allergy shot visit series planner",
+   "summary": "An AI system that books an immunotherapy series, holds the observation period and tracks vial stock and expiry.",
+   "tags": [
+    "Eye care and ENT"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/eye-ent/school-holiday-tonsil-surgery-waitlist-planner",
+   "url": "https://www.govistudio.com/ai/eye-ent/school-holiday-tonsil-surgery-waitlist-planner",
+   "title": "School holiday ENT surgery waitlist planner",
+   "summary": "An AI system that fills holiday theatre dates for children's ENT surgery fairly and copes with last-minute colds.",
+   "tags": [
+    "Eye care and ENT"
    ]
   },
   {
@@ -2711,6 +3251,240 @@
    "summary": "Gather repeat requests with a short check-in so the homeopath can decide which to refill and which need a consultation.",
    "tags": [
     "Ayurveda and homeopathy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/traditional-medicine/medicine-courier-dispatch-tracker",
+   "url": "https://www.govistudio.com/ai/traditional-medicine/medicine-courier-dispatch-tracker",
+   "title": "Medicine courier dispatch tracker",
+   "summary": "Follow remedy and medicine parcels from packing to doorstep, with address checks, leak-safe packing and proof of delivery.",
+   "tags": [
+    "Ayurveda and homeopathy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/traditional-medicine/homeopathy-case-taking-transcript-organiser",
+   "url": "https://www.govistudio.com/ai/traditional-medicine/homeopathy-case-taking-transcript-organiser",
+   "title": "Case-taking transcript organiser for homeopaths",
+   "summary": "Arrange a long first consultation under the homeopath's own headings, keeping the patient's words and adding nothing.",
+   "tags": [
+    "Ayurveda and homeopathy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/traditional-medicine/paper-case-card-digitiser",
+   "url": "https://www.govistudio.com/ai/traditional-medicine/paper-case-card-digitiser",
+   "title": "Paper case card digitiser for long-running files",
+   "summary": "Scan years of handwritten case cards into searchable patient timelines, with every uncertain word left for a person to read.",
+   "tags": [
+    "Ayurveda and homeopathy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/traditional-medicine/between-visit-symptom-diary-collector",
+   "url": "https://www.govistudio.com/ai/traditional-medicine/between-visit-symptom-diary-collector",
+   "title": "Between-visit diary collector for homeopathy",
+   "summary": "Short dated check-ins from patients between consultations, shown to the homeopath in their own words without scoring.",
+   "tags": [
+    "Ayurveda and homeopathy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/deceased-pet-reminder-suppressor",
+   "url": "https://www.govistudio.com/ai/veterinary/deceased-pet-reminder-suppressor",
+   "title": "Deceased pet message suppressor",
+   "summary": "Stop vaccine reminders and birthday wishes the moment a pet dies, including messages already queued in other tools.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/multi-owner-pet-record-merger",
+   "url": "https://www.govistudio.com/ai/veterinary/multi-owner-pet-record-merger",
+   "title": "Owner and pet record tidier for vet clinics",
+   "summary": "Untangle duplicate pets, shared custody, rehomed animals and family phone numbers without mixing two animals' histories.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/pet-travel-vaccination-certificate-checker",
+   "url": "https://www.govistudio.com/ai/veterinary/pet-travel-vaccination-certificate-checker",
+   "title": "Travel certificate record checker for pets",
+   "summary": "Check a pet's records against the airline or destination list early, so missing items surface weeks before the flight.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/boarding-admission-document-gate",
+   "url": "https://www.govistudio.com/ai/veterinary/boarding-admission-document-gate",
+   "title": "Boarding admission document checker",
+   "summary": "Check vaccines, parasite treatment, consent and contacts before a boarder arrives, not while the owner waits with bags.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/procedure-estimate-and-consent-builder",
+   "url": "https://www.govistudio.com/ai/veterinary/procedure-estimate-and-consent-builder",
+   "title": "Vet procedure estimate and consent builder",
+   "summary": "Turn the vet's plan into an itemised range and a consent form an owner can actually follow, with choices recorded.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/inpatient-running-bill-estimate-watcher",
+   "url": "https://www.govistudio.com/ai/veterinary/inpatient-running-bill-estimate-watcher",
+   "title": "Inpatient bill versus estimate watcher",
+   "summary": "Know while an animal is still admitted that charges are approaching the approved limit, and call the owner in time.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/inpatient-owner-update-drafter",
+   "url": "https://www.govistudio.com/ai/veterinary/inpatient-owner-update-drafter",
+   "title": "Owner update drafter for admitted pets",
+   "summary": "Draft the morning and evening update from nurse observations, for a vet to check before the owner reads it.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/surgery-day-drop-off-confirmation",
+   "url": "https://www.govistudio.com/ai/veterinary/surgery-day-drop-off-confirmation",
+   "title": "Surgery day drop-off confirmation assistant",
+   "summary": "Confirm fasting, medicines, consent and arrival the night before a pet's surgery, and catch problems before theatre.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/discharge-sheet-assembler-for-pet-owners",
+   "url": "https://www.govistudio.com/ai/veterinary/discharge-sheet-assembler-for-pet-owners",
+   "title": "Discharge sheet assembler for pet owners",
+   "summary": "Combine the vet's orders into one sheet with a medicine clock, wound checks, activity limits and recheck date.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/kennel-card-and-handling-flag-printer",
+   "url": "https://www.govistudio.com/ai/veterinary/kennel-card-and-handling-flag-printer",
+   "title": "Kennel card and handling flag printer",
+   "summary": "Print ward cards with identity, feeding, warnings and escape risk so any shift can handle each animal correctly.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/after-hours-pet-emergency-call-handoff",
+   "url": "https://www.govistudio.com/ai/veterinary/after-hours-pet-emergency-call-handoff",
+   "title": "After-hours call handoff to the on-call vet",
+   "summary": "When the clinic is closed, collect the essentials fast and get a pet owner to a human vet or an open emergency centre.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/controlled-drug-register-reconciler",
+   "url": "https://www.govistudio.com/ai/veterinary/controlled-drug-register-reconciler",
+   "title": "Controlled drug register reconciler for vets",
+   "summary": "Match each vial drawn in a vet clinic against the register, patient record and physical count, and flag gaps same day.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/microchip-registration-follow-up",
+   "url": "https://www.govistudio.com/ai/veterinary/microchip-registration-follow-up",
+   "title": "Microchip registration follow-up assistant",
+   "summary": "A chip is only useful if a database links it to the owner. Track every implant until the registration is confirmed.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/pet-insurance-claim-pack-builder",
+   "url": "https://www.govistudio.com/ai/veterinary/pet-insurance-claim-pack-builder",
+   "title": "Pet insurance claim pack builder",
+   "summary": "Assemble the vet record, itemised bill, identity proof and history a pet insurer asks for, without chasing the clinic twice.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/weight-entry-error-catcher",
+   "url": "https://www.govistudio.com/ai/veterinary/weight-entry-error-catcher",
+   "title": "Weight entry error catcher for vet records",
+   "summary": "Catch a typed 42 that should be 4.2 before the figure is used on a chart, an estimate or a label.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/cattle-shed-voice-record-capture",
+   "url": "https://www.govistudio.com/ai/veterinary/cattle-shed-voice-record-capture",
+   "title": "Voice record capture for cattle shed visits",
+   "summary": "Field vets speak the tag number and findings in the shed; the record is structured later and confirmed by the vet.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/dairy-farm-visit-run-planner",
+   "url": "https://www.govistudio.com/ai/veterinary/dairy-farm-visit-run-planner",
+   "title": "Dairy farm visit run planner",
+   "summary": "Order a field vet's farm calls by urgency, milking hours, distance and biosecurity, and update farmers as the day shifts.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/milk-withdrawal-date-notice-sender",
+   "url": "https://www.govistudio.com/ai/veterinary/milk-withdrawal-date-notice-sender",
+   "title": "Milk withdrawal date notice sender",
+   "summary": "When a vet records a withholding period, tell the farmer and collection point exactly which animal and until when.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/livestock-insurance-claim-file-checker",
+   "url": "https://www.govistudio.com/ai/veterinary/livestock-insurance-claim-file-checker",
+   "title": "Livestock insurance claim file checker",
+   "summary": "Check tag, photos, policy and veterinary certificate agree before a cattle insurance claim goes to the insurer.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/stray-sterilisation-intake-release-log",
+   "url": "https://www.govistudio.com/ai/veterinary/stray-sterilisation-intake-release-log",
+   "title": "Stray sterilisation intake and release log",
+   "summary": "Track each community dog from pick-up spot through surgery and recovery back to the same place, with a clear record.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/sponsored-rescue-case-ledger",
+   "url": "https://www.govistudio.com/ai/veterinary/sponsored-rescue-case-ledger",
+   "title": "Sponsor ledger for rescued animal cases",
+   "summary": "Keep donations, clinic charges and balances straight per rescued animal, so sponsors see where their money went.",
+   "tags": [
+    "Veterinary clinics"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/veterinary/prescription-diet-repeat-order-prompter",
+   "url": "https://www.govistudio.com/ai/veterinary/prescription-diet-repeat-order-prompter",
+   "title": "Prescription pet food repeat order prompter",
+   "summary": "Predict when a pet's special diet will run out, check it is still the vet's current advice and offer the reorder.",
+   "tags": [
+    "Veterinary clinics"
    ]
   },
   {
@@ -3290,6 +4064,222 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/clinic-records/incoming-lab-report-patient-matcher",
+   "url": "https://www.govistudio.com/ai/clinic-records/incoming-lab-report-patient-matcher",
+   "title": "Incoming lab report matcher",
+   "summary": "A matcher that takes reports arriving by email, portal or chat, links each to the right patient and order and makes sure a doctor sees it.",
+   "tags": [
+    "Clinic records and privacy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-records/outside-records-first-visit-summary",
+   "url": "https://www.govistudio.com/ai/clinic-records/outside-records-first-visit-summary",
+   "title": "Outside records summary for a first visit",
+   "summary": "An AI that organises the old files a new patient brings into a dated, source-linked summary the doctor can check during the first visit.",
+   "tags": [
+    "Clinic records and privacy"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/consumable-reorder-point-suggester",
+   "url": "https://www.govistudio.com/ai/clinic-management/consumable-reorder-point-suggester",
+   "title": "Consumable reorder point suggester",
+   "summary": "A tool that works out when to reorder gloves, syringes and other supplies from actual use and supplier delivery time, for the buyer to approve.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/stock-expiry-date-watch",
+   "url": "https://www.govistudio.com/ai/clinic-management/stock-expiry-date-watch",
+   "title": "Stock expiry date watch",
+   "summary": "A watch that tracks batch expiry dates, warns while there is still time to use or return stock and stops expired items being issued.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/supplier-bill-purchase-order-matcher",
+   "url": "https://www.govistudio.com/ai/clinic-management/supplier-bill-purchase-order-matcher",
+   "title": "Supplier bill to purchase order matcher",
+   "summary": "A matcher that compares each supplier invoice with what was ordered and what actually arrived, and holds payment on the lines that differ.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/stock-count-variance-investigator",
+   "url": "https://www.govistudio.com/ai/clinic-management/stock-count-variance-investigator",
+   "title": "Stock count variance investigator",
+   "summary": "After a physical count, this tool traces why the shelf and the system differ, suggests likely causes and records the adjustment with a reason.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/supplier-price-change-alert",
+   "url": "https://www.govistudio.com/ai/clinic-management/supplier-price-change-alert",
+   "title": "Supplier price change alert",
+   "summary": "An alert that compares each new supplier rate with past purchases, converts pack sizes to a unit price and shows where costs have moved.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/staff-roster-draft-builder",
+   "url": "https://www.govistudio.com/ai/clinic-management/staff-roster-draft-builder",
+   "title": "Staff roster draft builder",
+   "summary": "A builder that drafts a fair staff roster around doctor sessions, leave and skills, and shows the gaps it could not fill.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/equipment-service-due-tracker",
+   "url": "https://www.govistudio.com/ai/clinic-management/equipment-service-due-tracker",
+   "title": "Equipment service due tracker",
+   "summary": "A register that reminds the clinic before servicing and calibration fall due, logs breakdowns and keeps the paperwork with each machine.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/owner-daily-digest",
+   "url": "https://www.govistudio.com/ai/clinic-management/owner-daily-digest",
+   "title": "Owner's daily clinic digest",
+   "summary": "A short end-of-day message to the owner with visits, collections, pending items and exceptions, built from the clinic's own records.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/hourly-appointment-demand-forecast",
+   "url": "https://www.govistudio.com/ai/clinic-management/hourly-appointment-demand-forecast",
+   "title": "Appointment demand forecast by hour",
+   "summary": "A forecast that estimates how busy each hour of the coming weeks will be, to help set doctor sessions and desk staffing.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/room-utilisation-gap-analyser",
+   "url": "https://www.govistudio.com/ai/clinic-management/room-utilisation-gap-analyser",
+   "title": "Room utilisation gap analyser",
+   "summary": "An analysis of when consulting and procedure rooms sit idle or jam, based on actual in and out times, to guide session planning.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/expense-receipt-categoriser",
+   "url": "https://www.govistudio.com/ai/clinic-management/expense-receipt-categoriser",
+   "title": "Expense receipt categoriser",
+   "summary": "A tool that reads photos of clinic bills, proposes an expense head and vendor, spots duplicates and sends a clean list to the accountant.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/procedure-consumable-usage-estimator",
+   "url": "https://www.govistudio.com/ai/clinic-management/procedure-consumable-usage-estimator",
+   "title": "Procedure consumable usage estimator",
+   "summary": "An estimator that learns what each procedure normally consumes, deducts stock on completion and highlights unusual use for review.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/clinic-fridge-temperature-monitor",
+   "url": "https://www.govistudio.com/ai/clinic-management/clinic-fridge-temperature-monitor",
+   "title": "Clinic fridge temperature monitor",
+   "summary": "A monitor that logs fridge temperatures, alerts a named person when readings drift and records what was done with the stock inside.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/licence-renewal-date-tracker",
+   "url": "https://www.govistudio.com/ai/clinic-management/licence-renewal-date-tracker",
+   "title": "Licence and contract renewal tracker",
+   "summary": "A tracker that reads certificates and contracts, records expiry and notice dates and reminds the owner early enough to act.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/outsourced-lab-job-tracker",
+   "url": "https://www.govistudio.com/ai/clinic-management/outsourced-lab-job-tracker",
+   "title": "Outsourced lab job tracker",
+   "summary": "A tracker for work and samples sent to outside labs, showing where each job is, when it is due and which patient visit depends on it.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/public-review-reply-drafter",
+   "url": "https://www.govistudio.com/ai/clinic-management/public-review-reply-drafter",
+   "title": "Public review reply drafter",
+   "summary": "A drafter for replies to online reviews that never confirms someone is a patient, never argues clinical facts and waits for approval.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/referral-source-tally-assistant",
+   "url": "https://www.govistudio.com/ai/clinic-management/referral-source-tally-assistant",
+   "title": "Referral source tally assistant",
+   "summary": "An assistant that records how each new patient heard of the clinic, cleans messy entries and shows which sources bring patients who stay.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/steriliser-cycle-log-checker",
+   "url": "https://www.govistudio.com/ai/clinic-management/steriliser-cycle-log-checker",
+   "title": "Steriliser cycle log checker",
+   "summary": "A check that reads steriliser cycle records, spots missing or failed entries and shows which instrument packs need attention.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/biomedical-waste-log-gap-checker",
+   "url": "https://www.govistudio.com/ai/clinic-management/biomedical-waste-log-gap-checker",
+   "title": "Biomedical waste log gap checker",
+   "summary": "A check on the clinic's waste records that finds missed days, unsigned handovers and weights that do not match the collector's receipts.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/attendance-payroll-exception-lister",
+   "url": "https://www.govistudio.com/ai/clinic-management/attendance-payroll-exception-lister",
+   "title": "Attendance exceptions before payroll",
+   "summary": "A lister that compares attendance, roster and approved leave before salaries are run, so missing punches are fixed with the staff member.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/plain-language-report-question-answerer",
+   "url": "https://www.govistudio.com/ai/clinic-management/plain-language-report-question-answerer",
+   "title": "Plain language questions on clinic reports",
+   "summary": "An assistant that answers typed questions about collections, visits or stock by querying clinic data and showing exactly what it counted.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/clinic-management/branch-stock-transfer-suggester",
+   "url": "https://www.govistudio.com/ai/clinic-management/branch-stock-transfer-suggester",
+   "title": "Branch stock transfer suggester",
+   "summary": "A suggester that spots one branch short and another overstocked, proposes a transfer and tracks it until both sides have recorded it.",
+   "tags": [
+    "Clinic management and stock"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/concrete/site-message-order-booking",
    "url": "https://www.govistudio.com/ai/concrete/site-message-order-booking",
    "title": "Booking concrete orders from site calls and chats",
@@ -3758,6 +4748,330 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/manufacturing/job-shop-rfq-estimator",
+   "url": "https://www.govistudio.com/ai/manufacturing/job-shop-rfq-estimator",
+   "title": "Job shop RFQ estimate drafter",
+   "summary": "Reads a customer's drawing and enquiry, proposes a process route and builds a costed estimate from your own rates and past jobs.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/run-hour-maintenance-scheduler",
+   "url": "https://www.govistudio.com/ai/manufacturing/run-hour-maintenance-scheduler",
+   "title": "Run-hour maintenance scheduler",
+   "summary": "Raises preventive maintenance work orders from actual machine hours and cycles, and fits them into gaps in the production plan.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/jobwork-material-return-tracker",
+   "url": "https://www.govistudio.com/ai/manufacturing/jobwork-material-return-tracker",
+   "title": "Jobwork material return tracker",
+   "summary": "Follows material sent to outside processors for plating, machining or heat treatment until every kilogram is back, scrapped or explained.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/scrap-rework-ledger",
+   "url": "https://www.govistudio.com/ai/manufacturing/scrap-rework-ledger",
+   "title": "Scrap and rework ledger",
+   "summary": "Records every rejected and reworked piece with cause and operation, and puts a value on it so effort goes where the loss is.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/camera-defect-sorting-station",
+   "url": "https://www.govistudio.com/ai/manufacturing/camera-defect-sorting-station",
+   "title": "Camera defect sorting at the line",
+   "summary": "A camera and model that check parts for visible defects at line speed, divert doubtful ones and learn from the inspector's verdicts.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/cutting-tool-life-tracker",
+   "url": "https://www.govistudio.com/ai/manufacturing/cutting-tool-life-tracker",
+   "title": "Cutting tool life tracker",
+   "summary": "Counts the parts each insert or cutter has produced, warns before it is due for change and records why tools are changed early.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/engineering-change-impact-finder",
+   "url": "https://www.govistudio.com/ai/manufacturing/engineering-change-impact-finder",
+   "title": "Engineering change impact finder",
+   "summary": "When a drawing or BOM changes, lists the stock, open orders, purchases, tools and documents that the change touches.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/carton-packing-verification",
+   "url": "https://www.govistudio.com/ai/manufacturing/carton-packing-verification",
+   "title": "Carton packing verification before dispatch",
+   "summary": "Verifies by scan, weight or photo that each carton holds the right items and count before it is sealed and loaded.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/eight-d-complaint-assembler",
+   "url": "https://www.govistudio.com/ai/manufacturing/eight-d-complaint-assembler",
+   "title": "8D complaint file assembler",
+   "summary": "Gathers the records behind a customer complaint into an 8D structure and keeps each step open until it has real evidence.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/open-purchase-order-expediter",
+   "url": "https://www.govistudio.com/ai/manufacturing/open-purchase-order-expediter",
+   "title": "Open purchase order expediter",
+   "summary": "Chases suppliers for confirmations before material is late, and warns planning which production orders each delay will hit.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/skill-matrix-operator-allocation",
+   "url": "https://www.govistudio.com/ai/manufacturing/skill-matrix-operator-allocation",
+   "title": "Operator allocation from the skill matrix",
+   "summary": "Matches the shift's jobs to operators who are present and qualified, and shows where the plant depends on a single person.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/work-instruction-drafter",
+   "url": "https://www.govistudio.com/ai/manufacturing/work-instruction-drafter",
+   "title": "Work instruction drafter from floor recordings",
+   "summary": "Watches a skilled operator's recorded demonstration and narration, and drafts a step-by-step instruction with photos to be verified.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/first-article-inspection-report",
+   "url": "https://www.govistudio.com/ai/manufacturing/first-article-inspection-report",
+   "title": "First article inspection report builder",
+   "summary": "Numbers every characteristic on a drawing, sets up the inspection sheet and compiles measured results and certificates into one report.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/manufacturing/order-promise-date-check",
+   "url": "https://www.govistudio.com/ai/manufacturing/order-promise-date-check",
+   "title": "Promise date check for new sales orders",
+   "summary": "Tests a requested delivery date against material, capacity and queued work before sales confirms it to the customer.",
+   "tags": [
+    "Manufacturing"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/handwritten-order-list-reader",
+   "url": "https://www.govistudio.com/ai/building-materials/handwritten-order-list-reader",
+   "title": "Reading contractors' handwritten order lists",
+   "summary": "Turns a photo of a scrawled material list into matched items and quantities, asking about anything that could mean two products.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/sales-unit-conversion-check",
+   "url": "https://www.govistudio.com/ai/building-materials/sales-unit-conversion-check",
+   "title": "Sales unit conversion checker",
+   "summary": "Catches billing errors between boxes, square feet, kilograms, lengths and pieces before the invoice reaches the customer.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/tile-shade-batch-matcher",
+   "url": "https://www.govistudio.com/ai/building-materials/tile-shade-batch-matcher",
+   "title": "Tile shade and batch matcher for reorders",
+   "summary": "Records shade and batch on every tile sale and finds matching stock when the customer comes back a month later for more.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/paint-tint-recall-record",
+   "url": "https://www.govistudio.com/ai/building-materials/paint-tint-recall-record",
+   "title": "Paint tint recall for repeat orders",
+   "summary": "Stores the exact shade, base, size and machine formula for every tinted paint sale so a top-up can be made again.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/out-of-stock-substitute-finder",
+   "url": "https://www.govistudio.com/ai/building-materials/out-of-stock-substitute-finder",
+   "title": "Out-of-stock substitute finder at the counter",
+   "summary": "Suggests in-stock alternatives that will actually fit when the asked-for fitting or brand is unavailable, with differences stated.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/contractor-dues-reminder",
+   "url": "https://www.govistudio.com/ai/building-materials/contractor-dues-reminder",
+   "title": "Contractor dues reminder system",
+   "summary": "Ages each contractor's credit bills, sends the right reminder at the right time and tells the counter before more credit goes out.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/supplier-price-list-updater",
+   "url": "https://www.govistudio.com/ai/building-materials/supplier-price-list-updater",
+   "title": "Supplier price list update checker",
+   "summary": "Reads a new supplier price list, shows what changed item by item and updates selling rates only after approval.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/dealer-scheme-slab-tracker",
+   "url": "https://www.govistudio.com/ai/building-materials/dealer-scheme-slab-tracker",
+   "title": "Dealer scheme and slab tracker",
+   "summary": "Tracks purchases against each manufacturer's scheme, shows how far the next slab is and checks the credit note that follows.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/inward-breakage-claim-recorder",
+   "url": "https://www.govistudio.com/ai/building-materials/inward-breakage-claim-recorder",
+   "title": "Inward breakage claim recorder",
+   "summary": "Captures damaged goods while the truck is still at the door and builds the claim to the supplier or transporter.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/delivery-vehicle-load-planner",
+   "url": "https://www.govistudio.com/ai/building-materials/delivery-vehicle-load-planner",
+   "title": "Delivery vehicle load planner",
+   "summary": "Groups the day's deliveries onto tempos and lorries by weight, size, route and time, and orders the loading to match the drops.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/goods-return-acceptance-check",
+   "url": "https://www.govistudio.com/ai/building-materials/goods-return-acceptance-check",
+   "title": "Goods return acceptance check",
+   "summary": "Checks every returned item against the original bill, condition and return rules before credit is given at the counter.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/dead-stock-ageing-finder",
+   "url": "https://www.govistudio.com/ai/building-materials/dead-stock-ageing-finder",
+   "title": "Dead stock finder with ageing",
+   "summary": "Finds items that have stopped moving, explains why where it can and proposes return, transfer, bundle or clearance.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/mixed-truckload-order-builder",
+   "url": "https://www.govistudio.com/ai/building-materials/mixed-truckload-order-builder",
+   "title": "Mixed truckload order builder",
+   "summary": "Assembles a purchase order that fills a supplier's truck or meets their minimum using items the shop will actually sell soon.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/room-area-material-estimate",
+   "url": "https://www.govistudio.com/ai/building-materials/room-area-material-estimate",
+   "title": "Material estimate from room measurements",
+   "summary": "Turns a customer's room sizes or a rough plan into quantities of tiles, adhesive, grout or paint, with every assumption shown.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/door-hardware-schedule-kits",
+   "url": "https://www.govistudio.com/ai/building-materials/door-hardware-schedule-kits",
+   "title": "Door hardware schedule to packed kits",
+   "summary": "Converts a project's door schedule into hinge, lock and handle kits per door, packed and labelled so fitters find the right set.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/offcut-remnant-register",
+   "url": "https://www.govistudio.com/ai/building-materials/offcut-remnant-register",
+   "title": "Offcut and remnant register",
+   "summary": "Labels usable leftovers of rod, pipe, sheet and cable and offers them against new orders before a fresh length is cut.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/counter-day-end-reconciliation",
+   "url": "https://www.govistudio.com/ai/building-materials/counter-day-end-reconciliation",
+   "title": "Counter day-end reconciliation",
+   "summary": "Matches the day's bills with cash, UPI, card and credit entries and narrows a shortfall to specific transactions before the shutter closes.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/product-warranty-claim-router",
+   "url": "https://www.govistudio.com/ai/building-materials/product-warranty-claim-router",
+   "title": "Warranty claim router for sold products",
+   "summary": "Takes a customer's complaint about a pump, geyser, fan or fitting, finds proof of sale and routes it to the right service channel.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/item-master-duplicate-cleaner",
+   "url": "https://www.govistudio.com/ai/building-materials/item-master-duplicate-cleaner",
+   "title": "Item master duplicate cleaner",
+   "summary": "Finds the same product entered under several names and proposes safe merges, so stock and sales figures can be trusted again.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/godown-picking-slip-sequencer",
+   "url": "https://www.govistudio.com/ai/building-materials/godown-picking-slip-sequencer",
+   "title": "Godown picking slip sequencer",
+   "summary": "Reorders each picking slip by bin location and handling, so loaders walk less and heavy and fragile goods are loaded correctly.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/cement-bag-age-rotation",
+   "url": "https://www.govistudio.com/ai/building-materials/cement-bag-age-rotation",
+   "title": "Cement bag age rotation in the godown",
+   "summary": "Tracks manufacture week and stack position for cement and similar bagged goods, so the oldest stock leaves first.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/building-materials/returnable-pallet-ledger",
+   "url": "https://www.govistudio.com/ai/building-materials/returnable-pallet-ledger",
+   "title": "Returnable pallet and drum ledger",
+   "summary": "Tracks pallets, drums and other returnable packaging sent to sites or owed to suppliers, with deposits and ageing.",
+   "tags": [
+    "Hardware and building materials"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/logistics/proof-of-delivery-exception-reader",
    "url": "https://www.govistudio.com/ai/logistics/proof-of-delivery-exception-reader",
    "title": "Proof-of-delivery exception reader for transport firms",
@@ -4199,6 +5513,357 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/field-services/repair-or-replace-option-drafter",
+   "url": "https://www.govistudio.com/ai/field-services/repair-or-replace-option-drafter",
+   "title": "Repair or replace option sheet drafter",
+   "summary": "AI that turns a technician's diagnosis into clear written options for a homeowner, priced from the firm's own price book.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/replacement-part-identification-from-serial",
+   "url": "https://www.govistudio.com/ai/field-services/replacement-part-identification-from-serial",
+   "title": "Replacement part identifier from model and serial",
+   "summary": "An AI assistant that searches parts manuals and supplier lists to find the right part for the exact unit in front of the technician.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/maintenance-agreement-visit-scheduler",
+   "url": "https://www.govistudio.com/ai/field-services/maintenance-agreement-visit-scheduler",
+   "title": "Maintenance agreement visit scheduler for HVAC",
+   "summary": "AI that plans seasonal service visits across agreement customers, balancing due dates, travel and expected repair demand.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/permit-and-inspection-status-tracker",
+   "url": "https://www.govistudio.com/ai/field-services/permit-and-inspection-status-tracker",
+   "title": "Permit and inspection status tracker for trades",
+   "summary": "An AI system that follows each job's permit from application to final sign-off and stops closeout while an inspection is open.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/repeat-visit-callback-pattern-finder",
+   "url": "https://www.govistudio.com/ai/field-services/repeat-visit-callback-pattern-finder",
+   "title": "Callback pattern finder for service businesses",
+   "summary": "AI that links repeat visits to earlier jobs, reads the notes and shows which faults, parts or steps keep bringing crews back.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/supplier-bill-to-job-cost-allocator",
+   "url": "https://www.govistudio.com/ai/field-services/supplier-bill-to-job-cost-allocator",
+   "title": "Supplier bill to job cost allocator for trades",
+   "summary": "An AI system that reads supply house invoices and assigns each line to the right job, van stock or overhead account.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/backflow-test-report-filing",
+   "url": "https://www.govistudio.com/ai/field-services/backflow-test-report-filing",
+   "title": "Backflow test report filing for plumbing firms",
+   "summary": "AI that checks backflow preventer test readings for completeness, files reports and tracks when each assembly is next due.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/drain-camera-inspection-report-writer",
+   "url": "https://www.govistudio.com/ai/field-services/drain-camera-inspection-report-writer",
+   "title": "Drain camera inspection report writer",
+   "summary": "An AI system that turns a plumber's recorded sewer camera run and narration into a readable report with marked stills.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/electrical-panel-upgrade-photo-intake",
+   "url": "https://www.govistudio.com/ai/field-services/electrical-panel-upgrade-photo-intake",
+   "title": "Panel upgrade photo intake for electricians",
+   "summary": "AI that collects the right photos and answers from a customer before an electrician quotes a panel or EV charger job.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/technician-skill-and-licence-dispatch-matcher",
+   "url": "https://www.govistudio.com/ai/field-services/technician-skill-and-licence-dispatch-matcher",
+   "title": "Technician skill and licence matcher for dispatch",
+   "summary": "An AI-assisted dispatch tool that ranks technicians for a job by licence, training, parts on board, location and history.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/truck-stock-replenishment-from-parts-used",
+   "url": "https://www.govistudio.com/ai/field-services/truck-stock-replenishment-from-parts-used",
+   "title": "Van stock replenishment from parts used on jobs",
+   "summary": "AI that deducts parts from each van as jobs close and builds the next morning's restock list by vehicle and supplier.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/electrical-test-sheet-completeness-checker",
+   "url": "https://www.govistudio.com/ai/field-services/electrical-test-sheet-completeness-checker",
+   "title": "Electrical test sheet completeness checker",
+   "summary": "An AI checker that reviews installation test results for blanks, impossible values and mismatches before a certificate is issued.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/manufacturer-equipment-registration-filer",
+   "url": "https://www.govistudio.com/ai/field-services/manufacturer-equipment-registration-filer",
+   "title": "Equipment registration filer for installers",
+   "summary": "AI that registers newly installed boilers, heaters and air conditioners with manufacturers and gives customers proof.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/monitored-equipment-alarm-triage",
+   "url": "https://www.govistudio.com/ai/field-services/monitored-equipment-alarm-triage",
+   "title": "Remote equipment alarm triage for service contracts",
+   "summary": "An AI system that filters alerts from connected boilers, pumps, generators and coolers into dispatches, calls or watch items.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/property-manager-spend-limit-watcher",
+   "url": "https://www.govistudio.com/ai/field-services/property-manager-spend-limit-watcher",
+   "title": "Not-to-exceed limit watcher for property work",
+   "summary": "AI that reads property managers' work orders, tracks spend against each limit and prompts for approval before it is passed.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/electrical-drawing-symbol-takeoff",
+   "url": "https://www.govistudio.com/ai/field-services/electrical-drawing-symbol-takeoff",
+   "title": "Electrical drawing symbol takeoff for estimators",
+   "summary": "An AI system that counts outlets, fittings and devices on floor plans and hands the estimator a checkable marked-up count.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/field-services/technician-timesheet-and-job-reconciler",
+   "url": "https://www.govistudio.com/ai/field-services/technician-timesheet-and-job-reconciler",
+   "title": "Technician timesheet reconciler for field crews",
+   "summary": "AI that compares clocked hours with job records and vehicle movements, fills nothing in silently and asks about the gaps.",
+   "tags": [
+    "HVAC, plumbing and electrical"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/vehicle-identity-and-history-intake",
+   "url": "https://www.govistudio.com/ai/automotive/vehicle-identity-and-history-intake",
+   "title": "Vehicle identity and history intake for garages",
+   "summary": "AI that reads a plate or VIN photo at reception, finds the right vehicle record and briefs the service advisor.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/spoken-inspection-to-vehicle-health-report",
+   "url": "https://www.govistudio.com/ai/automotive/spoken-inspection-to-vehicle-health-report",
+   "title": "Spoken inspection to vehicle health report",
+   "summary": "An AI system that turns a technician's spoken findings and photos into a graded inspection report the customer understands.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/declined-work-follow-up",
+   "url": "https://www.govistudio.com/ai/automotive/declined-work-follow-up",
+   "title": "Declined work follow-up for repair shops",
+   "summary": "AI that tracks repairs customers said no to and writes a relevant reminder at a sensible time, with safety items handled first.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/repair-estimate-labour-line-drafter",
+   "url": "https://www.govistudio.com/ai/automotive/repair-estimate-labour-line-drafter",
+   "title": "Repair estimate labour line drafter for garages",
+   "summary": "An AI system that builds draft estimate lines from the diagnosis, licensed labour times and parts data for advisor review.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/parts-supplier-quote-comparison",
+   "url": "https://www.govistudio.com/ai/automotive/parts-supplier-quote-comparison",
+   "title": "Parts supplier quote comparison for workshops",
+   "summary": "AI that reads supplier replies and portal results and compares parts on fit, grade, delivery time, price and return terms.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/collision-repair-supplement-builder",
+   "url": "https://www.govistudio.com/ai/automotive/collision-repair-supplement-builder",
+   "title": "Collision repair supplement builder for body shops",
+   "summary": "An AI system that documents hidden damage found at strip-down and assembles the supplement request for the insurer.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/damage-photo-estimate-intake-sorter",
+   "url": "https://www.govistudio.com/ai/automotive/damage-photo-estimate-intake-sorter",
+   "title": "Damage photo intake sorter for body shops",
+   "summary": "AI that asks customers for the right damage photos, rejects unusable ones and queues enquiries by likely repair type.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/warranty-replaced-part-retention-tracker",
+   "url": "https://www.govistudio.com/ai/automotive/warranty-replaced-part-retention-tracker",
+   "title": "Warranty replaced part retention tracker",
+   "summary": "An AI system that tags every part removed under warranty, tracks its storage and shipping and stops early disposal.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/service-contract-authorisation-packet",
+   "url": "https://www.govistudio.com/ai/automotive/service-contract-authorisation-packet",
+   "title": "Service contract repair authorisation packet",
+   "summary": "AI that prepares the facts an extended warranty company will ask for before a garage calls to get a repair approved.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/seasonal-tyre-storage-tracker",
+   "url": "https://www.govistudio.com/ai/automotive/seasonal-tyre-storage-tracker",
+   "title": "Seasonal tyre storage tracker for tyre shops",
+   "summary": "An AI system that records stored tyre sets, their condition and rack position, and books customers before the season turns.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/core-return-credit-tracker",
+   "url": "https://www.govistudio.com/ai/automotive/core-return-credit-tracker",
+   "title": "Core return and deposit credit tracker",
+   "summary": "AI that follows every exchange part with a core deposit from delivery to supplier credit, so refunds are not left behind.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/open-recall-check-at-booking",
+   "url": "https://www.govistudio.com/ai/automotive/open-recall-check-at-booking",
+   "title": "Open recall check when customers book a service",
+   "summary": "An AI system that checks each booked vehicle for manufacturer recalls, tells the customer and plans who will do the work.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/workshop-bay-and-technician-scheduler",
+   "url": "https://www.govistudio.com/ai/automotive/workshop-bay-and-technician-scheduler",
+   "title": "Workshop bay and technician planner for garages",
+   "summary": "AI that fits booked jobs into ramps and technicians using skill, equipment, parts arrival and realistic job durations.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/parts-delay-promise-time-watcher",
+   "url": "https://www.govistudio.com/ai/automotive/parts-delay-promise-time-watcher",
+   "title": "Promise time watcher for delayed parts",
+   "summary": "An AI system that tracks ordered parts against each car's collection time and prompts an update before the customer rings.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/car-wash-membership-billing-queries",
+   "url": "https://www.govistudio.com/ai/automotive/car-wash-membership-billing-queries",
+   "title": "Car wash membership billing query handler",
+   "summary": "AI that answers wash club members about charges, plate changes, pauses and cancellations from account records and policy.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/roadside-breakdown-tow-dispatch-intake",
+   "url": "https://www.govistudio.com/ai/automotive/roadside-breakdown-tow-dispatch-intake",
+   "title": "Breakdown and tow call intake for recovery firms",
+   "summary": "An AI assistant that captures location, hazards and vehicle details from a stranded caller and matches the right truck.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/courtesy-car-loan-booking",
+   "url": "https://www.govistudio.com/ai/automotive/courtesy-car-loan-booking",
+   "title": "Courtesy car booking and handover for garages",
+   "summary": "AI that reserves loan cars against job dates, collects licence details beforehand and records condition at both ends.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/invoice-explanation-before-collection",
+   "url": "https://www.govistudio.com/ai/automotive/invoice-explanation-before-collection",
+   "title": "Pre-collection invoice explainer for garages",
+   "summary": "An AI system that writes a plain summary of what was done and why the total differs from the estimate, before pickup.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/sublet-work-status-tracker",
+   "url": "https://www.govistudio.com/ai/automotive/sublet-work-status-tracker",
+   "title": "Sublet repair work tracker for workshops",
+   "summary": "AI that follows cars and parts sent to glass fitters, machinists and specialists, chasing returns and matching their bills.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/intermittent-fault-symptom-interview",
+   "url": "https://www.govistudio.com/ai/automotive/intermittent-fault-symptom-interview",
+   "title": "Intermittent fault symptom interview for garages",
+   "summary": "An AI assistant that questions the driver before the visit so the technician knows when and how a fault appears.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/body-shop-paint-materials-reconciler",
+   "url": "https://www.govistudio.com/ai/automotive/body-shop-paint-materials-reconciler",
+   "title": "Paint and materials reconciler for body shops",
+   "summary": "AI that ties mixing scale records and consumables to each repair job and shows where paint use and billing differ.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/automotive/after-hours-key-drop-intake",
+   "url": "https://www.govistudio.com/ai/automotive/after-hours-key-drop-intake",
+   "title": "After-hours key drop intake for service shops",
+   "summary": "An AI system that matches night drop-off envelopes to bookings, captures instructions and queues them before opening.",
+   "tags": [
+    "Automotive services"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/retail/phantom-stock-finder-from-sales-silence",
    "url": "https://www.govistudio.com/ai/retail/phantom-stock-finder-from-sales-silence",
    "title": "Phantom stock finder that reads sales silence",
@@ -4301,7 +5966,7 @@
    "id": "https://www.govistudio.com/ai/retail/short-date-pull-list-builder",
    "url": "https://www.govistudio.com/ai/retail/short-date-pull-list-builder",
    "title": "Short-date pull list builder for shop floors",
-   "summary": "Records expiry dates at goods-in and tells staff which facings to check, reduce or remove each morning.",
+   "summary": "Records expiry dates at goods-in and tells staff which facings to check, reduce, return or remove each morning.",
    "tags": [
     "Retail and e-commerce"
    ]
@@ -4319,7 +5984,7 @@
    "id": "https://www.govistudio.com/ai/retail/marketplace-payout-deduction-reconciler",
    "url": "https://www.govistudio.com/ai/retail/marketplace-payout-deduction-reconciler",
    "title": "Marketplace payout and deduction reconciler",
-   "summary": "Matches online marketplace settlement files to orders and returns, then lists deductions that do not add up.",
+   "summary": "Matches online marketplace settlement files to orders and returns, then lists fees and deductions that do not add up.",
    "tags": [
     "Retail and e-commerce"
    ]
@@ -4418,7 +6083,7 @@
    "id": "https://www.govistudio.com/ai/restaurants/sold-out-item-sync-across-channels",
    "url": "https://www.govistudio.com/ai/restaurants/sold-out-item-sync-across-channels",
    "title": "Sold-out item sync across till and delivery apps",
-   "summary": "When the kitchen strikes a dish, marks it and every dish that depends on it unavailable everywhere at once.",
+   "summary": "When the kitchen strikes a dish, marks it and every dish that depends on it as unavailable across all channels.",
    "tags": [
     "Restaurants and cafes"
    ]
@@ -4463,7 +6128,7 @@
    "id": "https://www.govistudio.com/ai/restaurants/kitchen-waste-log-categoriser",
    "url": "https://www.govistudio.com/ai/restaurants/kitchen-waste-log-categoriser",
    "title": "Kitchen waste log categoriser for head chefs",
-   "summary": "Turns quick voice or photo entries at the bin into a weekly picture of what is thrown away and why.",
+   "summary": "Turns quick voice or photo entries at the bin into a weekly picture of what is thrown away, by which station and why.",
    "tags": [
     "Restaurants and cafes"
    ]
@@ -4535,7 +6200,7 @@
    "id": "https://www.govistudio.com/ai/restaurants/manager-handover-log-summariser",
    "url": "https://www.govistudio.com/ai/restaurants/manager-handover-log-summariser",
    "title": "Manager handover summariser between shifts",
-   "summary": "Collects notes, messages and open tasks from one shift into a short briefing the next manager can act on.",
+   "summary": "Collects notes, messages and open tasks from one shift into a short briefing the next duty manager can act on.",
    "tags": [
     "Restaurants and cafes"
    ]
@@ -4562,7 +6227,7 @@
    "id": "https://www.govistudio.com/ai/restaurants/end-of-day-cash-up-difference-explainer",
    "url": "https://www.govistudio.com/ai/restaurants/end-of-day-cash-up-difference-explainer",
    "title": "Cash-up difference explainer for closing managers",
-   "summary": "Compares counted cash and card slips with till totals and lists the likeliest transactions behind any gap.",
+   "summary": "Compares counted cash and card slips with till totals and lists the likeliest transactions behind any closing gap.",
    "tags": [
     "Restaurants and cafes"
    ]
@@ -4598,7 +6263,7 @@
    "id": "https://www.govistudio.com/ai/salons/colour-formula-record-from-voice-note",
    "url": "https://www.govistudio.com/ai/salons/colour-formula-record-from-voice-note",
    "title": "Colour formula recorder from a stylist voice note",
-   "summary": "Turns a quick spoken note at the basin into a structured colour record that the next stylist can repeat.",
+   "summary": "Turns a quick spoken note at the basin into a structured colour record that the next stylist can read and repeat.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4607,7 +6272,7 @@
    "id": "https://www.govistudio.com/ai/salons/service-duration-learner-for-booking",
    "url": "https://www.govistudio.com/ai/salons/service-duration-learner-for-booking",
    "title": "Service duration learner for salon booking",
-   "summary": "Learns how long each service really takes by stylist and hair length, and proposes better slot lengths.",
+   "summary": "Learns how long each salon service really takes by stylist and hair length, and proposes better booking slot lengths.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4616,7 +6281,7 @@
    "id": "https://www.govistudio.com/ai/salons/patch-test-gate-before-colour-appointments",
    "url": "https://www.govistudio.com/ai/salons/patch-test-gate-before-colour-appointments",
    "title": "Patch test gate checker before colour appointments",
-   "summary": "Checks each colour or tint booking for a valid patch test on file and arranges one in time, or flags it.",
+   "summary": "Checks each colour or tint booking for a valid patch test on file and arranges one in time, or flags the booking.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4625,7 +6290,7 @@
    "id": "https://www.govistudio.com/ai/salons/colour-bar-usage-reconciler",
    "url": "https://www.govistudio.com/ai/salons/colour-bar-usage-reconciler",
    "title": "Colour bar usage reconciler for salon owners",
-   "summary": "Compares colour and developer weighed out at the bar with services billed, to find waste and unbilled extras.",
+   "summary": "Compares colour and developer weighed out at the bar with the services billed, to find waste and unbilled extras.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4643,7 +6308,7 @@
    "id": "https://www.govistudio.com/ai/salons/stylist-commission-statement-checker",
    "url": "https://www.govistudio.com/ai/salons/stylist-commission-statement-checker",
    "title": "Stylist commission statement checker",
-   "summary": "Rebuilds each stylist's commission from bills and the agreed rules, and lists every line that does not match.",
+   "summary": "Rebuilds each stylist's commission from bills and the agreed rules, and lists every payroll line that does not match.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4661,7 +6326,7 @@
    "id": "https://www.govistudio.com/ai/salons/membership-failed-payment-follow-up",
    "url": "https://www.govistudio.com/ai/salons/membership-failed-payment-follow-up",
    "title": "Failed membership payment follow-up for salons",
-   "summary": "Spots declined membership debits, sorts them by reason and follows up politely before benefits are paused.",
+   "summary": "Spots declined membership debits, sorts them by failure reason and follows up politely before benefits are paused.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4670,7 +6335,7 @@
    "id": "https://www.govistudio.com/ai/salons/consultation-form-answer-flagger",
    "url": "https://www.govistudio.com/ai/salons/consultation-form-answer-flagger",
    "title": "Consultation form flagger for therapists",
-   "summary": "Reads a client's pre-treatment answers and highlights those the therapist must discuss before starting.",
+   "summary": "Reads a client's pre-treatment answers and highlights those the therapist must discuss with them before starting.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4697,7 +6362,7 @@
    "id": "https://www.govistudio.com/ai/salons/redo-request-triage-within-guarantee",
    "url": "https://www.govistudio.com/ai/salons/redo-request-triage-within-guarantee",
    "title": "Redo request triage for salon service guarantees",
-   "summary": "Takes a complaint about a recent service, checks the guarantee window and books the right person to fix it.",
+   "summary": "Takes a complaint about a recent salon service, checks the guarantee window and books the right person to fix it.",
    "tags": [
     "Salons and beauty"
    ]
@@ -4718,6 +6383,276 @@
    "summary": "Books therapist, room and machine together so two treatments never need the same laser, steamer or wet room at once.",
    "tags": [
     "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/price-list-consistency-checker",
+   "url": "https://www.govistudio.com/ai/salons/price-list-consistency-checker",
+   "title": "Price list consistency checker across channels",
+   "summary": "Compares service names, prices and durations on till, booking page, listings and posters, and lists every mismatch.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/before-and-after-photo-consent-gate",
+   "url": "https://www.govistudio.com/ai/salons/before-and-after-photo-consent-gate",
+   "title": "Photo consent gate for before and after posts",
+   "summary": "Lets staff post client transformation photos only when consent for that use is recorded, and tracks withdrawals.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/booth-rent-statement-builder",
+   "url": "https://www.govistudio.com/ai/salons/booth-rent-statement-builder",
+   "title": "Booth rent statement builder for chair renters",
+   "summary": "Produces each renter's statement of rent, shared product use and takings collected on their behalf, netted clearly.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/apprentice-model-matching-and-sign-off-log",
+   "url": "https://www.govistudio.com/ai/salons/apprentice-model-matching-and-sign-off-log",
+   "title": "Apprentice model matcher and sign-off tracker",
+   "summary": "Finds practice models suited to the skills each apprentice still needs, and records assessed results toward sign-off.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/morning-huddle-day-sheet-briefer",
+   "url": "https://www.govistudio.com/ai/salons/morning-huddle-day-sheet-briefer",
+   "title": "Morning huddle brief from the salon day sheet",
+   "summary": "Turns today's salon diary and client notes into a short team briefing on who needs what before the doors open.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/sick-stylist-column-reshuffler",
+   "url": "https://www.govistudio.com/ai/salons/sick-stylist-column-reshuffler",
+   "title": "Sick day column reshuffler for salon front desks",
+   "summary": "When a stylist calls in sick, proposes who can take each client, who could be moved and who should be rung first.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/late-arrival-fit-or-rebook-adviser",
+   "url": "https://www.govistudio.com/ai/salons/late-arrival-fit-or-rebook-adviser",
+   "title": "Late arrival adviser: fit the service or rebook",
+   "summary": "When a client is running late, shows what can still be done without delaying the other people booked after them.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/salons/checkout-home-care-note-drafter",
+   "url": "https://www.govistudio.com/ai/salons/checkout-home-care-note-drafter",
+   "title": "Home care note drafter at salon checkout",
+   "summary": "Builds a short aftercare note from what was done at today's visit, with product suggestions the stylist approves.",
+   "tags": [
+    "Salons and beauty"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/banquet-function-sheet-drafter",
+   "url": "https://www.govistudio.com/ai/hospitality/banquet-function-sheet-drafter",
+   "title": "Banquet function sheet drafter for hotels",
+   "summary": "Turns the agreed quote, client emails and call notes into a draft function sheet that each department can act on.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/housekeeping-room-sequence-planner",
+   "url": "https://www.govistudio.com/ai/hospitality/housekeeping-room-sequence-planner",
+   "title": "Housekeeping room sequence planner",
+   "summary": "Orders each attendant's rooms by arrivals, departures and walking distance, and reorders as the morning changes.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/early-check-in-late-checkout-adviser",
+   "url": "https://www.govistudio.com/ai/hospitality/early-check-in-late-checkout-adviser",
+   "title": "Early check-in and late checkout adviser",
+   "summary": "Checks arrivals, departures and cleaning capacity before the desk promises an early room or a late departure time.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/online-travel-agent-rate-parity-watcher",
+   "url": "https://www.govistudio.com/ai/hospitality/online-travel-agent-rate-parity-watcher",
+   "title": "Rate parity watcher across travel booking sites",
+   "summary": "Samples your rooms on booking sites and your own page and flags prices or terms that differ from what you set.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/group-rooming-list-mismatch-checker",
+   "url": "https://www.govistudio.com/ai/hospitality/group-rooming-list-mismatch-checker",
+   "title": "Group rooming list checker for block bookings",
+   "summary": "Reads the organiser's rooming list, matches it to the block and finds duplicates, wrong dates and room type gaps.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/booking-note-guest-request-extractor",
+   "url": "https://www.govistudio.com/ai/hospitality/booking-note-guest-request-extractor",
+   "title": "Guest request extractor from booking notes",
+   "summary": "Pulls real requests out of cluttered booking comments and assigns each to the team that must act before arrival.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/room-fault-ticket-and-block-router",
+   "url": "https://www.govistudio.com/ai/hospitality/room-fault-ticket-and-block-router",
+   "title": "Room fault router that knows about arrivals",
+   "summary": "Logs room faults by voice or photo, sets priority from who is arriving next and recommends when to block a room.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/night-audit-exception-list",
+   "url": "https://www.govistudio.com/ai/hospitality/night-audit-exception-list",
+   "title": "Night audit exception list for front office",
+   "summary": "Checks the day's folios and room statuses before close and lists only the items that a night auditor must resolve.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/in-stay-guest-message-triage",
+   "url": "https://www.govistudio.com/ai/hospitality/in-stay-guest-message-triage",
+   "title": "In-stay guest message triage for front desks",
+   "summary": "Sorts messages from staying guests into answer, task or urgent, and keeps watch until each one is actually done.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/lost-property-description-matcher",
+   "url": "https://www.govistudio.com/ai/hospitality/lost-property-description-matcher",
+   "title": "Lost property matcher for hotels and venues",
+   "summary": "Logs found items with photos and matches them to later enquiries, without giving away details a claimant should know.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/function-diary-option-expiry-chaser",
+   "url": "https://www.govistudio.com/ai/hospitality/function-diary-option-expiry-chaser",
+   "title": "Function diary option date chaser",
+   "summary": "Watches provisionally held halls and dates, chases decisions before options lapse and handles a second enquiry fairly.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/event-enquiry-first-quote-drafter",
+   "url": "https://www.govistudio.com/ai/hospitality/event-enquiry-first-quote-drafter",
+   "title": "First quote drafter for event enquiries",
+   "summary": "Reads an event enquiry, asks for what is missing, checks the hall diary and drafts a quote from approved packages.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/travel-agent-virtual-card-charge-checker",
+   "url": "https://www.govistudio.com/ai/hospitality/travel-agent-virtual-card-charge-checker",
+   "title": "Virtual card charge checker for hotel bookings",
+   "summary": "Tracks single-use cards from travel agents so each one is charged for the right amount within its valid window.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/event-final-numbers-and-dietary-consolidator",
+   "url": "https://www.govistudio.com/ai/hospitality/event-final-numbers-and-dietary-consolidator",
+   "title": "Final numbers and dietary list consolidator",
+   "summary": "Chases the guaranteed headcount and dietary needs before an event and gives the kitchen one dated, reconciled figure.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/overbooking-walk-risk-adviser",
+   "url": "https://www.govistudio.com/ai/hospitality/overbooking-walk-risk-adviser",
+   "title": "Overbooking walk risk adviser for reservations",
+   "summary": "Shows tonight's chance of running short of rooms and prepares who to protect and what to arrange if it happens.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/linen-count-and-laundry-reconciler",
+   "url": "https://www.govistudio.com/ai/hospitality/linen-count-and-laundry-reconciler",
+   "title": "Linen count and laundry return reconciler",
+   "summary": "Compares linen sent, returned, in use and on shelves to show where pieces are going and what is running short.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/event-supplier-load-in-schedule-checker",
+   "url": "https://www.govistudio.com/ai/hospitality/event-supplier-load-in-schedule-checker",
+   "title": "Event supplier load-in schedule checker",
+   "summary": "Sequences decorators, AV crews, caterers and artists into access slots and flags clashes before the event day.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/wedding-change-request-ledger",
+   "url": "https://www.govistudio.com/ai/hospitality/wedding-change-request-ledger",
+   "title": "Wedding change ledger from emails and messages",
+   "summary": "Records every change a couple or family asks for, who agreed it, what it costs and whether departments know yet.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/room-revenue-pickup-commentary-writer",
+   "url": "https://www.govistudio.com/ai/hospitality/room-revenue-pickup-commentary-writer",
+   "title": "Room pickup commentary writer for revenue meetings",
+   "summary": "Explains in plain words what changed in forward bookings since the last meeting and which dates need a decision.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/event-final-bill-against-function-sheet",
+   "url": "https://www.govistudio.com/ai/hospitality/event-final-bill-against-function-sheet",
+   "title": "Event final bill checker against the function sheet",
+   "summary": "Compares what was agreed, what was delivered and what is billed for an event before the client sees the invoice.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/arrival-room-allocation-suggester",
+   "url": "https://www.govistudio.com/ai/hospitality/arrival-room-allocation-suggester",
+   "title": "Arrival room allocation suggester",
+   "summary": "Assigns specific rooms to the day's arrivals around requests, stay length and readiness, and avoids needless moves.",
+   "tags": [
+    "Hotels and events"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/hospitality/dinner-seating-plan-constraint-solver",
+   "url": "https://www.govistudio.com/ai/hospitality/dinner-seating-plan-constraint-solver",
+   "title": "Seating plan builder for dinners and receptions",
+   "summary": "Builds a table plan from the guest list, relationships, dietary needs and layout, and redoes it when names change.",
+   "tags": [
+    "Hotels and events"
    ]
   },
   {
@@ -5315,6 +7250,204 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/education/substitute-teacher-period-allocator",
+   "url": "https://www.govistudio.com/ai/education/substitute-teacher-period-allocator",
+   "title": "Covering an absent teacher's periods",
+   "summary": "An AI allocator that proposes substitute cover for each period from the live timetable and fairness rules.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/absence-pattern-early-warning",
+   "url": "https://www.govistudio.com/ai/education/absence-pattern-early-warning",
+   "title": "An absence pattern flag for class teachers",
+   "summary": "An AI watch on attendance that spots patterns worth a conversation, long before a percentage falls short.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/admission-age-and-class-eligibility-check",
+   "url": "https://www.govistudio.com/ai/education/admission-age-and-class-eligibility-check",
+   "title": "Checking age and class eligibility at admission",
+   "summary": "An AI check that reads an applicant's papers and tests age and previous class against the school's written rules.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/question-paper-blueprint-checker",
+   "url": "https://www.govistudio.com/ai/education/question-paper-blueprint-checker",
+   "title": "Checking a question paper against its blueprint",
+   "summary": "An AI reviewer that tags each question by topic, type and level and shows where a paper misses its blueprint.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/question-bank-reuse-detector",
+   "url": "https://www.govistudio.com/ai/education/question-bank-reuse-detector",
+   "title": "Catching reused questions before a test",
+   "summary": "An AI detector that finds repeated or lightly reworded questions against past papers and published practice sheets.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/answer-script-totalling-verifier",
+   "url": "https://www.govistudio.com/ai/education/answer-script-totalling-verifier",
+   "title": "Verifying mark totals on answer scripts",
+   "summary": "An AI check that reads marks on scanned scripts, adds them again and compares with the entered total.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/mock-test-mistake-pattern-mapper",
+   "url": "https://www.govistudio.com/ai/education/mock-test-mistake-pattern-mapper",
+   "title": "Mapping mistake patterns after a mock test",
+   "summary": "An AI analysis of mock test responses that separates concept gaps from guessing, haste and bad questions.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/coaching-batch-placement-suggester",
+   "url": "https://www.govistudio.com/ai/education/coaching-batch-placement-suggester",
+   "title": "Suggesting coaching batches after an entrance test",
+   "summary": "An AI assistant that proposes batch placement from test sections, schedule and seats, with reasons shown.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/doubt-photo-faculty-router",
+   "url": "https://www.govistudio.com/ai/education/doubt-photo-faculty-router",
+   "title": "Routing photographed doubts to the right faculty",
+   "summary": "An AI doubt desk that reads a student's photo of a problem, finds the topic and sends it to an available teacher.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/lecture-recording-topic-indexer",
+   "url": "https://www.govistudio.com/ai/education/lecture-recording-topic-indexer",
+   "title": "Indexing recorded lectures by topic",
+   "summary": "An AI indexer that breaks lecture recordings into searchable topic segments so students find the right minute.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/syllabus-pace-tracker-lesson-logs",
+   "url": "https://www.govistudio.com/ai/education/syllabus-pace-tracker-lesson-logs",
+   "title": "Tracking syllabus pace from lesson logs",
+   "summary": "An AI tracker that reads short lesson logs, compares progress with the plan and shows where time will run out.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/missed-homework-parent-digest",
+   "url": "https://www.govistudio.com/ai/education/missed-homework-parent-digest",
+   "title": "One evening digest of missed homework",
+   "summary": "An AI digest that gathers missed work from all subject teachers into one short, fair message to each family.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/report-card-remark-drafter",
+   "url": "https://www.govistudio.com/ai/education/report-card-remark-drafter",
+   "title": "Drafting report card remarks from evidence",
+   "summary": "An AI drafter that writes first versions of report remarks from marks and teacher observations, never from marks alone.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/parent-circular-translation-and-read-check",
+   "url": "https://www.govistudio.com/ai/education/parent-circular-translation-and-read-check",
+   "title": "Translating circulars and checking who read them",
+   "summary": "An AI assistant that turns a school circular into each family's language and follows up those who missed it.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/parent-teacher-meeting-briefing-sheet",
+   "url": "https://www.govistudio.com/ai/education/parent-teacher-meeting-briefing-sheet",
+   "title": "A one-page brief for each parent meeting",
+   "summary": "An AI briefing that gathers marks, attendance, notes and past concerns into one page before each parent meeting.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/student-pickup-authorisation-check",
+   "url": "https://www.govistudio.com/ai/education/student-pickup-authorisation-check",
+   "title": "Checking who may collect a child at the gate",
+   "summary": "An AI-assisted gate check that matches a collector against the family's authorised list and handles exceptions.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/bus-stop-allocation-planner",
+   "url": "https://www.govistudio.com/ai/education/bus-stop-allocation-planner",
+   "title": "Allocating bus stops when addresses change",
+   "summary": "An AI planner that proposes a route and stop for new or moved students within seat and timing limits.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/field-trip-consent-roll",
+   "url": "https://www.govistudio.com/ai/education/field-trip-consent-roll",
+   "title": "Building the trip roll from parent consents",
+   "summary": "An AI assistant that collects trip consents, reads conditions parents add and produces the travel roll.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/exam-seating-and-invigilation-planner",
+   "url": "https://www.govistudio.com/ai/education/exam-seating-and-invigilation-planner",
+   "title": "Planning exam seating with access needs",
+   "summary": "An AI planner that seats candidates, separates same-paper neighbours and honours approved exam arrangements.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/school-certificate-request-preparer",
+   "url": "https://www.govistudio.com/ai/education/school-certificate-request-preparer",
+   "title": "Preparing bonafide and transfer certificates",
+   "summary": "An AI desk that takes certificate requests, checks records and dues, and drafts the document for signature.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/fee-concession-application-sorter",
+   "url": "https://www.govistudio.com/ai/education/fee-concession-application-sorter",
+   "title": "Sorting fee concession applications",
+   "summary": "An AI sorter that checks concession applications for completeness and rule fit so a committee can decide fairly.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/education/course-withdrawal-refund-worksheet",
+   "url": "https://www.govistudio.com/ai/education/course-withdrawal-refund-worksheet",
+   "title": "Working out a refund when a student withdraws",
+   "summary": "An AI worksheet that applies an institute's published refund terms to a withdrawal and shows every step.",
+   "tags": [
+    "Schools and coaching"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/sales/lost-deal-reason-coder",
    "url": "https://www.govistudio.com/ai/sales/lost-deal-reason-coder",
    "title": "Lost-deal reason coder for honest pipeline reviews",
@@ -5837,6 +7970,276 @@
    ]
   },
   {
+   "id": "https://www.govistudio.com/ai/customer-service/spare-part-photo-identifier",
+   "url": "https://www.govistudio.com/ai/customer-service/spare-part-photo-identifier",
+   "title": "Spare part identifier from customer photos",
+   "summary": "An AI system that works out which spare a customer needs from photos and a model plate, and says when it cannot tell.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/goodwill-credit-limit-checker",
+   "url": "https://www.govistudio.com/ai/customer-service/goodwill-credit-limit-checker",
+   "title": "Goodwill credit checker for agent offers",
+   "summary": "An AI system that suggests and checks compensation offers against agent authority, the account's history and what went wrong.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/reopened-ticket-reply-classifier",
+   "url": "https://www.govistudio.com/ai/customer-service/reopened-ticket-reply-classifier",
+   "title": "Closed ticket reply classifier for reopens",
+   "summary": "An AI system that reads replies to closed tickets and decides whether they are thanks, the same problem or a new one.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/support-conversation-translation-bridge",
+   "url": "https://www.govistudio.com/ai/customer-service/support-conversation-translation-bridge",
+   "title": "Translation bridge for support conversations",
+   "summary": "An AI system that translates between customer and agent in live support, protects names and figures and shows its doubts.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/public-review-reply-drafter",
+   "url": "https://www.govistudio.com/ai/customer-service/public-review-reply-drafter",
+   "title": "Public review reply drafter with fact checks",
+   "summary": "An AI system that drafts replies to online reviews using what your records show, and keeps private details out of public view.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/technician-visit-necessity-screener",
+   "url": "https://www.govistudio.com/ai/customer-service/technician-visit-necessity-screener",
+   "title": "Visit screener: remote fix or technician",
+   "summary": "An AI system that questions the customer and reads device data to decide whether a fault needs a visit, and what to carry.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/unexpected-charge-explainer",
+   "url": "https://www.govistudio.com/ai/customer-service/unexpected-charge-explainer",
+   "title": "Unexpected charge explainer for billing queries",
+   "summary": "An AI system that traces each line a customer questions back to its source and explains the amount in ordinary words.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/customer-service/vulnerable-customer-signal-flagger",
+   "url": "https://www.govistudio.com/ai/customer-service/vulnerable-customer-signal-flagger",
+   "title": "Vulnerable customer signal flagger for agents",
+   "summary": "An AI system that notices signs a customer may need extra care and prompts the agent towards slower, safer handling.",
+   "tags": [
+    "Customer service"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/voicemail-urgency-sorter",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/voicemail-urgency-sorter",
+   "title": "Voicemail sorter by urgency and owner",
+   "summary": "An AI system that transcribes voicemails, ranks them by urgency and sends each to the right person with the callback number checked.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/spoken-intent-call-router",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/spoken-intent-call-router",
+   "title": "Spoken intent call router to replace keypad menus",
+   "summary": "An AI system that asks callers what they need, understands the answer and connects them to the right team without a long menu.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/delivery-window-confirmation-caller",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/delivery-window-confirmation-caller",
+   "title": "Delivery window confirmation caller",
+   "summary": "An AI system that calls or messages customers before dispatch to confirm someone will be there and records access details.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/whatsapp-order-capture",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/whatsapp-order-capture",
+   "title": "WhatsApp order capture into sales orders",
+   "summary": "An AI system that turns customers' chat orders, typed or spoken, into draft sales orders and confirms them before entry.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/field-voice-note-job-record",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/field-voice-note-job-record",
+   "title": "Field voice note to job record converter",
+   "summary": "An AI system that turns a technician's spoken update into structured job fields, parts used and follow-ups for the office.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/call-recording-card-redaction",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/call-recording-card-redaction",
+   "title": "Call recording redaction for card numbers",
+   "summary": "An AI system that removes card numbers, codes and passwords from call audio and transcripts, and reports what it was unsure of.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/text-opt-out-reply-handler",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/text-opt-out-reply-handler",
+   "title": "Opt-out reply handler beyond the word STOP",
+   "summary": "An AI system that reads replies to your texts and chats, recognises requests to stop in any wording and applies them everywhere.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/message-template-rejection-precheck",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/message-template-rejection-precheck",
+   "title": "Message template pre-checker before submission",
+   "summary": "An AI system that reviews business chat and SMS templates for likely rejection, wrong category and broken variables.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/callback-queue-scheduler",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/callback-queue-scheduler",
+   "title": "Callback queue scheduler for busy phone lines",
+   "summary": "An AI system that offers callers a callback instead of holding, books it against real agent capacity and keeps the promise visible.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/call-wrap-up-note-writer",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/call-wrap-up-note-writer",
+   "title": "Call wrap-up note writer for agents",
+   "summary": "An AI system that drafts the call note, reason code and follow-up task as the call ends, for the agent to check and save.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/work-group-chat-action-extractor",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/work-group-chat-action-extractor",
+   "title": "Work group chat action and decision extractor",
+   "summary": "An AI system that pulls tasks, decisions and blockers out of busy work chat groups and posts them where someone tracks them.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/inbound-nuisance-call-screener",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/inbound-nuisance-call-screener",
+   "title": "Nuisance call screener for a business line",
+   "summary": "An AI system that filters robocalls and sales pitches from your published number without turning away real customers.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/spoken-detail-readback-verifier",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/spoken-detail-readback-verifier",
+   "title": "Read-back checker for names and numbers on calls",
+   "summary": "An AI system that captures spoken names, numbers, emails and addresses on calls and confirms them before they are saved.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/messaging-reply-window-manager",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/messaging-reply-window-manager",
+   "title": "Reply window manager for business chat",
+   "summary": "An AI system that tracks which chats are about to fall outside the platform's free reply period and gets them answered in time.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/lone-worker-check-in-monitor",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/lone-worker-check-in-monitor",
+   "title": "Lone worker check-in monitor by text",
+   "summary": "An AI system that prompts staff working alone to check in, reads their replies and escalates to a person when they go quiet.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/photo-fault-report-intake",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/photo-fault-report-intake",
+   "title": "Photo fault report intake over chat",
+   "summary": "An AI system that takes maintenance reports by chat, pins down location and severity, merges duplicates and raises work orders.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/payment-promise-reminder-caller",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/payment-promise-reminder-caller",
+   "title": "Payment reminder caller that records promises",
+   "summary": "An AI system that makes courteous reminder calls for overdue invoices, records what the customer says and follows the promise.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/shift-cover-text-broadcaster",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/shift-cover-text-broadcaster",
+   "title": "Shift cover broadcaster by text message",
+   "summary": "An AI system that finds eligible staff for a last-minute gap, messages them in a fair order and confirms one acceptance.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/caller-language-detector",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/caller-language-detector",
+   "title": "Caller language detector and handoff",
+   "summary": "An AI system that notices which language a caller prefers in the first exchange and routes or switches accordingly.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/warm-transfer-summary-generator",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/warm-transfer-summary-generator",
+   "title": "Transfer summary so callers do not repeat",
+   "summary": "An AI system that writes a few lines about the call for whoever receives the transfer, before they greet the caller.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/disruption-broadcast-reply-triage",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/disruption-broadcast-reply-triage",
+   "title": "Disruption broadcast reply sorter",
+   "summary": "An AI system that reads the flood of replies after a cancellation or outage notice and puts the people needing help first.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/voice-and-messaging/recycled-number-detector",
+   "url": "https://www.govistudio.com/ai/voice-and-messaging/recycled-number-detector",
+   "title": "Changed and recycled phone number detector",
+   "summary": "An AI system that spots contact numbers that have probably changed hands and stops private messages going to strangers.",
+   "tags": [
+    "Phone and messaging"
+   ]
+  },
+  {
    "id": "https://www.govistudio.com/ai/finance/ai-bank-statement-line-matcher",
    "url": "https://www.govistudio.com/ai/finance/ai-bank-statement-line-matcher",
    "title": "A bank-line matcher that explains every match",
@@ -5877,15 +8280,6 @@
    "url": "https://www.govistudio.com/ai/finance/supplier-bank-detail-change-verifier",
    "title": "Verifying supplier bank detail change requests",
    "summary": "An AI system that treats every request to change a supplier's account as suspect until it is confirmed through a contact you already hold.",
-   "tags": [
-    "Finance"
-   ]
-  },
-  {
-   "id": "https://www.govistudio.com/ai/finance/remittance-advice-cash-allocator",
-   "url": "https://www.govistudio.com/ai/finance/remittance-advice-cash-allocator",
-   "title": "Allocating customer receipts from remittance advices",
-   "summary": "An AI system that reads remittance advices in any layout and proposes which invoices each customer receipt should be applied against.",
    "tags": [
     "Finance"
    ]
@@ -5963,15 +8357,6 @@
    ]
   },
   {
-   "id": "https://www.govistudio.com/ai/finance/intercompany-balance-mismatch-finder",
-   "url": "https://www.govistudio.com/ai/finance/intercompany-balance-mismatch-finder",
-   "title": "Finding why intercompany balances do not agree",
-   "summary": "An AI system that pairs entries between two group companies and labels each gap as timing, missing, misposted or wrongly valued.",
-   "tags": [
-    "Finance"
-   ]
-  },
-  {
    "id": "https://www.govistudio.com/ai/finance/budget-variance-commentary-drafter",
    "url": "https://www.govistudio.com/ai/finance/budget-variance-commentary-drafter",
    "title": "Drafting budget variance notes from the ledger",
@@ -6003,15 +8388,6 @@
    "url": "https://www.govistudio.com/ai/finance/payment-gateway-settlement-reconciler",
    "title": "Reconciling payment gateway settlements to orders",
    "summary": "An AI system that breaks each gateway payout into orders, fees, refunds and holds, and explains why the bank amount differs from sales.",
-   "tags": [
-    "Finance"
-   ]
-  },
-  {
-   "id": "https://www.govistudio.com/ai/finance/purchase-register-supplier-filing-matcher",
-   "url": "https://www.govistudio.com/ai/finance/purchase-register-supplier-filing-matcher",
-   "title": "Matching your purchase register to supplier filings",
-   "summary": "An AI system that compares booked purchase invoices with what suppliers reported to the tax portal and lists who needs a follow-up.",
    "tags": [
     "Finance"
    ]
@@ -6428,6 +8804,204 @@
    "summary": "An AI system that takes repair complaints by message, asks the right follow-ups, sets urgency and sends each to the right vendor.",
    "tags": [
     "Procurement and admin"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/human-approval-gates-for-agent-actions",
+   "url": "https://www.govistudio.com/ai/ai-engineering/human-approval-gates-for-agent-actions",
+   "title": "Approval gates: where an AI agent must stop and ask",
+   "summary": "An approval gate holds an agent's proposed action until a named person accepts it, with the exact details frozen so nothing changes after.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/evaluation-sets-from-real-cases",
+   "url": "https://www.govistudio.com/ai/ai-engineering/evaluation-sets-from-real-cases",
+   "title": "Building an evaluation set from your own cases",
+   "summary": "An evaluation set is a fixed collection of real inputs with agreed correct outcomes, used to judge every change to an AI system.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/retrieval-with-source-citations",
+   "url": "https://www.govistudio.com/ai/ai-engineering/retrieval-with-source-citations",
+   "title": "Retrieval that shows which page the answer came from",
+   "summary": "A retrieval layer finds relevant passages in your documents, gives them to the model and returns the answer with links to check.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/least-privilege-tool-permissions",
+   "url": "https://www.govistudio.com/ai/ai-engineering/least-privilege-tool-permissions",
+   "title": "Tool permissions: give the agent only what the job needs",
+   "summary": "Least-privilege permissions limit which tools, records and actions an agent can reach, enforced by software and not by its instructions.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/prompt-injection-defence-for-document-agents",
+   "url": "https://www.govistudio.com/ai/ai-engineering/prompt-injection-defence-for-document-agents",
+   "title": "Prompt injection defence for agents that read documents",
+   "summary": "Defences that stop text hidden in emails, files or web pages from steering an AI agent into actions its user never asked for.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/retry-and-backoff-for-agent-steps",
+   "url": "https://www.govistudio.com/ai/ai-engineering/retry-and-backoff-for-agent-steps",
+   "title": "Retries: which failed steps are safe to try again",
+   "summary": "A retry policy sorts failures into temporary, permanent and unknown, waits sensibly between attempts and gives up in a visible way.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/idempotency-keys-for-agent-writes",
+   "url": "https://www.govistudio.com/ai/ai-engineering/idempotency-keys-for-agent-writes",
+   "title": "Idempotency keys that stop an agent doing things twice",
+   "summary": "An idempotency key lets the receiving side recognise a repeated request, so a retried or re-run step does not create a second record.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/audit-logs-that-reconstruct-decisions",
+   "url": "https://www.govistudio.com/ai/ai-engineering/audit-logs-that-reconstruct-decisions",
+   "title": "Audit logs that let you reconstruct an AI decision",
+   "summary": "An audit log for an AI system records what it saw, what it proposed, who approved and what changed, so any outcome can be traced.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/structured-output-validation-layer",
+   "url": "https://www.govistudio.com/ai/ai-engineering/structured-output-validation-layer",
+   "title": "Validating model output before anything uses it",
+   "summary": "A validation layer checks that model output has the right shape, sensible values and real references before software acts on it.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/confidence-thresholds-and-abstention",
+   "url": "https://www.govistudio.com/ai/ai-engineering/confidence-thresholds-and-abstention",
+   "title": "Teaching a system when to say it is not sure",
+   "summary": "Abstention routes doubtful cases to people using measurable signals, instead of trusting the confidence a model states about itself.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/human-review-queue-design",
+   "url": "https://www.govistudio.com/ai/ai-engineering/human-review-queue-design",
+   "title": "Designing a review queue people will not rubber stamp",
+   "summary": "A review queue presents uncertain or consequential AI output so a person can verify it quickly, correct it and feed errors back.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/shadow-mode-before-go-live",
+   "url": "https://www.govistudio.com/ai/ai-engineering/shadow-mode-before-go-live",
+   "title": "Shadow mode: testing an agent beside the real process",
+   "summary": "In shadow mode an AI system processes live cases without acting, so its proposals can be compared with what staff actually did.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/model-fallback-when-provider-fails",
+   "url": "https://www.govistudio.com/ai/ai-engineering/model-fallback-when-provider-fails",
+   "title": "Fallback plans for when the model is unavailable",
+   "summary": "A fallback design decides what happens when the model service is slow, down or changed: another model, a queue, rules or a person.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/prompt-and-model-version-control",
+   "url": "https://www.govistudio.com/ai/ai-engineering/prompt-and-model-version-control",
+   "title": "Version control for prompts, models and rules",
+   "summary": "Versioning records every prompt, model setting and rule change, links each output to its version and lets you return to the last good one.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/agent-run-budget-and-loop-limits",
+   "url": "https://www.govistudio.com/ai/ai-engineering/agent-run-budget-and-loop-limits",
+   "title": "Run limits that stop an agent looping or overspending",
+   "summary": "Run budgets cap steps, time, money and actions for each agent task, and stop cleanly with a record when a cap is reached.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/personal-data-masking-before-model-calls",
+   "url": "https://www.govistudio.com/ai/ai-engineering/personal-data-masking-before-model-calls",
+   "title": "Masking personal data before it reaches a model",
+   "summary": "A masking layer replaces names, numbers and other identifiers with tokens before a model call and restores them after, where needed.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/permission-aware-document-retrieval",
+   "url": "https://www.govistudio.com/ai/ai-engineering/permission-aware-document-retrieval",
+   "title": "Retrieval that respects who may read each file",
+   "summary": "Permission-aware search filters documents by the asking user's rights before the model sees them, so answers cannot leak restricted text.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/knowledge-index-freshness-and-deletion",
+   "url": "https://www.govistudio.com/ai/ai-engineering/knowledge-index-freshness-and-deletion",
+   "title": "Keeping a knowledge index current after files change",
+   "summary": "An ingestion pipeline adds, updates and removes documents in a search index so answers do not rest on superseded or deleted text.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/live-output-sampling-and-drift-checks",
+   "url": "https://www.govistudio.com/ai/ai-engineering/live-output-sampling-and-drift-checks",
+   "title": "Spot checks that notice quality slipping after launch",
+   "summary": "A monitoring routine samples live AI output, tracks a few honest signals and raises an alert when behaviour moves from its baseline.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/kill-switch-and-action-reversal",
+   "url": "https://www.govistudio.com/ai/ai-engineering/kill-switch-and-action-reversal",
+   "title": "Kill switches and undo for AI actions",
+   "summary": "A kill switch halts an AI system's actions at once, and a reversal plan finds and corrects what it did before anyone noticed.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/agent-memory-scope-and-expiry",
+   "url": "https://www.govistudio.com/ai/ai-engineering/agent-memory-scope-and-expiry",
+   "title": "What an agent should remember, and for how long",
+   "summary": "A memory design sets what an AI agent stores between tasks, whose it is, who can correct it and when it is deleted.",
+   "tags": [
+    "Building AI systems"
+   ]
+  },
+  {
+   "id": "https://www.govistudio.com/ai/ai-engineering/failed-job-holding-queue",
+   "url": "https://www.govistudio.com/ai/ai-engineering/failed-job-holding-queue",
+   "title": "A holding queue for work the agent could not finish",
+   "summary": "A holding queue keeps every failed or stopped task with its cause, so it can be fixed and replayed instead of vanishing.",
+   "tags": [
+    "Building AI systems"
    ]
   }
  ]

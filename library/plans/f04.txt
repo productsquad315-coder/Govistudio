@@ -65,7 +65,7 @@ clinic-records/teaching-case-de-identification-assistant | De-identification ass
 clinic-records/incoming-lab-report-patient-matcher | Incoming lab report matcher
 clinic-records/outside-records-first-visit-summary | Outside records summary for a first visit
 clinic-management/consumable-reorder-point-suggester | Consumable reorder point suggester
-clinic-management/stock-expiry-date-watch | Stock expiry watch
+clinic-management/stock-expiry-date-watch | Stock expiry date watch
 clinic-management/supplier-bill-purchase-order-matcher | Supplier bill to purchase order matcher
 clinic-management/stock-count-variance-investigator | Stock count variance investigator
 clinic-management/supplier-price-change-alert | Supplier price change alert
