@@ -54,7 +54,11 @@ def home_css(html):
 RULES = '<script type="speculationrules">{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"selector_matches":"[download],[target=_blank]"}}]},"eagerness":"moderate"}]}</script>'
 SHARED = ["core.uLv_FYvw.js", "lifecycle.BS0id_Ot.js", "sound.CtTvamBj.js", "track.BOp_tytL.js", "consent.DALC6YJm.js"]
 
+MENU = """<!--menu--><button class="gm-btn" type="button" popovertarget="site-menu" aria-label="Menu"><span></span><span></span></button><div class="gm" id="site-menu" popover><nav aria-label="Site menu"><a href="/products/govihms/">GoviHMS<small>Clinic software for 25+ specialties</small></a><a href="/products/concreteos/">ConcreteOS<small>Software for ready-mix concrete plants</small></a><a href="/ai/">AI systems</a><a href="/blog/">Articles</a><a href="/what-we-build/">What we build</a><a href="/about/">About us</a><a class="gm-call" href="https://calendly.com/hello-govistudio/30min">Let\u2019s talk</a></nav></div><!--/menu-->"""
+
 def head(html, home=False):
+    html = re.sub(r"<!--menu-->.*?<!--/menu-->", "", html, flags=re.S)
+    html = re.sub(r"(</div>\s*</header>)", lambda m: MENU + m[1], html, count=1)
     html = re.sub(r"<!--speed-->.*?<!--/speed-->", "", html, flags=re.S)
     pre = "".join(f'<link rel="modulepreload" href="/_assets/{f}">' for f in SHARED) if "/_assets/BaseLayout" in html else ""
     html = html.replace("</head>", f"<!--speed-->{pre}{RULES}<!--/speed--></head>", 1)

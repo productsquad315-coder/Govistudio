@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import os
 import speed
 from library import load_all  # noqa: E402
 
@@ -28,7 +29,7 @@ OLD_GROUPS = {"core": "How AI systems work", "use-cases": "AI systems by job", "
 def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
-    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{fix_link(m[2])}">{m[1]}</a>', s)
+    s = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: m[1] if m[2].strip("/") in HELD else f'<a href="{fix_link(m[2])}">{m[1]}</a>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     return re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", s)
 
@@ -148,8 +149,18 @@ def old_pages(base):
     return out
 
 
+HELD = set()
+
+
 def main():
     pieces = load_all()
+    # library/schedule.json holds the release date of each article published in batches; later ones stay out of the site
+    sched = json.loads((ROOT / "library/schedule.json").read_text()) if (ROOT / "library/schedule.json").exists() else {}
+    today = os.environ.get("RELEASE_DATE") or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for p in pieces:
+        p["day"] = sched.get(p["path"], DAY)
+        if p["day"] > today: HELD.add(p["path"])
+    pieces = [p for p in pieces if p["path"] not in HELD]
     arts = [p for p in pieces if p["kind"] == "articles"]
     feeds = [p for p in pieces if p["kind"] == "feeds"]
     old_a, old_f = old_pages("blog"), old_pages("ai")
@@ -198,7 +209,7 @@ def main():
         b.append(NOTE + "</div></div>\n</main>")
         plain = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub("<[^>]+>", " ", md(s)))).strip()
         ld = [bc, {"@context": "https://schema.org", "@type": "Article", "headline": p["title"], "description": p["desc"], "url": f'{HOST}/{p["path"]}',
-                   "datePublished": DAY, "dateModified": DAY, "articleSection": p["topic"], "inLanguage": "en", "author": ORG, "publisher": ORG},
+                   "datePublished": p["day"], "dateModified": p["day"], "articleSection": p["topic"], "inLanguage": "en", "author": ORG, "publisher": ORG},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": plain(a)}} for q, a in faq]}]
         (blog if is_a else ai).page(p["path"], f'{p["title"]} | Govistudio', p["desc"], top + "\n".join(b), ld)
 
@@ -241,14 +252,15 @@ def main():
     keep = [l for l in re.findall(r"  <url>.*?</url>", sm, re.S) if "<!--lib-->" not in l]
     have = {re.search(r"<loc>(.*?)</loc>", l)[1].rstrip("/") for l in keep}
     add = ["products/govihms/practo-ray-alternative/", "products/govihms/kivihealth-alternative/"] + pages + [p["path"] for p in arts + feeds]
-    new = [f'  <url><loc>{HOST}/{u}</loc><lastmod>{DAY}</lastmod><!--lib--></url>' for u in add if f"{HOST}/{u}".rstrip("/") not in have]
+    days = {p["path"]: p["day"] for p in arts + feeds}
+    new = [f'  <url><loc>{HOST}/{u}</loc><lastmod>{days.get(u, DAY)}</lastmod><!--lib--></url>' for u in add if f"{HOST}/{u}".rstrip("/") not in have]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(keep + new) + "\n</urlset>\n")
     # RSS: newest first, 100 newest guides then the originals
     rss = (ROOT / "rss.xml").read_text()
     olditems = [i for i in re.findall(r"<item>.*?</item>", rss, re.S) if "<category>" not in i]
     date = datetime(2026, 12, 30, 9, tzinfo=timezone.utc).strftime("%a, %d %b %Y %H:%M:%S GMT")
     step = max(1, len(arts) // 100)
-    items = [f'<item><title>{e(p["title"])}</title><link>{HOST}/{p["path"]}</link><guid>{HOST}/{p["path"]}</guid><category>{e(p["topic"])}</category><description>{e(p["desc"])}</description><pubDate>{date}</pubDate></item>' for p in arts[::step][:100]]
+    items = [f'<item><title>{e(p["title"])}</title><link>{HOST}/{p["path"]}</link><guid>{HOST}/{p["path"]}</guid><category>{e(p["topic"])}</category><description>{e(p["desc"])}</description><pubDate>{date}</pubDate></item>' for p in (sorted(arts, key=lambda p: p["day"], reverse=True) if sched else arts[::step])[:100]]
     (ROOT / "rss.xml").write_text(rss[:rss.index("<item>")] + "".join(items + olditems) + "</channel></rss>\n")
     for name, title, home, lst in (("ai-feeds", "Govistudio AI Systems Index", "/ai/", old_f + feeds), ("feed", "Govistudio", "/", old_a + arts)):
         (ROOT / f"api/{name}.json").write_text(json.dumps({"version": "https://jsonfeed.org/version/1.1", "title": title, "home_page_url": HOST + home, "feed_url": f"{HOST}/api/{name}.json",
@@ -268,7 +280,7 @@ def main():
             t = f.read_text(); n = re.sub(r"(/_assets/(?:site-bundle|site/\w+)\.css)(?:\?v=\w+)?", stamp, t)
             n = speed.head(n, home=d_ == ".")
             if n != t: f.write_text(n)
-    print(f"articles {na}, feeds {nf}, hubs {len(pages)}")
+    print(f"articles {na}, feeds {nf}, hubs {len(pages)}, held for later {len(HELD)}")
 
 
 if __name__ == "__main__":
