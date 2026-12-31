@@ -277,7 +277,7 @@ def main():
         return f"{f}?v={ver[f]}"
     for d_ in ("ai", "blog", "about", "terms", "privacy", "what-we-build", "products", "."):
         for f in (ROOT / d_).glob("index.html" if d_ == "." else "**/index.html"):
-            t = f.read_text(); n = re.sub(r"(/_assets/(?:site-bundle|site/\w+)\.css)(?:\?v=\w+)?", stamp, t)
+            t = f.read_text(); n = re.sub(r"(/_assets/(?:(?:site-bundle|site/\w+)\.css|HomeHero[\w.-]+?\.js))(?:\?v=\w+)?", stamp, t)
             n = speed.head(n, home=d_ == ".")
             if n != t: f.write_text(n)
     print(f"articles {na}, feeds {nf}, hubs {len(pages)}, held for later {len(HELD)}")
