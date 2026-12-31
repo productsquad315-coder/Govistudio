@@ -275,7 +275,7 @@ def main():
         f = m[1]
         if f not in ver: ver[f] = hashlib.md5((ROOT / f.lstrip("/")).read_bytes()).hexdigest()[:8]
         return f"{f}?v={ver[f]}"
-    for d_ in ("ai", "blog", "about", "terms", "privacy", "what-we-build", "products", "projekte", "."):
+    for d_ in ("ai", "blog", "about", "terms", "privacy", "what-we-build", "products", "."):
         for f in (ROOT / d_).glob("index.html" if d_ == "." else "**/index.html"):
             t = f.read_text(); n = re.sub(r"(/_assets/(?:site-bundle|site/\w+)\.css)(?:\?v=\w+)?", stamp, t)
             n = speed.head(n, home=d_ == ".")

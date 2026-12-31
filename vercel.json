@@ -38,6 +38,26 @@
       "source": "/products/govidental/",
       "destination": "/products/govihms/",
       "permanent": true
+    },
+    {
+      "source": "/projekte",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projekte/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projekte/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/projekte/:path*/",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }

@@ -4,7 +4,7 @@ import html, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
-pages = [R / "index.html"] + [f for d in "ai blog about terms privacy what-we-build products projekte potenzial-check".split() for f in (R / d).rglob("index.html")]
+pages = [R / "index.html"] + [f for d in "ai blog about terms privacy what-we-build products potenzial-check".split() for f in (R / d).rglob("index.html")]
 bad, titles = defaultdict(set), Counter()
 seen = {}
 def ok(u):
