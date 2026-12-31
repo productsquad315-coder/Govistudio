@@ -174,25 +174,3 @@ padding-inline:0!important;
 .feed-section a,.feed-lead a,.pp-links a,.lib-count a,.feed-note a{color:#0b0b0f;text-decoration:underline;text-decoration-color:#9a9aa6;text-underline-offset:.22em}
 .site-header[data-astro-cid-eiyd7voq],.site-header[data-scrolled="true"]{background:#0b0b0f!important;border-bottom:1px solid #2e2e36!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .site-header .main-nav__link,.site-header .main-nav__link .roll__text,.site-header .menu-toggle{color:#fff!important}
-
-/* Palette variant */
-:root{--color-dot:#0b0b0f;--color-accent:#dcc79c}
-::selection{background:#dcc79c;color:#0b0b0f}
-.btn,.btn--secondary,.btn--md,.btn--primary,.btn--accent,.btn.btn--primary,.btn.btn--secondary,.site-footer .btn,.deck--products .deck-card__front .btn,.btn.floating-cta,.floating-cta{background:#dcc79c!important;border-color:#dcc79c!important;color:#0b0b0f!important}
-.btn:hover,.btn.btn--primary:hover,.btn.btn--secondary:hover,.site-footer .btn:hover,.deck--products .deck-card__front .btn:hover,.floating-cta:hover{background:#cfb683!important;border-color:#cfb683!important;color:#0b0b0f!important}
-.btn.floating-cta,.floating-cta{border:1px solid rgb(11 11 15/.55)!important}
-.btn.btn--secondary{background:#fff!important;border-color:#0b0b0f!important}
-.site-header .main-nav__link,.site-header .main-nav__link .roll__text,.site-header[data-astro-cid-eiyd7voq],.site-header__inner[data-astro-cid-eiyd7voq]{color:#0b0b0f!important}
-.site-footer{background:#0a1222!important}.gm{background:#16233d;border-color:#101b31}.gm small{color:#aab4c6}
-html,body,.rp,.rp--space,.rp--bg,.rp__shape,.rp__content{background-color:#fbf9f4!important}
-html body .site-header[data-header] .gm-btn{color:#0b0b0f!important}
-.gm-btn:hover{background:rgb(11 11 15/.08)}.gm-btn:focus-visible{outline-color:#0b0b0f}
-html body .site-header[data-header] .gm a.gm-call{background:#dcc79c;color:#0b0b0f!important}
-.feed-section a,.feed-lead a,.pp-links a,.lib-count a,.feed-note a{text-decoration-color:#dcc79c;text-decoration-thickness:.16em}
-.feed-section blockquote{border-left-color:#dcc79c;background:#f8f3e9}.lib-table th{background:#eee6d6}
-.site-header[data-astro-cid-eiyd7voq],.site-header[data-scrolled="true"]{background:#fff!important;border-bottom-color:rgb(11 11 15/.12)!important}
-.case-hero{padding-bottom:clamp(1.75rem,4vw,3rem)!important}
-.case-hero,.pp-hero{background:linear-gradient(115deg,#f8f3e9,#eee6d6)}
-.case-hero h1,.pp-hero h1{color:#0f1829}
-.pp-hero .btn.btn--primary{background:#101b31!important;border-color:#101b31!important;color:#fff!important}
-.case-hero .t-muted,.case-hero .t-label,.pp-hero .t-muted,.pp-hero .t-label{color:#5f5540!important}
