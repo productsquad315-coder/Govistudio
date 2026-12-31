@@ -288,3 +288,39 @@ a:hover,.link-arrow{color:#0b0b0f!important}
 @media(min-width:900px){.road-wide{display:block}.road-tall{display:none}.road-journey-shell .journey__road{-webkit-mask-image:none!important;mask-image:none!important}.journey__car{animation-name:journey-car-near}}
 @keyframes journey-car-near{0%,6%{transform:translateY(200px) scale(1.15);opacity:0}14%{opacity:1}78%{transform:translateY(-72px) scale(.42);opacity:1}88%,100%{transform:translateY(-92px) scale(.3);opacity:0}}
 @media(max-width:899px){.hero__sphere[data-astro-cid-kwug4hp6]{top:0!important}}
+
+/* Purple variant */
+:root{--color-dot:#0b0b0f;--color-accent:#f4b4d4}
+::selection{background:#f4b4d4;color:#0b0b0f}
+.btn,.btn--secondary,.btn--md,.btn--primary,.btn--accent,.btn.btn--primary,.btn.btn--secondary,.site-footer .btn,.deck--products .deck-card__front .btn,.btn.floating-cta,.floating-cta{background:#f4b4d4!important;border-color:#f4b4d4!important;color:#0b0b0f!important}
+.btn:hover,.btn.btn--primary:hover,.btn.btn--secondary:hover,.site-footer .btn:hover,.deck--products .deck-card__front .btn:hover,.floating-cta:hover{background:#ee9dc6!important;border-color:#ee9dc6!important;color:#0b0b0f!important}
+.btn.floating-cta,.floating-cta{border:1px solid rgb(11 11 15/.55)!important}
+.btn.btn--secondary{background:#fff!important;border-color:#0b0b0f!important}
+.site-header .main-nav__link,.site-header .main-nav__link .roll__text,.site-header[data-astro-cid-eiyd7voq],.site-header__inner[data-astro-cid-eiyd7voq]{color:#0b0b0f!important}
+.site-footer{background:#1c0e38!important}.gm{background:#2a1454;border-color:#4a2580}.gm small{color:#cdb6e6}
+html body .site-header[data-header] .gm-btn{color:#0b0b0f!important}
+.gm-btn:hover{background:rgb(11 11 15/.08)}.gm-btn:focus-visible{outline-color:#0b0b0f}
+html body .site-header[data-header] .gm a.gm-call{background:#f4b4d4;color:#0b0b0f!important}
+.feed-section a,.feed-lead a,.pp-links a,.lib-count a,.feed-note a{text-decoration-color:#f4b4d4;text-decoration-thickness:.16em}
+.feed-section blockquote{border-left-color:#f4b4d4;background:#fdf3f8}.lib-table th{background:#fae3ee}
+.site-header__inner[data-astro-cid-eiyd7voq]{background:#fff!important;box-shadow:0 0 0 1px rgb(11 11 15/.08)!important}
+html,body{color:#1f1140!important}
+.hero{--color-text:#fff!important;--color-text-muted:#dcc6f0!important;background:#422174!important;color:#fff}
+.hero .hero__sticky{background:#422174!important}
+.hero{--color-dot:#f4b4d4}.hero .dot,.hero .dot--lg{background:#f4b4d4!important}
+.hero .hero__line,.hero .lines{color:#fff!important}
+.hero .hero__line--b,.hero .hero__line--b .line__inner{color:#f4b4d4!important}
+.road-journey-shell,.road-journey-shell .journey,.road-journey-shell .journey__sticky{background:#1c0e38!important;color:#fff!important}
+.road-journey-shell .journey__head h2,.road-journey-shell .journey__label,.road-journey-shell .journey__copy{color:#fff!important}
+.road-journey-shell .journey__phases,.road-journey-shell .journey__phases .t-label,.road-journey-shell .section-label{color:#cdb6e6!important}
+.journey__road-surface{fill:#3a2464}
+.road-journey-shell .journey__road-edges line{stroke:#fff!important}
+.road-journey-shell .journey__road-lines line{stroke:rgb(255 255 255/.2)!important}
+.road-journey-shell .journey__road-center{stroke:#f4b4d4!important}
+.road-journey-shell .journey__click,.road-journey-shell .journey__fill,.road-journey-shell .journey__dot{background:#f4b4d4!important;border-color:#f4b4d4!important;color:#1f1140!important}
+@media(max-width:899px){.road-journey-shell .journey__road-center{opacity:.35}}
+.deck--products .deck-card__front{background:#2a1454!important}
+.deck--products .deck-card__front .fcase__label,.deck--products .deck-card__front .fcase__meta,.deck--products .deck-card__front .fcase__meta span{color:#cdb6e6}
+.stance,.has-motion .stance__sticky[data-astro-cid-x2ze4kq6]{background-color:#f8d3e4!important}
+.has-motion .stance__sticky[data-astro-cid-x2ze4kq6]{background-image:radial-gradient(60% 55% at 50% 50%,#ead9f8,#f8d3e400)!important}
+.stance .w,.stance .w--lead,.stance__sentence .w,.stance__sentence[data-astro-cid-x2ze4kq6] .w--lead[data-astro-cid-x2ze4kq6]{color:#2a1454!important}
